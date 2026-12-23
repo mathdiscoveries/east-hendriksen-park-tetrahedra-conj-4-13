@@ -1,0 +1,168 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "86d80cf7c2597edab5a0edb30af355c10fd94ac9d6bcf17526de14acd73ee33b",
+    "lake-manifest.json": "98b9f7324e0064e950a4a60231dd0691b000268f623c9e185d5baf5e41bde11f",
+    "lakefile.toml": "3ff3f6aa7993b34b0e9165a7543c5799cb5381de43d5379bc45ab2a1c852b658",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "c929cbc36b052076e886df6edda839e8d1d1bb8f5dabd22fe5b1af10af53efae",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "EastHendriksenParkTetrahedra.alpha",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.bTerm",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.deficitOrbits",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.exceptional",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.exceptional_stable",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.legMax",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.legMax",
+        "details": [
+          "Finset.sup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.printed_range_failure",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.printed_range_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.sharp_form_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.stableValue",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.stable_range_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.tetraCount",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EastHendriksenParkTetrahedra.tetraCount_le_stableValue",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "EastHendriksenParkTetrahedra.conjecture_4_13": "∃ (d : ℕ) (k : ℕ) (_ : ↑k < (2 - √6 + √2) * ↑d), True",
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": "True",
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": "∃ (k : ℕ), True",
+      "EastHendriksenParkTetrahedra.exceptional_stable": "∃ (d : ℕ) (_ : d ∈ EastHendriksenParkTetrahedra.exceptional), True",
+      "EastHendriksenParkTetrahedra.formula_4_10": "∃ (d : ℕ) (_ : 1111 ≤ d), True",
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": "True",
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": "True",
+      "EastHendriksenParkTetrahedra.legMax_value": "∃ (d : ℕ) (_ : 2 ≤ d), True",
+      "EastHendriksenParkTetrahedra.printed_range_failure": "True",
+      "EastHendriksenParkTetrahedra.printed_range_iff": "∃ (d : ℕ) (_ : 1 ≤ d), True",
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": "∃ (D : ℝ) (x : Fin 4 → Fin 4 → ℝ) (_ : ∀ (i j : Fin 4), x i j = x j i) (_ : ∀ (i j : Fin 4), i ≠ j → 0 < x i j) (_ : ∀ (i j : Fin 4), i ≠ j → x i j ≤ D) (_ : (4 + EastHendriksenParkTetrahedra.alpha) * D < x 0 1 + x 0 2 + x 0 3 + x 1 2 + x 1 3 + x 2 3), True",
+      "EastHendriksenParkTetrahedra.sharp_form_iff": "∃ (d : ℕ) (_ : 1 ≤ d), True",
+      "EastHendriksenParkTetrahedra.stable_range_iff": "∃ (d : ℕ) (n : ℕ) (_ : 2 ≤ d) (_ : n ≤ 6 * d), True",
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": "∃ (d : ℕ) (k : ℕ) (_ : k ≤ 6 * d), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "EastHendriksenParkTetrahedra.conjecture_4_13": "25f1eba27551128a0fbcc1ec80286e07f2bff1a0398bff7b47ac246741c24bf8",
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": "f149ab79c6af09b1838da4b55e526d448f83603353b0f92fd35ac5b4775261b7",
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": "e00c9847d69864edd34480d4fff6eb9e16a083c0f2b5b7569d0ffab84247fc85",
+      "EastHendriksenParkTetrahedra.exceptional_stable": "5f1556253c77dbb4c691f99a60d6e655a35695b0dd4617c0f969ae7dd82b0e8b",
+      "EastHendriksenParkTetrahedra.formula_4_10": "b4449e2bbb9904863421dad13e0c293f1cce5625943dfad6ca70c7b3daa1a358",
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": "10fce797736144dd20a8d2b10a6dcbd16d64cf79f4d05fe83ad9f8f688ce15de",
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": "53b81393fa40b814636efed10fdff45470db546057dfdef2ccbb5624e5230e5f",
+      "EastHendriksenParkTetrahedra.legMax_value": "3c84e25eec42c19482d33253b681c3f9ae387478ac3e876777cf299c8bf3d804",
+      "EastHendriksenParkTetrahedra.printed_range_failure": "7ce2c5eab37f632f4b8e65103e70bd5b33d40a6afe42088711b3eaa10a9ab186",
+      "EastHendriksenParkTetrahedra.printed_range_iff": "ec29d175870b888fb174673fef073bc8e397dd707f75452a86baa5760892dbf2",
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": "9e236ae37c986ba854dadcfb2647157ecea4a95996842c7d0183d7d58e043408",
+      "EastHendriksenParkTetrahedra.sharp_form_iff": "693c2127854549e1be91cb37c37cae545182831acf124c72a576f8eca4a15a34",
+      "EastHendriksenParkTetrahedra.stable_range_iff": "c2077334754e6e3d2d3bda32b4f50e2252825f4156bf66df61c330665b44030b",
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": "907b31b51fcd46619ea4c087e4ce3d21dbbd1cdb6a8908008025c3ba8c32f591"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "EastHendriksenParkTetrahedra"
+}

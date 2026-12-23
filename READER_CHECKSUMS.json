@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "files": [
+    {
+      "path": "EastHendriksenParkTetrahedra/fidelity-packet-record.json",
+      "source_sha256": "f615b6c7aa10c0889c00a80d0e0237d0d71145e2d267001e32b5f7ecaf659bac",
+      "source_lines": 173,
+      "reader_sha256": "16b7cce493c278058dcb7a3b7c00bd769628a1bdcee998afb5d94e31d0ce1450",
+      "reader_lines": 168,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/fidelity.json",
+      "source_sha256": "7dff046fc3ac31b45ae170624ea38fef44da113d65c0bd340d48a7a036626302",
+      "source_lines": 307,
+      "reader_sha256": "2ae857baf872ed24c05821c41fe6b0914ad682a99b44c8cdc0e8e6f8b03cd80e",
+      "reader_lines": 261,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/receipt.json",
+      "source_sha256": "1cd78abe7de57c81e221edbf876ba3f99a572faabb03a5078f05d3eaf84d9c73",
+      "source_lines": 2882,
+      "reader_sha256": "3508afcba71cb17f631285fdbf4bffe1bf19f6d98337469812accfb4bff00c8d",
+      "reader_lines": 2594,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "a8f5593571c7963e461d7f99f02085efa8cb771c421a9abc5fa00f1f6a3c89ed",
+      "source_lines": 87,
+      "reader_sha256": "1fb75db6fb3f8b811e52d36486c7d5e9d1390d90273f78bddc491c214fd42f15",
+      "reader_lines": 89,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "23aad4c5f8b450d8addc7ef1e76d6ebf35091afc4ba16098fa2d0a6d01301b44",
+      "source_lines": 139,
+      "reader_sha256": "c4c2ff631bb1afedf8410676deb32b6b1724cbe6cd7d8ff1018a619af45a1e5a",
+      "reader_lines": 139,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

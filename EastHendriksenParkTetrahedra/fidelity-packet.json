@@ -1,0 +1,462 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.E3",
+      "type": "Type",
+      "value": "EuclideanSpace ℝ (Fin 3)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "symm",
+              "type": "∀ (i j : Fin 4), e i j = e j i"
+            },
+            {
+              "binder": "explicit",
+              "name": "diag",
+              "type": "∀ (i : Fin 4), e i i = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "sum_eq",
+              "type": "e 0 1 + e 0 2 + e 0 3 + e 1 2 + e 1 3 + e 2 3 = k"
+            },
+            {
+              "binder": "explicit",
+              "name": "exists_zero",
+              "type": "∃ (i : Fin 4) (j : Fin 4), i ≠ j ∧ e i j = 0"
+            }
+          ],
+          "name": "EastHendriksenParkTetrahedra.IsDeficit.mk",
+          "type": "∀ {k : ℕ} {e : Fin 4 → Fin 4 → ℕ},\n  (∀ (i j : Fin 4), e i j = e j i) →\n    (∀ (i : Fin 4), e i i = 0) →\n      e 0 1 + e 0 2 + e 0 3 + e 1 2 + e 1 3 + e 2 3 = k →\n        (∃ (i : Fin 4) (j : Fin 4), i ≠ j ∧ e i j = 0) → EastHendriksenParkTetrahedra.IsDeficit k e"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "symm",
+          "projection": "EastHendriksenParkTetrahedra.IsDeficit.symm",
+          "type": "∀ (i j : Fin 4), e i j = e j i"
+        },
+        {
+          "binder": "explicit",
+          "name": "diag",
+          "projection": "EastHendriksenParkTetrahedra.IsDeficit.diag",
+          "type": "∀ (i : Fin 4), e i i = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "sum_eq",
+          "projection": "EastHendriksenParkTetrahedra.IsDeficit.sum_eq",
+          "type": "e 0 1 + e 0 2 + e 0 3 + e 1 2 + e 1 3 + e 2 3 = k"
+        },
+        {
+          "binder": "explicit",
+          "name": "exists_zero",
+          "projection": "EastHendriksenParkTetrahedra.IsDeficit.exists_zero",
+          "type": "∃ (i : Fin 4) (j : Fin 4), i ≠ j ∧ e i j = 0"
+        }
+      ],
+      "kind": "structure",
+      "name": "EastHendriksenParkTetrahedra.IsDeficit",
+      "type": "ℕ → (Fin 4 → Fin 4 → ℕ) → Prop"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "nondegenerate",
+              "type": "AffineIndependent ℝ p"
+            },
+            {
+              "binder": "explicit",
+              "name": "integral",
+              "type": "∀ (i j : Fin 4), ∃ (m : ℕ), dist (p i) (p j) = ↑m",
+              "type_typed": "∀ (i j : Fin 4), ∃ (m : ℕ), dist (p i) (p j) = (↑m : ℝ)"
+            },
+            {
+              "binder": "explicit",
+              "name": "dist_le",
+              "type": "∀ (i j : Fin 4), dist (p i) (p j) ≤ ↑d",
+              "type_typed": "∀ (i j : Fin 4), dist (p i) (p j) ≤ (↑d : ℝ)"
+            },
+            {
+              "binder": "explicit",
+              "name": "attained",
+              "type": "∃ (i : Fin 4) (j : Fin 4), dist (p i) (p j) = ↑d",
+              "type_typed": "∃ (i : Fin 4) (j : Fin 4), dist (p i) (p j) = (↑d : ℝ)"
+            },
+            {
+              "binder": "explicit",
+              "name": "edgeSum_eq",
+              "type": "EastHendriksenParkTetrahedra.edgeSum p = ↑n",
+              "type_typed": "EastHendriksenParkTetrahedra.edgeSum p = (↑n : ℝ)"
+            }
+          ],
+          "name": "EastHendriksenParkTetrahedra.IsIntegerTetrahedron.mk",
+          "type": "∀ {d n : ℕ} {p : Fin 4 → EastHendriksenParkTetrahedra.E3},\n  AffineIndependent ℝ p →\n    (∀ (i j : Fin 4), ∃ (m : ℕ), dist (p i) (p j) = ↑m) →\n      (∀ (i j : Fin 4), dist (p i) (p j) ≤ ↑d) →\n        (∃ (i : Fin 4) (j : Fin 4), dist (p i) (p j) = ↑d) →\n          EastHendriksenParkTetrahedra.edgeSum p = ↑n → EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n p"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "nondegenerate",
+          "projection": "EastHendriksenParkTetrahedra.IsIntegerTetrahedron.nondegenerate",
+          "type": "AffineIndependent ℝ p"
+        },
+        {
+          "binder": "explicit",
+          "name": "integral",
+          "projection": "EastHendriksenParkTetrahedra.IsIntegerTetrahedron.integral",
+          "type": "∀ (i j : Fin 4), ∃ (m : ℕ), dist (p i) (p j) = ↑m",
+          "type_typed": "∀ (i j : Fin 4), ∃ (m : ℕ), dist (p i) (p j) = (↑m : ℝ)"
+        },
+        {
+          "binder": "explicit",
+          "name": "dist_le",
+          "projection": "EastHendriksenParkTetrahedra.IsIntegerTetrahedron.dist_le",
+          "type": "∀ (i j : Fin 4), dist (p i) (p j) ≤ ↑d",
+          "type_typed": "∀ (i j : Fin 4), dist (p i) (p j) ≤ (↑d : ℝ)"
+        },
+        {
+          "binder": "explicit",
+          "name": "attained",
+          "projection": "EastHendriksenParkTetrahedra.IsIntegerTetrahedron.attained",
+          "type": "∃ (i : Fin 4) (j : Fin 4), dist (p i) (p j) = ↑d",
+          "type_typed": "∃ (i : Fin 4) (j : Fin 4), dist (p i) (p j) = (↑d : ℝ)"
+        },
+        {
+          "binder": "explicit",
+          "name": "edgeSum_eq",
+          "projection": "EastHendriksenParkTetrahedra.IsIntegerTetrahedron.edgeSum_eq",
+          "type": "EastHendriksenParkTetrahedra.edgeSum p = ↑n",
+          "type_typed": "EastHendriksenParkTetrahedra.edgeSum p = (↑n : ℝ)"
+        }
+      ],
+      "kind": "structure",
+      "name": "EastHendriksenParkTetrahedra.IsIntegerTetrahedron",
+      "type": "ℕ → ℕ → (Fin 4 → EastHendriksenParkTetrahedra.E3) → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.SameShape",
+      "type": "(Fin 4 → EastHendriksenParkTetrahedra.E3) → (Fin 4 → EastHendriksenParkTetrahedra.E3) → Prop",
+      "value": "fun (p q : Fin 4 → EastHendriksenParkTetrahedra.E3) => ∃ (σ : Equiv.Perm (Fin 4)), Congruent p (q ∘ ⇑σ)",
+      "value_typed": "fun (p q : Fin 4 → EastHendriksenParkTetrahedra.E3) =>\n  ∃ (σ : Equiv.Perm (Fin 4)), Congruent p (q ∘ (⇑σ : Fin 4 → Fin 4))"
+    },
+    {
+      "equations": [
+        {
+          "name": "EastHendriksenParkTetrahedra.alpha.eq_1",
+          "statement": "EastHendriksenParkTetrahedra.alpha = √6 - √2"
+        }
+      ],
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.alpha",
+      "type": "ℝ",
+      "value": "√6 - √2"
+    },
+    {
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.bTerm",
+      "type": "ℕ → ℚ",
+      "value": "fun (k : ℕ) =>\n  if k = 0 then 96\n  else\n    if k % 12 = 0 then 192\n    else\n      if k % 12 = 1 ∨ k % 12 = 5 ∨ k % 12 = 7 ∨ k % 12 = 11 then 53\n      else\n        if k % 12 = 2 ∨ k % 12 = 10 then 104\n        else if k % 12 = 3 ∨ k % 12 = 9 then 117 else if k % 12 = 4 ∨ k % 12 = 8 then 128 else 168"
+    },
+    {
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.dStar",
+      "type": "ℕ",
+      "value": "12386952821778676874628937202524952006243"
+    },
+    {
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.deficitOrbits",
+      "type": "ℕ → ℕ",
+      "value": "fun (k : ℕ) =>\n  Nat.card\n    (Quot fun (e f : { e : Fin 4 → Fin 4 → ℕ // EastHendriksenParkTetrahedra.IsDeficit k e }) =>\n      ∃ (σ : Equiv.Perm (Fin 4)), ∀ (i j : Fin 4), ↑e i j = ↑f (σ i) (σ j))",
+      "value_typed": "fun (k : ℕ) =>\n  Nat.card\n    (Quot fun (e f : { e : Fin 4 → Fin 4 → ℕ // EastHendriksenParkTetrahedra.IsDeficit k e }) =>\n      ∃ (σ : Equiv.Perm (Fin 4)),\n        ∀ (i j : Fin 4),\n          (↑e : Fin 4 → Fin 4 → ℕ) i j = (↑f : Fin 4 → Fin 4 → ℕ) ((σ : Fin 4 → Fin 4) i) ((σ : Fin 4 → Fin 4) j))"
+    },
+    {
+      "equations": [
+        {
+          "name": "EastHendriksenParkTetrahedra.edgeSum.eq_1",
+          "statement": "∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3), EastHendriksenParkTetrahedra.edgeSum p = dist (p 0) (p 1) + dist (p 0) (p 2) + dist (p 0) (p 3) + dist (p 1) (p 2) + dist (p 1) (p 3) + dist (p 2) (p 3)"
+        }
+      ],
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.edgeSum",
+      "type": "(Fin 4 → EastHendriksenParkTetrahedra.E3) → ℝ",
+      "value": "fun (p : Fin 4 → EastHendriksenParkTetrahedra.E3) =>\n  dist (p 0) (p 1) + dist (p 0) (p 2) + dist (p 0) (p 3) + dist (p 1) (p 2) + dist (p 1) (p 3) + dist (p 2) (p 3)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.exceptional",
+      "type": "Set ℕ",
+      "value": "{d : ℕ |\n  ∃ (m : ℕ),\n    ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊ = 2 * m + 1 ∧\n      Real.pi / 6 < Real.arcsin (↑m / (2 * ↑d)) + Real.arcsin ((↑m + 1) / (2 * ↑d))}",
+      "value_typed": "{d : ℕ |\n  ∃ (m : ℕ),\n    ⌊EastHendriksenParkTetrahedra.alpha * (↑d : ℝ)⌋₊ = 2 * m + 1 ∧\n      Real.pi / 6 < Real.arcsin ((↑m : ℝ) / (2 * (↑d : ℝ))) + Real.arcsin (((↑m : ℝ) + 1) / (2 * (↑d : ℝ)))}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.legMax",
+      "type": "ℕ → ℕ",
+      "value": "fun (d : ℕ) =>\n  {z ∈ Finset.Icc 1 d ×ˢ Finset.Icc 1 d |\n        Real.arcsin (↑z.1 / (2 * ↑d)) + Real.arcsin (↑z.2 / (2 * ↑d)) ≤ Real.pi / 6}.sup\n    fun (z : ℕ × ℕ) => z.1 + z.2",
+      "value_typed": "fun (d : ℕ) =>\n  {z ∈ Finset.Icc 1 d ×ˢ Finset.Icc 1 d |\n        Real.arcsin ((↑z.1 : ℝ) / (2 * (↑d : ℝ))) + Real.arcsin ((↑z.2 : ℝ) / (2 * (↑d : ℝ))) ≤ Real.pi / 6}.sup\n    fun (z : ℕ × ℕ) => z.1 + z.2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.stableValue",
+      "type": "ℕ → ℚ",
+      "value": "fun (k : ℕ) => (↑k ^ 4 + 42 * ↑k ^ 2 + EastHendriksenParkTetrahedra.bTerm k) / 96",
+      "value_typed": "fun (k : ℕ) => ((↑k : ℚ) ^ 4 + 42 * (↑k : ℚ) ^ 2 + EastHendriksenParkTetrahedra.bTerm k) / 96"
+    },
+    {
+      "kind": "def",
+      "name": "EastHendriksenParkTetrahedra.tetraCount",
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (d n : ℕ) =>\n  Nat.card\n    (Quot\n      fun\n        (p q :\n          { p : Fin 4 → EastHendriksenParkTetrahedra.E3 // EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n p }) =>\n      EastHendriksenParkTetrahedra.SameShape ↑p ↑q)",
+      "value_typed": "fun (d n : ℕ) =>\n  Nat.card\n    (Quot\n      fun\n        (p q :\n          { p : Fin 4 → EastHendriksenParkTetrahedra.E3 // EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n p }) =>\n      EastHendriksenParkTetrahedra.SameShape (↑p : Fin 4 → EastHendriksenParkTetrahedra.E3)\n        (↑q : Fin 4 → EastHendriksenParkTetrahedra.E3))"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "EastHendriksenParkTetrahedra.alpha",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.bTerm",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.deficitOrbits",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.exceptional",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.exceptional_stable",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.legMax",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.legMax",
+      "details": [
+        "Finset.sup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.printed_range_failure",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.printed_range_iff",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.sharp_form_iff",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.stableValue",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.stable_range_iff",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.tetraCount",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.tetraCount_le_stableValue",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "EastHendriksenParkTetrahedra.conjecture_4_13",
+      "statement": "∀ {d k : ℕ}, ↑k < (2 - √6 + √2) * ↑d → ↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) = EastHendriksenParkTetrahedra.stableValue k",
+      "statement_sha256": "25f1eba27551128a0fbcc1ec80286e07f2bff1a0398bff7b47ac246741c24bf8",
+      "statement_typed": "∀ {d k : ℕ}, (↑k : ℝ) < (2 - √6 + √2) * (↑d : ℝ) → (↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) : ℚ) = EastHendriksenParkTetrahedra.stableValue k"
+    },
+    {
+      "name": "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp",
+      "statement": "(∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3) (D : ℝ), ¬AffineIndependent ℝ p → (∀ (i j : Fin 4), dist (p i) (p j) ≤ D) → EastHendriksenParkTetrahedra.edgeSum p ≤ (4 + EastHendriksenParkTetrahedra.alpha) * D) ∧ ∃ (p : Fin 4 → EastHendriksenParkTetrahedra.E3), ¬AffineIndependent ℝ p ∧ (∀ (i j : Fin 4), dist (p i) (p j) ≤ 1) ∧ EastHendriksenParkTetrahedra.edgeSum p = 4 + EastHendriksenParkTetrahedra.alpha",
+      "statement_sha256": "f149ab79c6af09b1838da4b55e526d448f83603353b0f92fd35ac5b4775261b7"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue",
+      "statement": "∀ (k : ℕ), ↑(EastHendriksenParkTetrahedra.deficitOrbits k) = EastHendriksenParkTetrahedra.stableValue k",
+      "statement_sha256": "e00c9847d69864edd34480d4fff6eb9e16a083c0f2b5b7569d0ffab84247fc85",
+      "statement_typed": "∀ (k : ℕ), (↑(EastHendriksenParkTetrahedra.deficitOrbits k) : ℚ) = EastHendriksenParkTetrahedra.stableValue k"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "EastHendriksenParkTetrahedra.exceptional_stable",
+      "statement": "∀ {d : ℕ}, d ∈ EastHendriksenParkTetrahedra.exceptional → ↑(EastHendriksenParkTetrahedra.tetraCount d (4 * d + ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊)) = EastHendriksenParkTetrahedra.stableValue (6 * d - (4 * d + ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊)) ∧ ↑(4 * d + ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊) ≤ (4 + EastHendriksenParkTetrahedra.alpha) * ↑d",
+      "statement_sha256": "5f1556253c77dbb4c691f99a60d6e655a35695b0dd4617c0f969ae7dd82b0e8b",
+      "statement_typed": "∀ {d : ℕ}, d ∈ EastHendriksenParkTetrahedra.exceptional → (↑(EastHendriksenParkTetrahedra.tetraCount d (4 * d + ⌊EastHendriksenParkTetrahedra.alpha * (↑d : ℝ)⌋₊)) : ℚ) = EastHendriksenParkTetrahedra.stableValue (6 * d - (4 * d + ⌊EastHendriksenParkTetrahedra.alpha * (↑d : ℝ)⌋₊)) ∧ (↑(4 * d + ⌊EastHendriksenParkTetrahedra.alpha * (↑d : ℝ)⌋₊) : ℝ) ≤ (4 + EastHendriksenParkTetrahedra.alpha) * (↑d : ℝ)"
+    },
+    {
+      "name": "EastHendriksenParkTetrahedra.formula_4_10",
+      "statement": "∀ {d : ℕ}, 1111 ≤ d → EastHendriksenParkTetrahedra.tetraCount d (3 * d + 5) = 2 * d + 15",
+      "statement_sha256": "b4449e2bbb9904863421dad13e0c293f1cce5625943dfad6ca70c7b3daa1a358"
+    },
+    {
+      "name": "EastHendriksenParkTetrahedra.formula_4_10_threshold",
+      "statement": "EastHendriksenParkTetrahedra.tetraCount 1110 (3 * 1110 + 5) = 2236",
+      "statement_sha256": "10fce797736144dd20a8d2b10a6dcbd16d64cf79f4d05fe83ad9f8f688ce15de"
+    },
+    {
+      "name": "EastHendriksenParkTetrahedra.isLeast_exceptional",
+      "statement": "IsLeast EastHendriksenParkTetrahedra.exceptional EastHendriksenParkTetrahedra.dStar",
+      "statement_sha256": "53b81393fa40b814636efed10fdff45470db546057dfdef2ccbb5624e5230e5f"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "EastHendriksenParkTetrahedra.legMax_value",
+      "statement": "∀ {d : ℕ}, 2 ≤ d → (d ∉ EastHendriksenParkTetrahedra.exceptional → EastHendriksenParkTetrahedra.legMax d = ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊) ∧ (d ∈ EastHendriksenParkTetrahedra.exceptional → EastHendriksenParkTetrahedra.legMax d + 1 = ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊)",
+      "statement_sha256": "3c84e25eec42c19482d33253b681c3f9ae387478ac3e876777cf299c8bf3d804",
+      "statement_typed": "∀ {d : ℕ}, 2 ≤ d → (d ∉ EastHendriksenParkTetrahedra.exceptional → EastHendriksenParkTetrahedra.legMax d = ⌊EastHendriksenParkTetrahedra.alpha * (↑d : ℝ)⌋₊) ∧ (d ∈ EastHendriksenParkTetrahedra.exceptional → EastHendriksenParkTetrahedra.legMax d + 1 = ⌊EastHendriksenParkTetrahedra.alpha * (↑d : ℝ)⌋₊)"
+    },
+    {
+      "name": "EastHendriksenParkTetrahedra.printed_range_failure",
+      "statement": "EastHendriksenParkTetrahedra.tetraCount 29 (6 * 29 - 28) = 6744 ∧ EastHendriksenParkTetrahedra.stableValue 28 = 6747",
+      "statement_sha256": "7ce2c5eab37f632f4b8e65103e70bd5b33d40a6afe42088711b3eaa10a9ab186"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "EastHendriksenParkTetrahedra.printed_range_iff",
+      "statement": "∀ {d : ℕ}, 1 ≤ d → ((∀ k < d, ↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) = EastHendriksenParkTetrahedra.stableValue k) ↔ d ≤ 28)",
+      "statement_sha256": "ec29d175870b888fb174673fef073bc8e397dd707f75452a86baa5760892dbf2",
+      "statement_typed": "∀ {d : ℕ}, 1 ≤ d → ((∀ k < d, (↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) : ℚ) = EastHendriksenParkTetrahedra.stableValue k) ↔ d ≤ 28)"
+    },
+    {
+      "name": "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum",
+      "statement": "∀ {D : ℝ} {x : Fin 4 → Fin 4 → ℝ}, (∀ (i j : Fin 4), x i j = x j i) → (∀ (i j : Fin 4), i ≠ j → 0 < x i j) → (∀ (i j : Fin 4), i ≠ j → x i j ≤ D) → (4 + EastHendriksenParkTetrahedra.alpha) * D < x 0 1 + x 0 2 + x 0 3 + x 1 2 + x 1 3 + x 2 3 → ∃ (p : Fin 4 → EastHendriksenParkTetrahedra.E3), AffineIndependent ℝ p ∧ ∀ (i j : Fin 4), i ≠ j → dist (p i) (p j) = x i j",
+      "statement_sha256": "9e236ae37c986ba854dadcfb2647157ecea4a95996842c7d0183d7d58e043408"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "EastHendriksenParkTetrahedra.sharp_form_iff",
+      "statement": "∀ {d : ℕ}, 1 ≤ d → ((∀ n ≤ 6 * d, ↑(EastHendriksenParkTetrahedra.tetraCount d n) = EastHendriksenParkTetrahedra.stableValue (6 * d - n) ↔ (4 + EastHendriksenParkTetrahedra.alpha) * ↑d < ↑n) ↔ d ∉ EastHendriksenParkTetrahedra.exceptional)",
+      "statement_sha256": "693c2127854549e1be91cb37c37cae545182831acf124c72a576f8eca4a15a34",
+      "statement_typed": "∀ {d : ℕ}, 1 ≤ d → ((∀ n ≤ 6 * d, (↑(EastHendriksenParkTetrahedra.tetraCount d n) : ℚ) = EastHendriksenParkTetrahedra.stableValue (6 * d - n) ↔ (4 + EastHendriksenParkTetrahedra.alpha) * (↑d : ℝ) < (↑n : ℝ)) ↔ d ∉ EastHendriksenParkTetrahedra.exceptional)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "EastHendriksenParkTetrahedra.stable_range_iff",
+      "statement": "∀ {d n : ℕ}, 2 ≤ d → n ≤ 6 * d → (↑(EastHendriksenParkTetrahedra.tetraCount d n) = EastHendriksenParkTetrahedra.stableValue (6 * d - n) ↔ 4 * d + EastHendriksenParkTetrahedra.legMax d < n)",
+      "statement_sha256": "c2077334754e6e3d2d3bda32b4f50e2252825f4156bf66df61c330665b44030b",
+      "statement_typed": "∀ {d n : ℕ}, 2 ≤ d → n ≤ 6 * d → ((↑(EastHendriksenParkTetrahedra.tetraCount d n) : ℚ) = EastHendriksenParkTetrahedra.stableValue (6 * d - n) ↔ 4 * d + EastHendriksenParkTetrahedra.legMax d < n)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "EastHendriksenParkTetrahedra.tetraCount_le_stableValue",
+      "statement": "∀ {d k : ℕ}, k ≤ 6 * d → ↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) ≤ EastHendriksenParkTetrahedra.stableValue k",
+      "statement_sha256": "907b31b51fcd46619ea4c087e4ce3d21dbbd1cdb6a8908008025c3ba8c32f591",
+      "statement_typed": "∀ {d k : ℕ}, k ≤ 6 * d → (↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) : ℚ) ≤ EastHendriksenParkTetrahedra.stableValue k"
+    }
+  ]
+}

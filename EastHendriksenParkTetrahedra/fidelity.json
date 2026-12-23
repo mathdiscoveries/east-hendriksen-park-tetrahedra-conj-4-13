@@ -1,0 +1,261 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "3006e0bcf05ac8ab8d69872b3b95ac2f9fdb6b6e58bc460483a30d944b49672d",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 233,
+    "specification_definitions": 15,
+    "compared_theorems": 14,
+    "supporting": 219,
+    "note": "Verify.lean names 233 distinct theorems in #print axioms queries, comprising 14 compared theorems and 219 supporting theorems. The comparator separately checks 15 definition entries, comprising 13 written definitions and structures plus two constructors. Definitions, generated helpers and Sanity.lean tests are outside this query count. The 14 numbered results in the claims map form the claim denominator."
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "informal_statement": "For all natural numbers d and k with k < (2 − √6 + √2) d, the number of integer tetrahedra up to congruence with longest edge d and edge sum 6d − k equals a_k.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.conjecture_4_13",
+      "lean_statement_sha256": "25f1eba27551128a0fbcc1ec80286e07f2bff1a0398bff7b47ac246741c24bf8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The strict real cutoff is (2 − α)d. It implies k < 6d and leaves no case at d = 0. The count is cast to ℚ before comparison with formula (4.12).",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.conjecture_4_13_nonvacuous"
+    },
+    {
+      "id": "C02",
+      "informal_statement": "For every d ≥ 2 and every n ≤ 6d, ^d t_n = a_{6d−n} if and only if n > 4d + σ(d).",
+      "lean_theorem": "EastHendriksenParkTetrahedra.stable_range_iff",
+      "lean_statement_sha256": "c2077334754e6e3d2d3bda32b4f50e2252825f4156bf66df61c330665b44030b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Both directions hold on the full natural range d ≥ 2, n ≤ 6d. At n = 4d + σ(d) the strict test fails. stable_iff in Exact.lean supplies the orbit criterion.",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.stable_range_iff_nonvacuous"
+    },
+    {
+      "id": "C03",
+      "informal_statement": "For every d ≥ 2: if d is not in E then σ(d) = ⌊αd⌋, and if d is in E then σ(d) + 1 = ⌊αd⌋.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.legMax_value",
+      "lean_statement_sha256": "3c84e25eec42c19482d33253b681c3f9ae387478ac3e876777cf299c8bf3d804",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The two implications cover the complement of E and E for d ≥ 2. Adding one on E expresses the one-unit drop without natural subtraction.",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.legMax_value_nonvacuous"
+    },
+    {
+      "id": "C04",
+      "informal_statement": "For every d ≥ 1, the statement \"for all n ≤ 6d, ^d t_n = a_{6d−n} if and only if n > (4 + α) d\" holds if and only if d is not in E.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.sharp_form_iff",
+      "lean_statement_sha256": "693c2127854549e1be91cb37c37cae545182831acf124c72a576f8eca4a15a34",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The outer equivalence concerns all n ≤ 6d together. The inner comparison uses a strict real threshold. Main.lean handles d = 1 separately.",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.sharp_form_iff_nonvacuous"
+    },
+    {
+      "id": "C05",
+      "informal_statement": "d* = 12386952821778676874628937202524952006243 belongs to E, and every element of E is at least d*.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.isLeast_exceptional",
+      "lean_statement_sha256": "53b81393fa40b814636efed10fdff45470db546057dfdef2ccbb5624e5230e5f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "IsLeast includes membership of the specified 41-digit dStar and a lower bound for every member. Least.lean checks integer certificates up to dStar − 1 and proves membership separately."
+    },
+    {
+      "id": "C06",
+      "informal_statement": "For every d in E, the edge sum n = 4d + ⌊αd⌋ satisfies n ≤ (4 + α) d and ^d t_n = a_{6d−n}.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.exceptional_stable",
+      "lean_statement_sha256": "5f1556253c77dbb4c691f99a60d6e655a35695b0dd4617c0f969ae7dd82b0e8b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Membership is the only premise. The conjunction gives both the count equality and the weak real upper bound at exactly 4d + ⌊αd⌋.",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.exceptional_stable_nonvacuous"
+    },
+    {
+      "id": "C07",
+      "informal_statement": "For every d ≥ 1, the equality ^d t_{6d−k} = a_k holds for all 0 ≤ k < d if and only if d ≤ 28.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.printed_range_iff",
+      "lean_statement_sha256": "ec29d175870b888fb174673fef073bc8e397dd707f75452a86baa5760892dbf2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The equivalence tests the entire interval k < d for each d ≥ 1. Its right side includes 28. The proof uses k = d − 1 for the obstruction above 28.",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.printed_range_iff_nonvacuous"
+    },
+    {
+      "id": "C08",
+      "informal_statement": "^29 t_146 = 6744, where 146 = 6·29 − 28, and a_28 = 6747.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.printed_range_failure",
+      "lean_statement_sha256": "7ce2c5eab37f632f4b8e65103e70bd5b33d40a6afe42088711b3eaa10a9ab186",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The conjunction gives the natural count at 146 and the rational stable value at 28. Compute.lean excludes three of the 6747 deficit orbits."
+    },
+    {
+      "id": "C09",
+      "informal_statement": "For all d and k with k ≤ 6d, ^d t_{6d−k} ≤ a_k.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.tetraCount_le_stableValue",
+      "lean_statement_sha256": "907b31b51fcd46619ea4c087e4ce3d21dbbd1cdb6a8908008025c3ba8c32f591",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The inclusive bound on k includes both endpoints and allows d = k = 0. The realizable orbits form a subset of the full finite orbit set.",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.tetraCount_le_stableValue_nonvacuous"
+    },
+    {
+      "id": "C10",
+      "informal_statement": "For every k ≥ 0, the number of deficit labellings with sum k, up to relabelling the four vertices, equals a_k.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue",
+      "lean_statement_sha256": "e00c9847d69864edd34480d4fff6eb9e16a083c0f2b5b7569d0ffab84247fc85",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "All k are allowed, including zero. Symmetric labels have a zero off the diagonal. One vertex permutation acts on both indices. Burnside.lean treats all twelve positive-input residue cases."
+    },
+    {
+      "id": "C11",
+      "informal_statement": "Let D be a real number and let x assign to each pair of distinct indices i, j in {0, 1, 2, 3} a real number x(i, j) = x(j, i) with 0 < x(i, j) ≤ D. If the sum of the six values exceeds (4 + α) D, there are four points of Euclidean three-space, not in a common plane, with mutual distances x(i, j).",
+      "lean_theorem": "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum",
+      "lean_statement_sha256": "9e236ae37c986ba854dadcfb2647157ecea4a95996842c7d0183d7d58e043408",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Off-diagonal lengths are positive and bounded by D. Symmetry on the diagonal is automatic. The sum inequality is strict and every prescribed pair is realized with affine independence.",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.realizable_of_large_edgeSum_nonvacuous"
+    },
+    {
+      "id": "C12",
+      "informal_statement": "Four points of Euclidean three-space that lie in a common plane and have mutual distances at most D have distance sum at most (4 + α) D. There are four coplanar points with mutual distances at most 1 and distance sum exactly 4 + α.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp",
+      "lean_statement_sha256": "f149ab79c6af09b1838da4b55e526d448f83603353b0f92fd35ac5b4775261b7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Affine dependence includes repeated and collinear points. Off-diagonal bounds imply D ≥ 0, so diagonal bounds add no restriction. The second conjunct attains equality at D = 1."
+    },
+    {
+      "id": "C13",
+      "informal_statement": "For every d ≥ 1111, ^d t_{3d+5} = 2d + 15.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.formula_4_10",
+      "lean_statement_sha256": "b4449e2bbb9904863421dad13e0c293f1cce5625943dfad6ca70c7b3daa1a358",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The natural-number identity applies at 1111 and at every larger d. Thin.lean discharges the parameter bounds for the full tail.",
+      "nonvacuous_witness": "EastHendriksenParkTetrahedra.Sanity.formula_4_10_nonvacuous"
+    },
+    {
+      "id": "C14",
+      "informal_statement": "^1110 t_3335 = 2236, where 3335 = 3·1110 + 5. The formula would give 2235.",
+      "lean_theorem": "EastHendriksenParkTetrahedra.formula_4_10_threshold",
+      "lean_statement_sha256": "10fce797736144dd20a8d2b10a6dcbd16d64cf79f4d05fe83ad9f8f688ce15de",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The displayed count at 3·1110 + 5 is 2236. The comparison value 2235 follows by evaluating 2·1110 + 15. This suffices to exclude an earlier start of the full tail."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "EastHendriksenParkTetrahedra.alpha",
+      "kind": "junk_value_api",
+      "justification": "Both real square roots have positive radicands, 6 and 2. Their difference is positive and less than 2, as bounded in Trig.lean."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.bTerm",
+      "kind": "modulo_operator",
+      "justification": "The modulus is the positive natural 12. Zero input is handled first with 96. For positive inputs residues 0 through 11 give 192, 53, 104, 117, 128, 53, 168, 53, 128, 117, 104, 53. Only residue 6 reaches the final branch."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+      "kind": "junk_value_api",
+      "justification": "The real square roots of 6 and 2 are on their positive domain. The coefficient equals 2 − α by expansion in Main.lean."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+      "kind": "nat_truncating_sub",
+      "justification": "Since k is nonnegative, strict inequality implies d > 0. As α > 0, k < (2 − α)d < 6d, so the perimeter subtraction is exact."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.deficitOrbits",
+      "kind": "junk_value_api",
+      "justification": "IsDeficit.le bounds every entry by k using symmetry, the zero diagonal and the six-term total. finite_deficit and finite_quot in Count.lean give finiteness before applying Nat.card."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.exceptional",
+      "kind": "division_operator",
+      "justification": "The odd floor excludes d = 0. Since 2m + 1 ≤ αd < 2d, we have m + 1 ≤ d. Both real ratios lie in [0, 1/2], and the angular divisor 6 is positive."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.exceptional_stable",
+      "kind": "nat_truncating_sub",
+      "justification": "For natural d, 0 ≤ αd ≤ 2d. Hence 4d + ⌊αd⌋ ≤ 6d, exactly the bound established in exceptional_stable."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.legMax",
+      "kind": "division_operator",
+      "justification": "The box 1 ≤ x,y ≤ d forces d ≥ 1 on every candidate. Real division by 2d gives arguments in (0, 1/2], and π is divided by 6. At d = 0 the box is empty."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.legMax",
+      "kind": "junk_value_api",
+      "justification": "Finset.sup on naturals returns 0 for the empty filter, as stipulated. Sanity.legMax_one checks this case. For d ≥ 2, exists_legs in Exact.lean establishes nonemptiness using (1,1) and obtains an attaining pair."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.printed_range_failure",
+      "kind": "nat_truncating_sub",
+      "justification": "The concrete natural subtraction is 174 − 28 = 146, with 28 strictly below 174."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.printed_range_iff",
+      "kind": "nat_truncating_sub",
+      "justification": "The universal quantifier restricts k to k < d for d ≥ 1, so 6d − k is positive and untruncated."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.sharp_form_iff",
+      "kind": "nat_truncating_sub",
+      "justification": "The inner universal quantifier includes the hypothesis n ≤ 6d. In particular n = 6d gives the intended deficit zero."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.stableValue",
+      "kind": "division_operator",
+      "justification": "The cast precedes both powers and division takes place in ℚ with denominator 96 ≠ 0. No integer rounding occurs."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.stable_range_iff",
+      "kind": "nat_truncating_sub",
+      "justification": "The explicit n ≤ 6d premise protects the subtraction, including equality. Main.lean uses the resulting identity 6d − (6d − n) = n."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.tetraCount",
+      "kind": "junk_value_api",
+      "justification": "The quotient is finite because the six integral distances lie in [0,d] and determine the class up to one vertex permutation. For n ≤ 6d, tetraCount_eq uses a quotient bijection to realizable deficit orbits. For n > 6d the subtype is empty."
+    },
+    {
+      "declaration": "EastHendriksenParkTetrahedra.tetraCount_le_stableValue",
+      "kind": "nat_truncating_sub",
+      "justification": "The explicit k ≤ 6d premise includes k = 6d with perimeter zero and prevents truncation for every permitted k."
+    }
+  ]
+}

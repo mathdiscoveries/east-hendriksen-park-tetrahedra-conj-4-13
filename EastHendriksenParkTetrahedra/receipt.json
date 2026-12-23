@@ -1,0 +1,2594 @@
+{
+  "status": "PASS",
+  "verify_file": "EastHendriksenParkTetrahedra/Verify.lean",
+  "declarations_verified": 233,
+  "axioms_stdout_sha256": "d3fb4a9df33f4bd50664edb63f8b66534a368afcec699382c514eb2ac3ce8d56",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "EastHendriksenParkTetrahedra.alpha",
+      "details": [
+        "Real.sqrt"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "EastHendriksenParkTetrahedra.bTerm",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+      "details": [
+        "Real.sqrt"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "nat_truncating_sub",
+      "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+      "snippet": "(tetraCount d (6 * d - k) : ℚ) = stableValue k",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 91,
+      "kind": "junk_value_api",
+      "declaration": "EastHendriksenParkTetrahedra.deficitOrbits",
+      "api": "Nat.card",
+      "snippet": "Nat.card (Quot fun e f : {e : Fin 4 → Fin 4 → ℕ // IsDeficit k e} =>",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 106,
+      "kind": "division_operator",
+      "declaration": "EastHendriksenParkTetrahedra.exceptional",
+      "snippet": "Real.pi / 6 < Real.arcsin ((m : ℝ) / (2 * d))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 143,
+      "kind": "nat_truncating_sub",
+      "declaration": "EastHendriksenParkTetrahedra.exceptional_stable",
+      "snippet": "(tetraCount d (4 * d + ⌊alpha * d⌋₊) : ℚ) = stableValue (6 * d - (4 * d + ⌊alpha * d⌋₊)) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 99,
+      "kind": "division_operator",
+      "declaration": "EastHendriksenParkTetrahedra.legMax",
+      "snippet": "Real.arcsin ((z.1 : ℝ) / (2 * d)) + Real.arcsin ((z.2 : ℝ) / (2 * d))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "EastHendriksenParkTetrahedra.legMax",
+      "details": [
+        "Finset.sup"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "EastHendriksenParkTetrahedra.printed_range_failure",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 150,
+      "kind": "nat_truncating_sub",
+      "declaration": "EastHendriksenParkTetrahedra.printed_range_iff",
+      "snippet": "(∀ k < d, (tetraCount d (6 * d - k) : ℚ) = stableValue k) ↔ d ≤ 28",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 132,
+      "kind": "nat_truncating_sub",
+      "declaration": "EastHendriksenParkTetrahedra.sharp_form_iff",
+      "snippet": "(∀ n ≤ 6 * d, ((tetraCount d n : ℚ) = stableValue (6 * d - n) ↔",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 71,
+      "kind": "division_operator",
+      "declaration": "EastHendriksenParkTetrahedra.stableValue",
+      "snippet": "def stableValue (k : ℕ) : ℚ := ((k : ℚ) ^ 4 + 42 * (k : ℚ) ^ 2 + bTerm k) / 96",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 120,
+      "kind": "nat_truncating_sub",
+      "declaration": "EastHendriksenParkTetrahedra.stable_range_iff",
+      "snippet": "(tetraCount d n : ℚ) = stableValue (6 * d - n) ↔ 4 * d + legMax d < n",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 57,
+      "kind": "junk_value_api",
+      "declaration": "EastHendriksenParkTetrahedra.tetraCount",
+      "api": "Nat.card",
+      "snippet": "Nat.card (Quot fun p q : {p : Fin 4 → E3 // IsIntegerTetrahedron d n p} =>",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 159,
+      "kind": "nat_truncating_sub",
+      "declaration": "EastHendriksenParkTetrahedra.tetraCount_le_stableValue",
+      "snippet": "(tetraCount d (6 * d - k) : ℚ) ≤ stableValue k",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 14,
+    "exact_lean_claims": 14,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 14,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "EastHendriksenParkTetrahedra.test29_all": "Eq   (EastHendriksenParkTetrahedra.allLe 28 fun a =>     EastHendriksenParkTetrahedra.allLe (instHSub.hSub 28 a) fun b =>       EastHendriksenParkTetrahedra.allLe (instHSub.hSub (instHSub.hSub 28 a) b) fun c =>         EastHendriksenParkTetrahedra.allLe (instHSub.hSub (instHSub.hSub (instHSub.hSub 28 a) b) c) fun x =>           EastHendriksenParkTetrahedra.test29 a b c x             (instHSub.hSub (instHSub.hSub (instHSub.hSub (instHSub.hSub 28 a) b) c) x))   Bool.true",
+      "EastHendriksenParkTetrahedra.conjecture_4_13": "∀ {d k : Nat},   Real.instLT.lt k.cast (instHMul.hMul (instHAdd.hAdd (instHSub.hSub 2 (Real.sqrt 6)) (Real.sqrt 2)) d.cast) →     Eq (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k)).cast       (EastHendriksenParkTetrahedra.stableValue k)",
+      "EastHendriksenParkTetrahedra.stable_range_iff": "∀ {d n : Nat},   instLENat.le 2 d →     instLENat.le n (instHMul.hMul 6 d) →       Iff         (Eq (EastHendriksenParkTetrahedra.tetraCount d n).cast           (EastHendriksenParkTetrahedra.stableValue (instHSub.hSub (instHMul.hMul 6 d) n)))         (instLTNat.lt (instHAdd.hAdd (instHMul.hMul 4 d) (EastHendriksenParkTetrahedra.legMax d)) n)",
+      "EastHendriksenParkTetrahedra.legMax_value": "∀ {d : Nat},   instLENat.le 2 d →     And       (Not (Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d) →         Eq (EastHendriksenParkTetrahedra.legMax d)           (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast)))       (Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d →         Eq (instHAdd.hAdd (EastHendriksenParkTetrahedra.legMax d) 1)           (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast)))",
+      "EastHendriksenParkTetrahedra.sharp_form_iff": "∀ {d : Nat},   instLENat.le 1 d →     Iff       (∀ (n : Nat),         instLENat.le n (instHMul.hMul 6 d) →           Iff             (Eq (EastHendriksenParkTetrahedra.tetraCount d n).cast               (EastHendriksenParkTetrahedra.stableValue (instHSub.hSub (instHMul.hMul 6 d) n)))             (Real.instLT.lt (instHMul.hMul (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha) d.cast) n.cast))       (Not (Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d))",
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": "IsLeast EastHendriksenParkTetrahedra.exceptional EastHendriksenParkTetrahedra.dStar",
+      "EastHendriksenParkTetrahedra.exceptional_stable": "∀ {d : Nat},   Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d →     And       (Eq         (EastHendriksenParkTetrahedra.tetraCount d             (instHAdd.hAdd (instHMul.hMul 4 d)               (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast)))).cast         (EastHendriksenParkTetrahedra.stableValue           (instHSub.hSub (instHMul.hMul 6 d)             (instHAdd.hAdd (instHMul.hMul 4 d) (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast))))))       (Real.instLE.le         (instHAdd.hAdd (instHMul.hMul 4 d) (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast))).cast         (instHMul.hMul (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha) d.cast))",
+      "EastHendriksenParkTetrahedra.printed_range_iff": "∀ {d : Nat},   instLENat.le 1 d →     Iff       (∀ (k : Nat),         instLTNat.lt k d →           Eq (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k)).cast             (EastHendriksenParkTetrahedra.stableValue k))       (instLENat.le d 28)",
+      "EastHendriksenParkTetrahedra.printed_range_failure": "And (Eq (EastHendriksenParkTetrahedra.tetraCount 29 (instHSub.hSub (instHMul.hMul 6 29) 28)) 6744)   (Eq (EastHendriksenParkTetrahedra.stableValue 28) 6747)",
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": "∀ {d k : Nat},   instLENat.le k (instHMul.hMul 6 d) →     Rat.instLE.le (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k)).cast       (EastHendriksenParkTetrahedra.stableValue k)",
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": "∀ (k : Nat), Eq (EastHendriksenParkTetrahedra.deficitOrbits k).cast (EastHendriksenParkTetrahedra.stableValue k)",
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": "∀ {D : Real} {x : Fin 4 → Fin 4 → Real},   (∀ (i j : Fin 4), Eq (x i j) (x j i)) →     (∀ (i j : Fin 4), Ne i j → Real.instLT.lt 0 (x i j)) →       (∀ (i j : Fin 4), Ne i j → Real.instLE.le (x i j) D) →         Real.instLT.lt (instHMul.hMul (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha) D)             (instHAdd.hAdd               (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (x 0 1) (x 0 2)) (x 0 3)) (x 1 2)) (x 1 3))               (x 2 3)) →           Exists fun p =>             And (AffineIndependent Real p)               (∀ (i j : Fin 4), Ne i j → Eq ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) (x i j))",
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": "And   (∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3) (D : Real),     Not (AffineIndependent Real p) →       (∀ (i j : Fin 4), Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) D) →         Real.instLE.le (EastHendriksenParkTetrahedra.edgeSum p)           (instHMul.hMul (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha) D))   (Exists fun p =>     And (Not (AffineIndependent Real p))       (And (∀ (i j : Fin 4), Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) 1)         (Eq (EastHendriksenParkTetrahedra.edgeSum p) (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha))))",
+      "EastHendriksenParkTetrahedra.formula_4_10": "∀ {d : Nat},   instLENat.le 1111 d →     Eq (EastHendriksenParkTetrahedra.tetraCount d (instHAdd.hAdd (instHMul.hMul 3 d) 5))       (instHAdd.hAdd (instHMul.hMul 2 d) 15)",
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": "Eq (EastHendriksenParkTetrahedra.tetraCount 1110 (instHAdd.hAdd (instHMul.hMul 3 1110) 5)) 2236",
+      "EastHendriksenParkTetrahedra.nil_mem_nil": "∀ {k : Nat}, Iff (Set.instMembership.mem (EastHendriksenParkTetrahedra.Sols List.nil k) List.nil) (Eq k 0)",
+      "EastHendriksenParkTetrahedra.cons_mem_nil": "∀ {a : Nat} {t : List Nat} {k : Nat},   Not (Set.instMembership.mem (EastHendriksenParkTetrahedra.Sols List.nil k) (List.cons a t))",
+      "EastHendriksenParkTetrahedra.nil_mem_cons": "∀ {w : Nat} {ws : List Nat} {k : Nat},   Not (Set.instMembership.mem (EastHendriksenParkTetrahedra.Sols (List.cons w ws) k) List.nil)",
+      "EastHendriksenParkTetrahedra.cons_mem_cons": "∀ {w a : Nat} {ws t : List Nat} {k : Nat},   Iff (Set.instMembership.mem (EastHendriksenParkTetrahedra.Sols (List.cons w ws) k) (List.cons a t))     (And (instLENat.le (instHMul.hMul w a) k)       (Set.instMembership.mem (EastHendriksenParkTetrahedra.Sols ws (instHSub.hSub k (instHMul.hMul w a))) t))",
+      "EastHendriksenParkTetrahedra.bump_injective": "Function.Injective EastHendriksenParkTetrahedra.bump",
+      "EastHendriksenParkTetrahedra.sols_lt": "∀ {w : Nat} {ws : List Nat} {k : Nat},   instLTNat.lt k w →     Eq (EastHendriksenParkTetrahedra.Sols (List.cons w ws) k)       (Set.image (List.cons 0) (EastHendriksenParkTetrahedra.Sols ws k))",
+      "EastHendriksenParkTetrahedra.sols_add": "∀ {w : Nat} {ws : List Nat} {k : Nat},   Eq (EastHendriksenParkTetrahedra.Sols (List.cons w ws) (instHAdd.hAdd k w))     (Set.instUnion.union (Set.image (List.cons 0) (EastHendriksenParkTetrahedra.Sols ws (instHAdd.hAdd k w)))       (Set.image EastHendriksenParkTetrahedra.bump (EastHendriksenParkTetrahedra.Sols (List.cons w ws) k)))",
+      "EastHendriksenParkTetrahedra.sols_finite": "∀ (ws : List Nat),   (∀ (w : Nat), List.instMembership.mem ws w → instLTNat.lt 0 w) →     ∀ (k : Nat), (EastHendriksenParkTetrahedra.Sols ws k).Finite",
+      "EastHendriksenParkTetrahedra.cnt_nil_zero": "Eq (EastHendriksenParkTetrahedra.cnt List.nil 0) 1",
+      "EastHendriksenParkTetrahedra.cnt_nil_succ": "∀ (k : Nat), Eq (EastHendriksenParkTetrahedra.cnt List.nil (instHAdd.hAdd k 1)) 0",
+      "EastHendriksenParkTetrahedra.cnt_lt": "∀ {w : Nat} {ws : List Nat} {k : Nat},   instLTNat.lt k w → Eq (EastHendriksenParkTetrahedra.cnt (List.cons w ws) k) (EastHendriksenParkTetrahedra.cnt ws k)",
+      "EastHendriksenParkTetrahedra.cnt_add": "∀ {w : Nat} {ws : List Nat},   (∀ (v : Nat), List.instMembership.mem (List.cons w ws) v → instLTNat.lt 0 v) →     ∀ (k : Nat),       Eq (EastHendriksenParkTetrahedra.cnt (List.cons w ws) (instHAdd.hAdd k w))         (instHAdd.hAdd (EastHendriksenParkTetrahedra.cnt ws (instHAdd.hAdd k w))           (EastHendriksenParkTetrahedra.cnt (List.cons w ws) k))",
+      "EastHendriksenParkTetrahedra.cnt_one1": "∀ (k : Nat), Eq (EastHendriksenParkTetrahedra.cnt (List.cons 1 List.nil) k) 1",
+      "EastHendriksenParkTetrahedra.cnt_one2": "∀ (k : Nat), Eq (EastHendriksenParkTetrahedra.cnt (List.cons 1 (List.cons 1 List.nil)) k) (instHAdd.hAdd k 1)",
+      "EastHendriksenParkTetrahedra.cnt_one3": "∀ (k : Nat),   Eq (instHMul.hMul 2 (EastHendriksenParkTetrahedra.cnt (List.cons 1 (List.cons 1 (List.cons 1 List.nil))) k))     (instHMul.hMul (instHAdd.hAdd k 1) (instHAdd.hAdd k 2))",
+      "EastHendriksenParkTetrahedra.cnt_one4": "∀ (k : Nat),   Eq     (instHMul.hMul 6       (EastHendriksenParkTetrahedra.cnt (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 List.nil)))) k))     (instHMul.hMul (instHMul.hMul (instHAdd.hAdd k 1) (instHAdd.hAdd k 2)) (instHAdd.hAdd k 3))",
+      "EastHendriksenParkTetrahedra.cnt_one5": "∀ (k : Nat),   Eq     (instHMul.hMul 24       (EastHendriksenParkTetrahedra.cnt (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 List.nil)))))         k))     (instHMul.hMul (instHMul.hMul (instHMul.hMul (instHAdd.hAdd k 1) (instHAdd.hAdd k 2)) (instHAdd.hAdd k 3))       (instHAdd.hAdd k 4))",
+      "EastHendriksenParkTetrahedra.cnt_one6": "∀ (k : Nat),   Eq     (instHMul.hMul 120       (EastHendriksenParkTetrahedra.cnt         (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 List.nil)))))) k))     (instHMul.hMul       (instHMul.hMul (instHMul.hMul (instHMul.hMul (instHAdd.hAdd k 1) (instHAdd.hAdd k 2)) (instHAdd.hAdd k 3))         (instHAdd.hAdd k 4))       (instHAdd.hAdd k 5))",
+      "EastHendriksenParkTetrahedra.cnt_two3": "∀ (j : Nat),   And     (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 2 (List.cons 1 (List.cons 1 List.nil))) (instHMul.hMul 2 j))       (instHPow.hPow (instHAdd.hAdd j 1) 2))     (Eq       (EastHendriksenParkTetrahedra.cnt (List.cons 2 (List.cons 1 (List.cons 1 List.nil)))         (instHAdd.hAdd (instHMul.hMul 2 j) 1))       (instHMul.hMul (instHAdd.hAdd j 1) (instHAdd.hAdd j 2)))",
+      "EastHendriksenParkTetrahedra.cnt_two4": "∀ (j : Nat),   And     (Eq       (instHMul.hMul 6         (EastHendriksenParkTetrahedra.cnt (List.cons 2 (List.cons 2 (List.cons 1 (List.cons 1 List.nil))))           (instHMul.hMul 2 j)))       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd j 1) (instHAdd.hAdd j 2)) (instHAdd.hAdd (instHMul.hMul 2 j) 3)))     (Eq       (instHMul.hMul 3         (EastHendriksenParkTetrahedra.cnt (List.cons 2 (List.cons 2 (List.cons 1 (List.cons 1 List.nil))))           (instHAdd.hAdd (instHMul.hMul 2 j) 1)))       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd j 1) (instHAdd.hAdd j 2)) (instHAdd.hAdd j 3)))",
+      "EastHendriksenParkTetrahedra.cnt_three1": "∀ (j : Nat),   And (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 3 List.nil) (instHMul.hMul 3 j)) 1)     (And (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 3 List.nil) (instHAdd.hAdd (instHMul.hMul 3 j) 1)) 0)       (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 3 List.nil) (instHAdd.hAdd (instHMul.hMul 3 j) 2)) 0))",
+      "EastHendriksenParkTetrahedra.cnt_three2": "∀ (j : Nat),   And     (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 3 (List.cons 3 List.nil)) (instHMul.hMul 3 j)) (instHAdd.hAdd j 1))     (And       (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 3 (List.cons 3 List.nil)) (instHAdd.hAdd (instHMul.hMul 3 j) 1))         0)       (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 3 (List.cons 3 List.nil)) (instHAdd.hAdd (instHMul.hMul 3 j) 2))         0))",
+      "EastHendriksenParkTetrahedra.cnt_two1": "∀ (j : Nat),   And (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 2 List.nil) (instHMul.hMul 2 j)) 1)     (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 2 List.nil) (instHAdd.hAdd (instHMul.hMul 2 j) 1)) 0)",
+      "EastHendriksenParkTetrahedra.cnt_four2": "∀ (j : Nat),   And     (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 4 (List.cons 2 List.nil)) (instHMul.hMul 4 j)) (instHAdd.hAdd j 1))     (And       (Eq (EastHendriksenParkTetrahedra.cnt (List.cons 4 (List.cons 2 List.nil)) (instHAdd.hAdd (instHMul.hMul 4 j) 1))         0)       (And         (Eq           (EastHendriksenParkTetrahedra.cnt (List.cons 4 (List.cons 2 List.nil)) (instHAdd.hAdd (instHMul.hMul 4 j) 2))           (instHAdd.hAdd j 1))         (Eq           (EastHendriksenParkTetrahedra.cnt (List.cons 4 (List.cons 2 List.nil)) (instHAdd.hAdd (instHMul.hMul 4 j) 3))           0)))",
+      "EastHendriksenParkTetrahedra.eq_mk6": "∀ {e : EastHendriksenParkTetrahedra.Mat},   (∀ (i j : Fin 4), Eq (e i j) (e j i)) →     (∀ (i : Fin 4), Eq (e i i) 0) →       Eq e (EastHendriksenParkTetrahedra.mk6 (e 0 1) (e 0 2) (e 0 3) (e 1 2) (e 1 3) (e 2 3))",
+      "EastHendriksenParkTetrahedra.zx_finite": "∀ (σ : Equiv.Perm (Fin 4)) (k : Nat), (EastHendriksenParkTetrahedra.Zx σ k).Finite",
+      "EastHendriksenParkTetrahedra.fx_eq_zx": "∀ {σ : Equiv.Perm (Fin 4)} {k : Nat},   instLTNat.lt k 6 → Eq (EastHendriksenParkTetrahedra.Fx σ k) (EastHendriksenParkTetrahedra.Zx σ k)",
+      "EastHendriksenParkTetrahedra.fx_add": "∀ {σ : Equiv.Perm (Fin 4)} {k : Nat},   Eq (EastHendriksenParkTetrahedra.Fx σ (instHAdd.hAdd k 6))     (Set.instUnion.union (EastHendriksenParkTetrahedra.Zx σ (instHAdd.hAdd k 6))       (Set.image EastHendriksenParkTetrahedra.raise (EastHendriksenParkTetrahedra.Fx σ k)))",
+      "EastHendriksenParkTetrahedra.raise_inj": "∀ {σ : Equiv.Perm (Fin 4)} {k : Nat}, Set.InjOn EastHendriksenParkTetrahedra.raise (EastHendriksenParkTetrahedra.Fx σ k)",
+      "EastHendriksenParkTetrahedra.fx_finite": "∀ (σ : Equiv.Perm (Fin 4)) (k : Nat), (EastHendriksenParkTetrahedra.Fx σ k).Finite",
+      "EastHendriksenParkTetrahedra.ncard_fx_add": "∀ (σ : Equiv.Perm (Fin 4)) (k : Nat),   Eq (EastHendriksenParkTetrahedra.Fx σ (instHAdd.hAdd k 6)).ncard     (instHAdd.hAdd (EastHendriksenParkTetrahedra.Zx σ (instHAdd.hAdd k 6)).ncard       (EastHendriksenParkTetrahedra.Fx σ k).ncard)",
+      "EastHendriksenParkTetrahedra.fx_rep0": "∀ (k : Nat),   Eq (EastHendriksenParkTetrahedra.Fx (EastHendriksenParkTetrahedra.rep 0) k).ncard     (EastHendriksenParkTetrahedra.cnt       (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 List.nil)))))) k)",
+      "EastHendriksenParkTetrahedra.fx_rep1": "∀ (k : Nat),   Eq (EastHendriksenParkTetrahedra.Fx (EastHendriksenParkTetrahedra.rep 1) k).ncard     (EastHendriksenParkTetrahedra.cnt (List.cons 2 (List.cons 2 (List.cons 1 (List.cons 1 List.nil)))) k)",
+      "EastHendriksenParkTetrahedra.fx_rep2": "∀ (k : Nat),   Eq (EastHendriksenParkTetrahedra.Fx (EastHendriksenParkTetrahedra.rep 2) k).ncard     (EastHendriksenParkTetrahedra.cnt (List.cons 2 (List.cons 2 (List.cons 1 (List.cons 1 List.nil)))) k)",
+      "EastHendriksenParkTetrahedra.fx_rep3": "∀ (k : Nat),   Eq (EastHendriksenParkTetrahedra.Fx (EastHendriksenParkTetrahedra.rep 3) k).ncard     (EastHendriksenParkTetrahedra.cnt (List.cons 3 (List.cons 3 List.nil)) k)",
+      "EastHendriksenParkTetrahedra.fx_rep4": "∀ (k : Nat),   Eq (EastHendriksenParkTetrahedra.Fx (EastHendriksenParkTetrahedra.rep 4) k).ncard     (EastHendriksenParkTetrahedra.cnt (List.cons 4 (List.cons 2 List.nil)) k)",
+      "EastHendriksenParkTetrahedra.zx_rep0": "∀ {k : Nat},   instLENat.le 1 k →     Eq (instHMul.hMul 4 (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep 0) k).ncard)       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow k 4) (instHMul.hMul 15 (instHPow.hPow k 2))) 8)",
+      "EastHendriksenParkTetrahedra.zx_rep_two": "∀ {i : Fin 5},   (∀ (k : Nat),       Eq (EastHendriksenParkTetrahedra.Fx (EastHendriksenParkTetrahedra.rep i) k).ncard         (EastHendriksenParkTetrahedra.cnt (List.cons 2 (List.cons 2 (List.cons 1 (List.cons 1 List.nil)))) k)) →     ∀ {k : Nat},       instLENat.le 1 k →         Eq           (instHAdd.hAdd             (instHMul.hMul 4 (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep i) k).ncard)             (instHMul.hMul 3 (instHMod.hMod k 2)))           (instHAdd.hAdd (instHMul.hMul 3 (instHPow.hPow k 2)) 8)",
+      "EastHendriksenParkTetrahedra.cnt_three2'": "∀ (k : Nat),   Eq (EastHendriksenParkTetrahedra.cnt (List.cons 3 (List.cons 3 List.nil)) k)     (ite (Eq (instHMod.hMod k 3) 0) (instHAdd.hAdd (instHDiv.hDiv k 3) 1) 0)",
+      "EastHendriksenParkTetrahedra.cnt_four2'": "∀ (k : Nat),   Eq (EastHendriksenParkTetrahedra.cnt (List.cons 4 (List.cons 2 List.nil)) k)     (ite (Eq (instHMod.hMod k 2) 0) (instHAdd.hAdd (instHDiv.hDiv k 4) 1) 0)",
+      "EastHendriksenParkTetrahedra.zx_rep3": "∀ {k : Nat},   instLENat.le 1 k →     Eq (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep 3) k).ncard       (ite (Eq (instHMod.hMod k 3) 0) 2 0)",
+      "EastHendriksenParkTetrahedra.zx_rep4": "∀ {k : Nat},   instLENat.le 1 k →     Eq (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep 4) k).ncard       (ite (Eq (instHMod.hMod k 4) 0) 2 (ite (Eq (instHMod.hMod k 4) 2) 1 0))",
+      "EastHendriksenParkTetrahedra.exists_conj": "∀ (σ : Equiv.Perm (Fin 4)),   Exists fun τ =>     ∀ (i : Fin 4),       Eq (EquivLike.toFunLike.coe σ (EquivLike.toFunLike.coe τ i))         (EquivLike.toFunLike.coe τ           (EquivLike.toFunLike.coe (EastHendriksenParkTetrahedra.rep (EastHendriksenParkTetrahedra.cls σ)) i))",
+      "EastHendriksenParkTetrahedra.cls_card": "And (Eq (Finset.filter (fun σ => Eq (EastHendriksenParkTetrahedra.cls σ) 0) Finset.univ).card 1)   (And (Eq (Finset.filter (fun σ => Eq (EastHendriksenParkTetrahedra.cls σ) 1) Finset.univ).card 6)     (And (Eq (Finset.filter (fun σ => Eq (EastHendriksenParkTetrahedra.cls σ) 2) Finset.univ).card 3)       (And (Eq (Finset.filter (fun σ => Eq (EastHendriksenParkTetrahedra.cls σ) 3) Finset.univ).card 8)         (Eq (Finset.filter (fun σ => Eq (EastHendriksenParkTetrahedra.cls σ) 4) Finset.univ).card 6))))",
+      "EastHendriksenParkTetrahedra.zx_conj": "∀ {σ τ ρ : Equiv.Perm (Fin 4)},   (∀ (i : Fin 4),       Eq (EquivLike.toFunLike.coe σ (EquivLike.toFunLike.coe τ i))         (EquivLike.toFunLike.coe τ (EquivLike.toFunLike.coe ρ i))) →     ∀ (k : Nat), Eq (EastHendriksenParkTetrahedra.Zx σ k).ncard (EastHendriksenParkTetrahedra.Zx ρ k).ncard",
+      "EastHendriksenParkTetrahedra.burnside": "∀ (k : Nat),   Eq (Finset.univ.sum fun σ => (EastHendriksenParkTetrahedra.Zx σ k).ncard)     (instHMul.hMul (EastHendriksenParkTetrahedra.deficitOrbits k) 24)",
+      "EastHendriksenParkTetrahedra.burnside'": "∀ (k : Nat),   Eq (instHMul.hMul (EastHendriksenParkTetrahedra.deficitOrbits k) 24)     (instHAdd.hAdd       (instHAdd.hAdd         (instHAdd.hAdd           (instHAdd.hAdd (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep 0) k).ncard             (instHMul.hMul 6 (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep 1) k).ncard))           (instHMul.hMul 3 (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep 2) k).ncard))         (instHMul.hMul 8 (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep 3) k).ncard))       (instHMul.hMul 6 (EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.rep 4) k).ncard))",
+      "EastHendriksenParkTetrahedra.allLe_iff": "∀ {n : Nat} {f : Nat → Bool},   Iff (Eq (EastHendriksenParkTetrahedra.allLe n f) Bool.true) (∀ (i : Nat), instLENat.le i n → Eq (f i) Bool.true)",
+      "EastHendriksenParkTetrahedra.cmPos_iff": "∀ {a₁ a₂ b₁ b₂ c₁ c₂ : Nat},   Eq (EastHendriksenParkTetrahedra.cmPos a₁ a₂ b₁ b₂ c₁ c₂) Bool.true →     Int.instLTInt.lt 0 (EastHendriksenParkTetrahedra.cm a₁.cast a₂.cast b₁.cast b₂.cast c₁.cast c₂.cast)",
+      "EastHendriksenParkTetrahedra.paws29_rel": "∀ (u : Nat),   SetLike.instMembership.mem (Finset.Icc 12 16) u →     And       (Exists fun c =>         And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)           (Exists fun σ =>             ∀ (i j : Fin 4),               Eq (c i j)                 (EastHendriksenParkTetrahedra.mk6 0 u (instHSub.hSub 28 u) 0 0 0 (EquivLike.toFunLike.coe σ i)                   (EquivLike.toFunLike.coe σ j))))       (And         (Exists fun c =>           And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)             (Exists fun σ =>               ∀ (i j : Fin 4),                 Eq (c i j)                   (EastHendriksenParkTetrahedra.mk6 0 u 0 (instHSub.hSub 28 u) 0 0 (EquivLike.toFunLike.coe σ i)                     (EquivLike.toFunLike.coe σ j))))         (And           (Exists fun c =>             And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)               (Exists fun σ =>                 ∀ (i j : Fin 4),                   Eq (c i j)                     (EastHendriksenParkTetrahedra.mk6 0 u 0 0 0 (instHSub.hSub 28 u) (EquivLike.toFunLike.coe σ i)                       (EquivLike.toFunLike.coe σ j))))           (And             (Exists fun c =>               And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)                 (Exists fun σ =>                   ∀ (i j : Fin 4),                     Eq (c i j)                       (EastHendriksenParkTetrahedra.mk6 0 0 u 0 (instHSub.hSub 28 u) 0 (EquivLike.toFunLike.coe σ i)                         (EquivLike.toFunLike.coe σ j))))             (And               (Exists fun c =>                 And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)                   (Exists fun σ =>                     ∀ (i j : Fin 4),                       Eq (c i j)                         (EastHendriksenParkTetrahedra.mk6 0 0 u 0 0 (instHSub.hSub 28 u) (EquivLike.toFunLike.coe σ i)                           (EquivLike.toFunLike.coe σ j))))               (And                 (Exists fun c =>                   And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)                     (Exists fun σ =>                       ∀ (i j : Fin 4),                         Eq (c i j)                           (EastHendriksenParkTetrahedra.mk6 0 0 0 u (instHSub.hSub 28 u) 0 (EquivLike.toFunLike.coe σ i)                             (EquivLike.toFunLike.coe σ j))))                 (And                   (Exists fun c =>                     And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)                       (Exists fun σ =>                         ∀ (i j : Fin 4),                           Eq (c i j)                             (EastHendriksenParkTetrahedra.mk6 0 0 0 u 0 (instHSub.hSub 28 u)                               (EquivLike.toFunLike.coe σ i) (EquivLike.toFunLike.coe σ j))))                   (Exists fun c =>                     And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)                       (Exists fun σ =>                         ∀ (i j : Fin 4),                           Eq (c i j)                             (EastHendriksenParkTetrahedra.mk6 0 0 0 0 u (instHSub.hSub 28 u)                               (EquivLike.toFunLike.coe σ i) (EquivLike.toFunLike.coe σ j))))))))))",
+      "EastHendriksenParkTetrahedra.paws29_mem": "∀ (c : EastHendriksenParkTetrahedra.Mat),   SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c →     And (EastHendriksenParkTetrahedra.IsDeficit 28 c)       (Not (Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef 29 28) c))",
+      "EastHendriksenParkTetrahedra.paws29_inj": "∀ (c : EastHendriksenParkTetrahedra.Mat),   SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c →     ∀ (c' : EastHendriksenParkTetrahedra.Mat),       SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c' →         (Exists fun σ => ∀ (i j : Fin 4), Eq (c i j) (c' (EquivLike.toFunLike.coe σ i) (EquivLike.toFunLike.coe σ j))) →           Eq c c'",
+      "EastHendriksenParkTetrahedra.exists_perm_pair'": "∀ (i j : Fin 4), Ne i j → Exists fun σ => And (Eq (EquivLike.toFunLike.coe σ 0) i) (Eq (EquivLike.toFunLike.coe σ 1) j)",
+      "EastHendriksenParkTetrahedra.mem_or_paw": "∀ {e : EastHendriksenParkTetrahedra.Mat},   EastHendriksenParkTetrahedra.IsDeficit 28 e →     Eq (e 0 1) 0 →       Or (Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef 29 28) e)         (Exists fun c =>           And (SetLike.instMembership.mem EastHendriksenParkTetrahedra.paws29 c)             (EastHendriksenParkTetrahedra.MatRel c e))",
+      "EastHendriksenParkTetrahedra.bad_orbits": "Eq   (EastHendriksenParkTetrahedra.orbitCount     (Set.instSDiff.sdiff (Set.ofPred fun e => EastHendriksenParkTetrahedra.IsDeficit 28 e)       (EastHendriksenParkTetrahedra.realDef 29 28)))   3",
+      "EastHendriksenParkTetrahedra.deficitOrbits_28": "Eq (EastHendriksenParkTetrahedra.deficitOrbits 28) 6747",
+      "EastHendriksenParkTetrahedra.tetraCount_29_146": "Eq (EastHendriksenParkTetrahedra.tetraCount 29 146) 6744",
+      "EastHendriksenParkTetrahedra.MatRel.refl": "∀ (e : EastHendriksenParkTetrahedra.Mat), EastHendriksenParkTetrahedra.MatRel e e",
+      "EastHendriksenParkTetrahedra.MatRel.symm": "∀ {e f : EastHendriksenParkTetrahedra.Mat},   EastHendriksenParkTetrahedra.MatRel e f → EastHendriksenParkTetrahedra.MatRel f e",
+      "EastHendriksenParkTetrahedra.MatRel.trans": "∀ {e f g : EastHendriksenParkTetrahedra.Mat},   EastHendriksenParkTetrahedra.MatRel e f →     EastHendriksenParkTetrahedra.MatRel f g → EastHendriksenParkTetrahedra.MatRel e g",
+      "EastHendriksenParkTetrahedra.matRel_equiv": "∀ (S : Set EastHendriksenParkTetrahedra.Mat), Equivalence fun e f => EastHendriksenParkTetrahedra.MatRel e.val f.val",
+      "EastHendriksenParkTetrahedra.card_quot_eq": "∀ {A : Type u_1} {B : Type u_2} {r : A → A → Prop} {s : B → B → Prop},   Equivalence s →     ∀ (f : A → B),       (∀ (a b : A), Iff (r a b) (s (f a) (f b))) →         (∀ (b : B), Exists fun a => s (f a) b) → Eq (Nat.card (Quot r)) (Nat.card (Quot s))",
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq": "∀ (k : Nat),   Eq (EastHendriksenParkTetrahedra.deficitOrbits k)     (EastHendriksenParkTetrahedra.orbitCount (Set.ofPred fun e => EastHendriksenParkTetrahedra.IsDeficit k e))",
+      "EastHendriksenParkTetrahedra.finite_quot": "∀ {S : Set EastHendriksenParkTetrahedra.Mat},   S.Finite → Finite (Quot fun e f => EastHendriksenParkTetrahedra.MatRel e.val f.val)",
+      "EastHendriksenParkTetrahedra.orbitCount_mono": "∀ {S T : Set EastHendriksenParkTetrahedra.Mat},   T.Finite →     Set.instLE.le S T →       And (instLENat.le (EastHendriksenParkTetrahedra.orbitCount S) (EastHendriksenParkTetrahedra.orbitCount T))         (Eq (EastHendriksenParkTetrahedra.orbitCount S) (EastHendriksenParkTetrahedra.orbitCount T) →           ∀ (e : EastHendriksenParkTetrahedra.Mat),             Set.instMembership.mem T e →               Exists fun f => And (Set.instMembership.mem S f) (EastHendriksenParkTetrahedra.MatRel f e))",
+      "EastHendriksenParkTetrahedra.orbitCount_eq_iff": "∀ {S T : Set EastHendriksenParkTetrahedra.Mat},   T.Finite →     Set.instLE.le S T →       (∀ (e f : EastHendriksenParkTetrahedra.Mat),           EastHendriksenParkTetrahedra.MatRel e f → Set.instMembership.mem S e → Set.instMembership.mem S f) →         Iff (Eq (EastHendriksenParkTetrahedra.orbitCount S) (EastHendriksenParkTetrahedra.orbitCount T)) (Eq S T)",
+      "EastHendriksenParkTetrahedra.orbitCount_add_diff": "∀ {S T : Set EastHendriksenParkTetrahedra.Mat},   T.Finite →     Set.instLE.le S T →       (∀ (e f : EastHendriksenParkTetrahedra.Mat),           EastHendriksenParkTetrahedra.MatRel e f → Set.instMembership.mem S e → Set.instMembership.mem S f) →         Eq           (instHAdd.hAdd (EastHendriksenParkTetrahedra.orbitCount S)             (EastHendriksenParkTetrahedra.orbitCount (Set.instSDiff.sdiff T S)))           (EastHendriksenParkTetrahedra.orbitCount T)",
+      "EastHendriksenParkTetrahedra.orbitCount_eq_card": "∀ {S : Set EastHendriksenParkTetrahedra.Mat} (C : Finset EastHendriksenParkTetrahedra.Mat),   (∀ (c : EastHendriksenParkTetrahedra.Mat), SetLike.instMembership.mem C c → Set.instMembership.mem S c) →     (∀ (e : EastHendriksenParkTetrahedra.Mat),         Set.instMembership.mem S e →           Exists fun c => And (SetLike.instMembership.mem C c) (EastHendriksenParkTetrahedra.MatRel c e)) →       (∀ (c : EastHendriksenParkTetrahedra.Mat),           SetLike.instMembership.mem C c →             ∀ (c' : EastHendriksenParkTetrahedra.Mat),               SetLike.instMembership.mem C c' → EastHendriksenParkTetrahedra.MatRel c c' → Eq c c') →         Eq (EastHendriksenParkTetrahedra.orbitCount S) C.card",
+      "EastHendriksenParkTetrahedra.IsDeficit.le": "∀ {k : Nat} {e : EastHendriksenParkTetrahedra.Mat},   EastHendriksenParkTetrahedra.IsDeficit k e → ∀ (i j : Fin 4), instLENat.le (e i j) k",
+      "EastHendriksenParkTetrahedra.finite_deficit": "∀ (k : Nat), (Set.ofPred fun e => EastHendriksenParkTetrahedra.IsDeficit k e).Finite",
+      "EastHendriksenParkTetrahedra.cm_cast": "∀ (a₁ a₂ b₁ b₂ c₁ c₂ : Int),   Eq (EastHendriksenParkTetrahedra.cm a₁ a₂ b₁ b₂ c₁ c₂).cast     (EastHendriksenParkTetrahedra.cm a₁.cast a₂.cast b₁.cast b₂.cast c₁.cast c₂.cast)",
+      "EastHendriksenParkTetrahedra.realizable_nat": "∀ {m : EastHendriksenParkTetrahedra.Mat},   (∀ (i j : Fin 4), Ne i j → instLTNat.lt 0 (m i j)) →     Iff       (EastHendriksenParkTetrahedra.Realizable (m 0 1).cast (m 2 3).cast (m 0 2).cast (m 1 3).cast (m 0 3).cast         (m 1 2).cast)       (EastHendriksenParkTetrahedra.Good m)",
+      "EastHendriksenParkTetrahedra.compl_rel": "∀ {d : Nat} {e f : EastHendriksenParkTetrahedra.Mat},   EastHendriksenParkTetrahedra.MatRel e f →     EastHendriksenParkTetrahedra.MatRel (EastHendriksenParkTetrahedra.compl d e)       (EastHendriksenParkTetrahedra.compl d f)",
+      "EastHendriksenParkTetrahedra.compl_ne": "∀ {d : Nat} {e : EastHendriksenParkTetrahedra.Mat} {i j : Fin 4},   Ne i j → Eq (EastHendriksenParkTetrahedra.compl d e i j) (instHSub.hSub d (e i j))",
+      "EastHendriksenParkTetrahedra.natDist_cast": "∀ {d n : Nat} {p : Fin 4 → EastHendriksenParkTetrahedra.E3},   EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n p →     ∀ (i j : Fin 4),       Eq (EastHendriksenParkTetrahedra.natDist p i j).cast ((PiLp.instDist 2 fun x => Real).dist (p i) (p j))",
+      "EastHendriksenParkTetrahedra.sameShape_iff": "∀ {d n : Nat} {p q : Fin 4 → EastHendriksenParkTetrahedra.E3},   EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n p →     EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n q →       Iff (EastHendriksenParkTetrahedra.SameShape p q)         (EastHendriksenParkTetrahedra.MatRel (EastHendriksenParkTetrahedra.natDist p)           (EastHendriksenParkTetrahedra.natDist q))",
+      "EastHendriksenParkTetrahedra.dist_pos_of_tet": "∀ {d n : Nat} {p : Fin 4 → EastHendriksenParkTetrahedra.E3},   EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n p →     ∀ {i j : Fin 4}, Ne i j → Real.instLT.lt 0 ((PiLp.instDist 2 fun x => Real).dist (p i) (p j))",
+      "EastHendriksenParkTetrahedra.compl_compl": "∀ {d : Nat} {e : EastHendriksenParkTetrahedra.Mat},   (∀ (i : Fin 4), Eq (e i i) 0) →     (∀ (i j : Fin 4), instLENat.le (e i j) d) →       Eq (EastHendriksenParkTetrahedra.compl d (EastHendriksenParkTetrahedra.compl d e)) e",
+      "EastHendriksenParkTetrahedra.compl_natDist_mem": "∀ {d k : Nat},   instLENat.le k (instHMul.hMul 6 d) →     ∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3},       EastHendriksenParkTetrahedra.IsIntegerTetrahedron d (instHSub.hSub (instHMul.hMul 6 d) k) p →         Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k)           (EastHendriksenParkTetrahedra.compl d (EastHendriksenParkTetrahedra.natDist p))",
+      "EastHendriksenParkTetrahedra.exists_tet": "∀ {d k : Nat} {e : EastHendriksenParkTetrahedra.Mat},   Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) e →     Exists fun p =>       And (EastHendriksenParkTetrahedra.IsIntegerTetrahedron d (instHSub.hSub (instHMul.hMul 6 d) k) p)         (Eq (EastHendriksenParkTetrahedra.compl d (EastHendriksenParkTetrahedra.natDist p)) e)",
+      "EastHendriksenParkTetrahedra.tetraCount_eq": "∀ {d k : Nat},   instLENat.le k (instHMul.hMul 6 d) →     Eq (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k))       (EastHendriksenParkTetrahedra.orbitCount (EastHendriksenParkTetrahedra.realDef d k))",
+      "EastHendriksenParkTetrahedra.realDef_subset": "∀ (d k : Nat),   Set.instLE.le (EastHendriksenParkTetrahedra.realDef d k)     (Set.ofPred fun e => EastHendriksenParkTetrahedra.IsDeficit k e)",
+      "EastHendriksenParkTetrahedra.realDef_rel": "∀ {d k : Nat},   instLENat.le k (instHMul.hMul 6 d) →     ∀ {e f : EastHendriksenParkTetrahedra.Mat},       EastHendriksenParkTetrahedra.MatRel e f →         Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) e →           Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) f",
+      "EastHendriksenParkTetrahedra.tetraCount_le": "∀ {d k : Nat},   instLENat.le k (instHMul.hMul 6 d) →     instLENat.le (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k))       (EastHendriksenParkTetrahedra.deficitOrbits k)",
+      "EastHendriksenParkTetrahedra.tetraCount_eq_iff": "∀ {d k : Nat},   instLENat.le k (instHMul.hMul 6 d) →     Iff       (Eq (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k))         (EastHendriksenParkTetrahedra.deficitOrbits k))       (∀ (e : Fin 4 → Fin 4 → Nat),         EastHendriksenParkTetrahedra.IsDeficit k e →           Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) e)",
+      "EastHendriksenParkTetrahedra.tetraCount_add": "∀ {d k : Nat},   instLENat.le k (instHMul.hMul 6 d) →     Eq       (instHAdd.hAdd (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k))         (EastHendriksenParkTetrahedra.orbitCount           (Set.instSDiff.sdiff (Set.ofPred fun e => EastHendriksenParkTetrahedra.IsDeficit k e)             (EastHendriksenParkTetrahedra.realDef d k))))       (EastHendriksenParkTetrahedra.deficitOrbits k)",
+      "EastHendriksenParkTetrahedra.mem_realDef_of_lt": "∀ {d k : Nat},   Real.instLT.lt k.cast (instHMul.hMul (instHSub.hSub 2 EastHendriksenParkTetrahedra.alpha) d.cast) →     ∀ {e : EastHendriksenParkTetrahedra.Mat},       EastHendriksenParkTetrahedra.IsDeficit k e → Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) e",
+      "EastHendriksenParkTetrahedra.dist_sq_eq": "∀ (u v : EastHendriksenParkTetrahedra.E3),   Eq (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist u v) 2)     (instHAdd.hAdd       (instHAdd.hAdd (instHPow.hPow (instHSub.hSub (u.ofLp 0) (v.ofLp 0)) 2)         (instHPow.hPow (instHSub.hSub (u.ofLp 1) (v.ofLp 1)) 2))       (instHPow.hPow (instHSub.hSub (u.ofLp 2) (v.ofLp 2)) 2))",
+      "EastHendriksenParkTetrahedra.affineIndependent_iff_vdet": "∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3),   Iff (AffineIndependent Real p) (Ne (EastHendriksenParkTetrahedra.vdet p) 0)",
+      "EastHendriksenParkTetrahedra.cm_poly": "∀ (u0 u1 u2 v0 v1 v2 t0 t1 t2 : Real),   Eq     (EastHendriksenParkTetrahedra.cm       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow u0 2) (instHPow.hPow u1 2)) (instHPow.hPow u2 2))       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow (instHSub.hSub v0 t0) 2) (instHPow.hPow (instHSub.hSub v1 t1) 2))         (instHPow.hPow (instHSub.hSub v2 t2) 2))       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow v0 2) (instHPow.hPow v1 2)) (instHPow.hPow v2 2))       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow (instHSub.hSub u0 t0) 2) (instHPow.hPow (instHSub.hSub u1 t1) 2))         (instHPow.hPow (instHSub.hSub u2 t2) 2))       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow t0 2) (instHPow.hPow t1 2)) (instHPow.hPow t2 2))       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow (instHSub.hSub u0 v0) 2) (instHPow.hPow (instHSub.hSub u1 v1) 2))         (instHPow.hPow (instHSub.hSub u2 v2) 2)))     (instHMul.hMul 4       (instHPow.hPow         (instHAdd.hAdd           (instHSub.hSub (instHMul.hMul u0 (instHSub.hSub (instHMul.hMul v1 t2) (instHMul.hMul v2 t1)))             (instHMul.hMul u1 (instHSub.hSub (instHMul.hMul v0 t2) (instHMul.hMul v2 t0))))           (instHMul.hMul u2 (instHSub.hSub (instHMul.hMul v0 t1) (instHMul.hMul v1 t0))))         2))",
+      "EastHendriksenParkTetrahedra.cm_eq_vdet": "∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3),   Eq     (EastHendriksenParkTetrahedra.cm (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist (p 0) (p 1)) 2)       (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist (p 2) (p 3)) 2)       (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist (p 0) (p 2)) 2)       (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist (p 1) (p 3)) 2)       (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist (p 0) (p 3)) 2)       (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist (p 1) (p 2)) 2))     (instHMul.hMul 4 (instHPow.hPow (EastHendriksenParkTetrahedra.vdet p) 2))",
+      "EastHendriksenParkTetrahedra.exists_frame": "∀ {x01 x23 x02 x13 x03 x12 : Real},   Real.instLT.lt 0 x01 →     Real.instLT.lt 0 x02 →       Real.instLT.lt 0 x12 →         EastHendriksenParkTetrahedra.Tri x01 x02 x12 →           Exists fun y =>             Exists fun z =>               Exists fun p =>                 Exists fun q =>                   And (Real.instLT.lt 0 z)                     (And (Eq (instHAdd.hAdd (instHPow.hPow y 2) (instHPow.hPow z 2)) (instHPow.hPow x02 2))                       (And                         (Eq (instHAdd.hAdd (instHPow.hPow (instHSub.hSub x01 y) 2) (instHPow.hPow z 2))                           (instHPow.hPow x12 2))                         (And                           (Eq (instHMul.hMul (instHMul.hMul 2 x01) p)                             (instHSub.hSub (instHAdd.hAdd (instHPow.hPow x01 2) (instHPow.hPow x03 2))                               (instHPow.hPow x13 2)))                           (And                             (Eq (instHMul.hMul 2 (instHAdd.hAdd (instHMul.hMul y p) (instHMul.hMul z q)))                               (instHSub.hSub (instHAdd.hAdd (instHPow.hPow x02 2) (instHPow.hPow x03 2))                                 (instHPow.hPow x23 2)))                             (Eq                               (instHMul.hMul (instHMul.hMul (instHMul.hMul 4 (instHPow.hPow x01 2)) (instHPow.hPow z 2))                                 (instHSub.hSub (instHSub.hSub (instHPow.hPow x03 2) (instHPow.hPow p 2))                                   (instHPow.hPow q 2)))                               (EastHendriksenParkTetrahedra.cm (instHPow.hPow x01 2) (instHPow.hPow x23 2)                                 (instHPow.hPow x02 2) (instHPow.hPow x13 2) (instHPow.hPow x03 2)                                 (instHPow.hPow x12 2)))))))",
+      "EastHendriksenParkTetrahedra.tri_of_vdet": "∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3},   Ne (EastHendriksenParkTetrahedra.vdet p) 0 →     EastHendriksenParkTetrahedra.Tri ((PiLp.instDist 2 fun x => Real).dist (p 0) (p 1))       ((PiLp.instDist 2 fun x => Real).dist (p 0) (p 2)) ((PiLp.instDist 2 fun x => Real).dist (p 1) (p 2))",
+      "EastHendriksenParkTetrahedra.realizable_iff": "∀ {x01 x23 x02 x13 x03 x12 : Real},   Real.instLT.lt 0 x01 →     Real.instLT.lt 0 x23 →       Real.instLT.lt 0 x02 →         Real.instLT.lt 0 x13 →           Real.instLT.lt 0 x03 →             Real.instLT.lt 0 x12 →               Iff (EastHendriksenParkTetrahedra.Realizable x01 x23 x02 x13 x03 x12)                 (And (EastHendriksenParkTetrahedra.Tri x01 x02 x12)                   (Real.instLT.lt 0                     (EastHendriksenParkTetrahedra.cm (instHPow.hPow x01 2) (instHPow.hPow x23 2) (instHPow.hPow x02 2)                       (instHPow.hPow x13 2) (instHPow.hPow x03 2) (instHPow.hPow x12 2))))",
+      "EastHendriksenParkTetrahedra.pull_sum": "∀ {e : EastHendriksenParkTetrahedra.Mat},   (∀ (i j : Fin 4), Eq (e i j) (e j i)) →     (∀ (i : Fin 4), Eq (e i i) 0) →       ∀ (σ : Equiv.Perm (Fin 4)),         Eq           (instHAdd.hAdd             (instHAdd.hAdd               (instHAdd.hAdd                 (instHAdd.hAdd                   (instHAdd.hAdd (EastHendriksenParkTetrahedra.pull e σ 0 1)                     (EastHendriksenParkTetrahedra.pull e σ 0 2))                   (EastHendriksenParkTetrahedra.pull e σ 0 3))                 (EastHendriksenParkTetrahedra.pull e σ 1 2))               (EastHendriksenParkTetrahedra.pull e σ 1 3))             (EastHendriksenParkTetrahedra.pull e σ 2 3))           (instHAdd.hAdd             (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (e 0 1) (e 0 2)) (e 0 3)) (e 1 2)) (e 1 3))             (e 2 3))",
+      "EastHendriksenParkTetrahedra.IsDeficit.pull": "∀ {k : Nat} {e : EastHendriksenParkTetrahedra.Mat},   EastHendriksenParkTetrahedra.IsDeficit k e →     ∀ (σ : Equiv.Perm (Fin 4)), EastHendriksenParkTetrahedra.IsDeficit k (EastHendriksenParkTetrahedra.pull e σ)",
+      "EastHendriksenParkTetrahedra.compl_sum": "∀ {d k : Nat} {e : EastHendriksenParkTetrahedra.Mat},   EastHendriksenParkTetrahedra.IsDeficit k e →     (∀ (i j : Fin 4), instLTNat.lt (e i j) d) →       Eq         (instHAdd.hAdd           (instHAdd.hAdd             (instHAdd.hAdd               (instHAdd.hAdd                 (instHAdd.hAdd                   (instHAdd.hAdd (EastHendriksenParkTetrahedra.compl d e 0 1)                     (EastHendriksenParkTetrahedra.compl d e 2 3))                   (EastHendriksenParkTetrahedra.compl d e 0 2))                 (EastHendriksenParkTetrahedra.compl d e 1 3))               (EastHendriksenParkTetrahedra.compl d e 0 3))             (EastHendriksenParkTetrahedra.compl d e 1 2))           k)         (instHMul.hMul 6 d)",
+      "EastHendriksenParkTetrahedra.compl_le": "∀ {d : Nat} {e : EastHendriksenParkTetrahedra.Mat} (i j : Fin 4),   instLENat.le (EastHendriksenParkTetrahedra.compl d e i j) d",
+      "EastHendriksenParkTetrahedra.cm_le_of_notMem": "∀ {d k : Nat},   instLTNat.lt k d →     ∀ {e : EastHendriksenParkTetrahedra.Mat},       EastHendriksenParkTetrahedra.IsDeficit k e →         Not (Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) e) →           Real.instLE.le             (EastHendriksenParkTetrahedra.cm (instHPow.hPow (EastHendriksenParkTetrahedra.compl d e 0 1).cast 2)               (instHPow.hPow (EastHendriksenParkTetrahedra.compl d e 2 3).cast 2)               (instHPow.hPow (EastHendriksenParkTetrahedra.compl d e 0 2).cast 2)               (instHPow.hPow (EastHendriksenParkTetrahedra.compl d e 1 3).cast 2)               (instHPow.hPow (EastHendriksenParkTetrahedra.compl d e 0 3).cast 2)               (instHPow.hPow (EastHendriksenParkTetrahedra.compl d e 1 2).cast 2))             0",
+      "EastHendriksenParkTetrahedra.paw_iff": "∀ {d u v : Real},   Real.instLT.lt 0 d →     Real.instLT.lt 0 u →       Real.instLE.le u d →         Real.instLT.lt 0 v →           Real.instLE.le v d →             Iff               (Real.instLE.le                 (instHMul.hMul (instHPow.hPow d 2)                   (instHAdd.hAdd                     (instHSub.hSub                       (instHSub.hSub                         (instHAdd.hAdd (Real.instNeg.neg (instHPow.hPow d 4))                           (instHMul.hMul (instHMul.hMul 2 (instHPow.hPow d 2))                             (instHAdd.hAdd (instHPow.hPow u 2) (instHPow.hPow v 2))))                         (instHPow.hPow u 4))                       (instHPow.hPow v 4))                     (instHMul.hMul (instHPow.hPow u 2) (instHPow.hPow v 2))))                 0)               (Real.instLE.le                 (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow u 2) (instHPow.hPow v 2))                   (instHMul.hMul (Real.sqrt 3) (instHMul.hMul u v)))                 (instHPow.hPow d 2))",
+      "EastHendriksenParkTetrahedra.exists_paw": "∀ {d k : Nat},   instLENat.le 29 d →     ∀ {φ : Real},       Real.instLE.le 0 φ →         Real.instLE.le φ (1 / 500) →           Eq k.cast (instHAdd.hAdd (instHMul.hMul (instHSub.hSub 2 EastHendriksenParkTetrahedra.alpha) d.cast) φ) →             ∀ {e : EastHendriksenParkTetrahedra.Mat},               EastHendriksenParkTetrahedra.IsDeficit k e →                 Not (Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) e) →                   Exists fun x =>                     Exists fun y =>                       And (EastHendriksenParkTetrahedra.LegPair d x y)                         (Eq (instHAdd.hAdd (instHAdd.hAdd x y) k) (instHMul.hMul 2 d))",
+      "EastHendriksenParkTetrahedra.exists_notMem_single": "∀ {d k : Nat},   instLENat.le d k →     Exists fun e =>       And (EastHendriksenParkTetrahedra.IsDeficit k e)         (Not (Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) e))",
+      "EastHendriksenParkTetrahedra.exists_notMem_paw": "∀ {d k x y : Nat},   EastHendriksenParkTetrahedra.LegPair d x y →     Eq (instHAdd.hAdd (instHAdd.hAdd x y) k) (instHMul.hMul 2 d) →       Exists fun e =>         And (EastHendriksenParkTetrahedra.IsDeficit k e)           (Not (Set.instMembership.mem (EastHendriksenParkTetrahedra.realDef d k) e))",
+      "EastHendriksenParkTetrahedra.exists_legs": "∀ {d s : Nat},   instLENat.le 2 d →     instLENat.le 2 s →       instLENat.le s (EastHendriksenParkTetrahedra.legMax d) →         Exists fun x => Exists fun y => And (EastHendriksenParkTetrahedra.LegPair d x y) (Eq (instHAdd.hAdd x y) s)",
+      "EastHendriksenParkTetrahedra.stable_iff": "∀ {d k : Nat},   instLENat.le 2 d →     instLENat.le k (instHMul.hMul 6 d) →       Iff         (Eq (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k))           (EastHendriksenParkTetrahedra.deficitOrbits k))         (instLTNat.lt (instHAdd.hAdd (instHMul.hMul 4 d) (EastHendriksenParkTetrahedra.legMax d))           (instHSub.hSub (instHMul.hMul 6 d) k))",
+      "EastHendriksenParkTetrahedra.half_sin_gap": "∀ {u : Real},   Real.instLE.le 0 u →     Real.instLE.le u (instHDiv.hDiv Real.pi 6) →       Real.instLE.le (instHDiv.hDiv (instHSub.hSub (1 / 2) (Real.sin u)) 2)         (Real.sin (instHDiv.hDiv (instHSub.hSub (instHDiv.hDiv Real.pi 6) u) 2))",
+      "EastHendriksenParkTetrahedra.trig_gap_aux": "∀ {u v c h δ : Real},   Real.instLT.lt 0 h →     Real.instLE.le h (1 / 29) →       Real.instLE.le 0 δ →         Real.instLE.le δ (instHDiv.hDiv h 500) →           Real.instLE.le 0 u →             Real.instLE.le u (instHDiv.hDiv Real.pi 6) →               Real.instLE.le 0 v →                 Real.instLE.le v (instHDiv.hDiv Real.pi 6) →                   Real.instLE.le v u →                     Real.instLE.le (instHMul.hMul 2 (Real.sin u)) (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                       Eq (instHPow.hPow c 2)                           (instHAdd.hAdd                             (instHSub.hSub (instHSub.hSub 3 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 u))))                               (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 v))))                             (instHMul.hMul 2 (Real.cos (instHAdd.hAdd (instHMul.hMul 2 u) (instHMul.hMul 2 v))))) →                         Real.instLT.lt                           (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 (Real.sin u)) (instHMul.hMul 2 (Real.sin v)))                             c)                           (instHSub.hSub (instHAdd.hAdd 1 EastHendriksenParkTetrahedra.alpha) δ)",
+      "EastHendriksenParkTetrahedra.trig_gap": "∀ {u v c h δ : Real},   Real.instLT.lt 0 h →     Real.instLE.le h (1 / 29) →       Real.instLE.le 0 δ →         Real.instLE.le δ (instHDiv.hDiv h 500) →           Real.instLE.le 0 u →             Real.instLE.le u (instHDiv.hDiv Real.pi 6) →               Real.instLE.le 0 v →                 Real.instLE.le v (instHDiv.hDiv Real.pi 6) →                   Real.instLE.le (instHMul.hMul 2 (Real.sin u)) (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                     Real.instLE.le (instHMul.hMul 2 (Real.sin v)) (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                       Eq (instHPow.hPow c 2)                           (instHAdd.hAdd                             (instHSub.hSub (instHSub.hSub 3 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 u))))                               (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 v))))                             (instHMul.hMul 2 (Real.cos (instHAdd.hAdd (instHMul.hMul 2 u) (instHMul.hMul 2 v))))) →                         Real.instLT.lt                           (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 (Real.sin u)) (instHMul.hMul 2 (Real.sin v)))                             c)                           (instHSub.hSub (instHAdd.hAdd 1 EastHendriksenParkTetrahedra.alpha) δ)",
+      "EastHendriksenParkTetrahedra.sideSum_lt_one_side": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m h δ : Real},         Real.instLE.le 0 l →           Real.instLE.le 0 m →             Real.instLT.lt 0 h →               Real.instLE.le h (1 / 29) →                 Real.instLE.le 0 δ →                   Real.instLE.le δ (instHDiv.hDiv h 500) →                     Eq (EastHendriksenParkTetrahedra.s₁ U V l m) 1 →                       Real.instLE.le (EastHendriksenParkTetrahedra.s₂ U V l m) (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                         Real.instLE.le (EastHendriksenParkTetrahedra.s₄ U V l m) (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                           Real.instLT.lt (EastHendriksenParkTetrahedra.sideSum U V l m)                             (instHSub.hSub (instHAdd.hAdd 2 EastHendriksenParkTetrahedra.alpha) δ)",
+      "EastHendriksenParkTetrahedra.sideSum_lt_no_side": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m h δ : Real},         Real.instLE.le 0 l →           Real.instLE.le l 1 →             Real.instLE.le 0 m →               Real.instLE.le m 1 →                 Real.instLT.lt 0 h →                   Real.instLE.le h (1 / 29) →                     Real.instLE.le 0 δ →                       Real.instLE.le δ (instHDiv.hDiv h 500) →                         Real.instLE.le (EastHendriksenParkTetrahedra.s₁ U V l m) (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                           Real.instLE.le (EastHendriksenParkTetrahedra.s₂ U V l m)                               (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                             Real.instLE.le (EastHendriksenParkTetrahedra.s₃ U V l m)                                 (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                               Real.instLE.le (EastHendriksenParkTetrahedra.s₄ U V l m)                                   (instHAdd.hAdd (instHSub.hSub 1 h) δ) →                                 Real.instLT.lt (EastHendriksenParkTetrahedra.sideSum U V l m)                                   (instHSub.hSub (instHAdd.hAdd 2 EastHendriksenParkTetrahedra.alpha) δ)",
+      "EastHendriksenParkTetrahedra.two_sides": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m h δ : Real},         Real.instLE.le 0 l →           Real.instLE.le l 1 →             Real.instLE.le 0 m →               Real.instLE.le m 1 →                 Real.instLT.lt 0 h →                   Real.instLE.le h (1 / 29) →                     Real.instLE.le 0 δ →                       Real.instLE.le δ (instHDiv.hDiv h 500) →                         Real.instLE.le (instHSub.hSub (instHAdd.hAdd 2 EastHendriksenParkTetrahedra.alpha) δ)                             (EastHendriksenParkTetrahedra.sideSum U V l m) →                           Or (Eq (EastHendriksenParkTetrahedra.s₁ U V l m) 1)                               (Real.instLE.le (EastHendriksenParkTetrahedra.s₁ U V l m)                                 (instHAdd.hAdd (instHSub.hSub 1 h) δ)) →                             Or (Eq (EastHendriksenParkTetrahedra.s₂ U V l m) 1)                                 (Real.instLE.le (EastHendriksenParkTetrahedra.s₂ U V l m)                                   (instHAdd.hAdd (instHSub.hSub 1 h) δ)) →                               Or (Eq (EastHendriksenParkTetrahedra.s₃ U V l m) 1)                                   (Real.instLE.le (EastHendriksenParkTetrahedra.s₃ U V l m)                                     (instHAdd.hAdd (instHSub.hSub 1 h) δ)) →                                 Or (Eq (EastHendriksenParkTetrahedra.s₄ U V l m) 1)                                     (Real.instLE.le (EastHendriksenParkTetrahedra.s₄ U V l m)                                       (instHAdd.hAdd (instHSub.hSub 1 h) δ)) →                                   Or                                     (And (Eq (EastHendriksenParkTetrahedra.s₁ U V l m) 1)                                       (Eq (EastHendriksenParkTetrahedra.s₂ U V l m) 1))                                     (Or                                       (And (Eq (EastHendriksenParkTetrahedra.s₂ U V l m) 1)                                         (Eq (EastHendriksenParkTetrahedra.s₃ U V l m) 1))                                       (Or                                         (And (Eq (EastHendriksenParkTetrahedra.s₃ U V l m) 1)                                           (Eq (EastHendriksenParkTetrahedra.s₄ U V l m) 1))                                         (And (Eq (EastHendriksenParkTetrahedra.s₄ U V l m) 1)                                           (Eq (EastHendriksenParkTetrahedra.s₁ U V l m) 1))))",
+      "EastHendriksenParkTetrahedra.alpha_enclosure": "And   (Real.instLT.lt EastHendriksenParkTetrahedra.aLow.cast     (instHMul.hMul EastHendriksenParkTetrahedra.alpha (instHPow.hPow 10 100)))   (Real.instLT.lt (instHMul.hMul EastHendriksenParkTetrahedra.alpha (instHPow.hPow 10 100))     EastHendriksenParkTetrahedra.aUp.cast)",
+      "EastHendriksenParkTetrahedra.exceptional_gap": "∀ {d : Nat},   Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d →     Exists fun q =>       And (Eq (instHMod.hMod q 2) 1)         (And (Int.instLTInt.lt 0 q)           (And (Real.instLE.le 0 (instHSub.hSub (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast) q.cast))             (And               (Real.instLE.le                 (instHMul.hMul d.cast (instHSub.hSub (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast) q.cast))                 (7 / 100))               (And                 (Real.instLT.lt                   (instHSub.hSub (instHPow.hPow (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast) 2)                     (instHPow.hPow q.cast 2))                   (72 / 1000))                 (instLENat.le 29 d)))))",
+      "EastHendriksenParkTetrahedra.near_convergent": "∀ {p c A B E q : Int} {d : Nat},   Int.instLTInt.lt 0 c →     Int.instLTInt.lt 0 A →       Int.instLEInt.le           (instHSub.hSub (instHMul.hMul EastHendriksenParkTetrahedra.aUp c) (instHMul.hMul p (instHPow.hPow 10 100)))           E →         Int.instLEInt.le             (instHSub.hSub (instHMul.hMul p (instHPow.hPow 10 100)) (instHMul.hMul EastHendriksenParkTetrahedra.aLow c))             E →           Int.instLTInt.lt               (instHAdd.hAdd (instHMul.hMul (instHMul.hMul 7 c) (instHPow.hPow 10 100))                 (instHMul.hMul (instHMul.hMul (instHMul.hMul 100 A) B) E))               (instHMul.hMul (instHMul.hMul 100 A) (instHPow.hPow 10 100)) →             Int.instLEInt.le A d.cast →               Int.instLEInt.le d.cast B →                 Real.instLE.le 0 (instHSub.hSub (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast) q.cast) →                   Real.instLE.le                       (instHMul.hMul d.cast                         (instHSub.hSub (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast) q.cast))                       (7 / 100) →                     Eq (instHMul.hMul q c) (instHMul.hMul p d.cast)",
+      "EastHendriksenParkTetrahedra.notMem_of_okEntry": "∀ {p c A B : Int},   Eq (EastHendriksenParkTetrahedra.okEntry p c A B) Bool.true →     ∀ {d : Nat},       Int.instLEInt.le A d.cast →         Int.instLEInt.le d.cast B → Not (Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d)",
+      "EastHendriksenParkTetrahedra.notMem_of_chain": "∀ (l : List (Prod Int (Prod Int Int))) (a t : Int),   Eq (EastHendriksenParkTetrahedra.chain a l t) Bool.true →     ∀ (d : Nat),       Int.instLEInt.le a d.cast →         Int.instLTInt.lt d.cast t → Not (Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d)",
+      "EastHendriksenParkTetrahedra.chain_convergents": "Eq   (EastHendriksenParkTetrahedra.chain 29 EastHendriksenParkTetrahedra.convergents     EastHendriksenParkTetrahedra.dStar.cast)   Bool.true",
+      "EastHendriksenParkTetrahedra.dStar_mem": "Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional EastHendriksenParkTetrahedra.dStar",
+      "EastHendriksenParkTetrahedra.legs_iff": "∀ {d x y : Real},   Real.instLT.lt 0 d →     Real.instLE.le 0 x →       Real.instLE.le x d →         Real.instLE.le 0 y →           Real.instLE.le y d →             Iff               (Real.instLE.le                 (instHAdd.hAdd (Real.arcsin (instHDiv.hDiv x (instHMul.hMul 2 d)))                   (Real.arcsin (instHDiv.hDiv y (instHMul.hMul 2 d))))                 (instHDiv.hDiv Real.pi 6))               (Real.instLE.le                 (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow x 2) (instHPow.hPow y 2))                   (instHMul.hMul (Real.sqrt 3) (instHMul.hMul x y)))                 (instHPow.hPow d 2))",
+      "EastHendriksenParkTetrahedra.alpha_sq_mul": "Eq (instHMul.hMul (instHPow.hPow EastHendriksenParkTetrahedra.alpha 2) (instHAdd.hAdd 2 (Real.sqrt 3))) 4",
+      "EastHendriksenParkTetrahedra.legs_form": "∀ (x y : Real),   Eq     (instHMul.hMul 4       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow x 2) (instHPow.hPow y 2))         (instHMul.hMul (Real.sqrt 3) (instHMul.hMul x y))))     (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd 2 (Real.sqrt 3)) (instHPow.hPow (instHAdd.hAdd x y) 2))       (instHMul.hMul (instHSub.hSub 2 (Real.sqrt 3)) (instHPow.hPow (instHSub.hSub x y) 2)))",
+      "EastHendriksenParkTetrahedra.sum_le_iff": "∀ {d s : Real},   Real.instLE.le 0 d →     Real.instLE.le 0 s →       Iff         (Real.instLE.le (instHMul.hMul (instHAdd.hAdd 2 (Real.sqrt 3)) (instHPow.hPow s 2))           (instHMul.hMul 4 (instHPow.hPow d 2)))         (Real.instLE.le s (instHMul.hMul EastHendriksenParkTetrahedra.alpha d))",
+      "EastHendriksenParkTetrahedra.legs_sum_le": "∀ {d x y : Real},   Real.instLE.le 0 d →     Real.instLE.le 0 x →       Real.instLE.le 0 y →         Real.instLE.le             (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow x 2) (instHPow.hPow y 2))               (instHMul.hMul (Real.sqrt 3) (instHMul.hMul x y)))             (instHPow.hPow d 2) →           Real.instLE.le (instHAdd.hAdd x y) (instHMul.hMul EastHendriksenParkTetrahedra.alpha d)",
+      "EastHendriksenParkTetrahedra.exceptional_iff": "∀ {d : Nat},   Iff (Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d)     (Exists fun m =>       And         (Eq (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast)) (instHAdd.hAdd (instHMul.hMul 2 m) 1))         (Real.instLT.lt (instHPow.hPow d.cast 2)           (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow m.cast 2) (instHPow.hPow (instHAdd.hAdd m.cast 1) 2))             (instHMul.hMul (Real.sqrt 3) (instHMul.hMul m.cast (instHAdd.hAdd m.cast 1))))))",
+      "EastHendriksenParkTetrahedra.exceptional_facts": "∀ {d m : Nat},   Eq (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast)) (instHAdd.hAdd (instHMul.hMul 2 m) 1) →     Real.instLT.lt (instHPow.hPow d.cast 2)         (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow m.cast 2) (instHPow.hPow (instHAdd.hAdd m.cast 1) 2))           (instHMul.hMul (Real.sqrt 3) (instHMul.hMul m.cast (instHAdd.hAdd m.cast 1)))) →       And (instLENat.le 29 d)         (And           (Real.instLE.le 0             (instHSub.hSub (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast)               (instHAdd.hAdd (instHMul.hMul 2 m.cast) 1)))           (Real.instLE.le             (instHSub.hSub (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast)               (instHAdd.hAdd (instHMul.hMul 2 m.cast) 1))             (1 / 500)))",
+      "EastHendriksenParkTetrahedra.legPair_iff": "∀ {d x y : Nat},   Iff (EastHendriksenParkTetrahedra.LegPair d x y)     (And (And (instLENat.le 1 x) (instLENat.le x d))       (And (And (instLENat.le 1 y) (instLENat.le y d))         (Real.instLE.le           (instHAdd.hAdd (Real.arcsin (instHDiv.hDiv x.cast (instHMul.hMul 2 d.cast)))             (Real.arcsin (instHDiv.hDiv y.cast (instHMul.hMul 2 d.cast))))           (instHDiv.hDiv Real.pi 6))))",
+      "EastHendriksenParkTetrahedra.le_legMax": "∀ {d x y : Nat},   EastHendriksenParkTetrahedra.LegPair d x y → instLENat.le (instHAdd.hAdd x y) (EastHendriksenParkTetrahedra.legMax d)",
+      "EastHendriksenParkTetrahedra.legMax_le": "∀ {d s : Nat},   (∀ (x y : Nat), EastHendriksenParkTetrahedra.LegPair d x y → instLENat.le (instHAdd.hAdd x y) s) →     instLENat.le (EastHendriksenParkTetrahedra.legMax d) s",
+      "EastHendriksenParkTetrahedra.LegPair.sum_le": "∀ {d x y : Nat},   EastHendriksenParkTetrahedra.LegPair d x y →     instLENat.le (instHAdd.hAdd x y) (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast))",
+      "EastHendriksenParkTetrahedra.LegPair.mono": "∀ {d x y x' y' : Nat},   EastHendriksenParkTetrahedra.LegPair d x y →     instLENat.le 1 x' →       instLENat.le 1 y' → instLENat.le x' x → instLENat.le y' y → EastHendriksenParkTetrahedra.LegPair d x' y'",
+      "EastHendriksenParkTetrahedra.legPair_even": "∀ {d m : Nat},   instLENat.le 1 m →     instLENat.le (instHMul.hMul 2 m) (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast)) →       EastHendriksenParkTetrahedra.LegPair d m m",
+      "EastHendriksenParkTetrahedra.two_le_floor": "∀ {d : Nat}, instLENat.le 2 d → instLENat.le d (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast))",
+      "EastHendriksenParkTetrahedra.legMax_of_notMem": "∀ {d : Nat},   instLENat.le 2 d →     Not (Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d) →       Eq (EastHendriksenParkTetrahedra.legMax d) (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast))",
+      "EastHendriksenParkTetrahedra.no_legPair_of_mem": "∀ {d x y : Nat},   Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d →     EastHendriksenParkTetrahedra.LegPair d x y →       Ne (instHAdd.hAdd x y) (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast))",
+      "EastHendriksenParkTetrahedra.legMax_of_mem": "∀ {d : Nat},   Set.instMembership.mem EastHendriksenParkTetrahedra.exceptional d →     Eq (instHAdd.hAdd (EastHendriksenParkTetrahedra.legMax d) 1)       (Nat.floor (instHMul.hMul EastHendriksenParkTetrahedra.alpha d.cast))",
+      "EastHendriksenParkTetrahedra.count_eq_iff": "∀ (d k : Nat),   Iff     (Eq (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k)).cast       (EastHendriksenParkTetrahedra.stableValue k))     (Eq (EastHendriksenParkTetrahedra.tetraCount d (instHSub.hSub (instHMul.hMul 6 d) k))       (EastHendriksenParkTetrahedra.deficitOrbits k))",
+      "EastHendriksenParkTetrahedra.cross_sides": "∀ {A C B D : EastHendriksenParkTetrahedra.E3} {l m : Real},   Eq (instHAdd.hAdd A (instHSMul.hSMul l (instHSub.hSub C A)))       (instHAdd.hAdd B (instHSMul.hSMul m (instHSub.hSub D B))) →     And       (Eq ((PiLp.instDist 2 fun x => Real).dist A B)         (EastHendriksenParkTetrahedra.s₁ (instHSub.hSub C A) (instHSub.hSub D B) l m))       (And         (Eq ((PiLp.instDist 2 fun x => Real).dist C B)           (EastHendriksenParkTetrahedra.s₂ (instHSub.hSub C A) (instHSub.hSub D B) l m))         (And           (Eq ((PiLp.instDist 2 fun x => Real).dist C D)             (EastHendriksenParkTetrahedra.s₃ (instHSub.hSub C A) (instHSub.hSub D B) l m))           (Eq ((PiLp.instDist 2 fun x => Real).dist A D)             (EastHendriksenParkTetrahedra.s₄ (instHSub.hSub C A) (instHSub.hSub D B) l m))))",
+      "EastHendriksenParkTetrahedra.cross_dist": "∀ {A C B D : EastHendriksenParkTetrahedra.E3} {l m : Real},   Real.instLE.le 0 l →     Real.instLE.le l 1 →       Real.instLE.le 0 m →         Real.instLE.le m 1 →           Eq (instHAdd.hAdd A (instHSMul.hSMul l (instHSub.hSub C A)))               (instHAdd.hAdd B (instHSMul.hSMul m (instHSub.hSub D B))) →             Exists fun O =>               And                 (Eq                   (instHAdd.hAdd ((PiLp.instDist 2 fun x => Real).dist A O) ((PiLp.instDist 2 fun x => Real).dist O C))                   ((PiLp.instDist 2 fun x => Real).dist A C))                 (Eq                   (instHAdd.hAdd ((PiLp.instDist 2 fun x => Real).dist B O) ((PiLp.instDist 2 fun x => Real).dist O D))                   ((PiLp.instDist 2 fun x => Real).dist B D))",
+      "EastHendriksenParkTetrahedra.cross_diag": "∀ {A C B D : EastHendriksenParkTetrahedra.E3},   EastHendriksenParkTetrahedra.Cross A C B D →     And       (Real.instLE.le         (instHAdd.hAdd ((PiLp.instDist 2 fun x => Real).dist A B) ((PiLp.instDist 2 fun x => Real).dist C D))         (instHAdd.hAdd ((PiLp.instDist 2 fun x => Real).dist A C) ((PiLp.instDist 2 fun x => Real).dist B D)))       (Real.instLE.le         (instHAdd.hAdd ((PiLp.instDist 2 fun x => Real).dist A D) ((PiLp.instDist 2 fun x => Real).dist C B))         (instHAdd.hAdd ((PiLp.instDist 2 fun x => Real).dist A C) ((PiLp.instDist 2 fun x => Real).dist B D)))",
+      "EastHendriksenParkTetrahedra.cm_raise": "∀ {A C B D : EastHendriksenParkTetrahedra.E3},   EastHendriksenParkTetrahedra.Cross A C B D →     Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist A C) 1 →       Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist B D) 1 →         Real.instLE.le           (EastHendriksenParkTetrahedra.cm (instHPow.hPow 1 2) (instHPow.hPow 1 2)             (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist A B) 2)             (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist C D) 2)             (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist A D) 2)             (instHPow.hPow ((PiLp.instDist 2 fun x => Real).dist C B) 2))           0",
+      "EastHendriksenParkTetrahedra.continuous_cm6": "Continuous EastHendriksenParkTetrahedra.cm6",
+      "EastHendriksenParkTetrahedra.exists_path": "∀ {x : Fin 6 → Real},   (∀ (i : Fin 6), Real.instLE.le (x i) 1) →     Real.instLE.le (EastHendriksenParkTetrahedra.cm6 x) 0 →       Exists fun y =>         And (∀ (i : Fin 6), And (Real.instLE.le (x i) (y i)) (Real.instLE.le (y i) 1))           (Eq (EastHendriksenParkTetrahedra.cm6 y) 0)",
+      "EastHendriksenParkTetrahedra.sum_six": "∀ (x : Fin 6 → Real),   Eq (Finset.univ.sum fun i => x i)     (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (x 0) (x 1)) (x 2)) (x 3)) (x 4)) (x 5))",
+      "EastHendriksenParkTetrahedra.exists_planar": "∀ {y : Fin 6 → Real},   (∀ (i : Fin 6), Real.instLT.lt 0 (y i)) →     (∀ (i : Fin 6), Real.instLE.le (y i) 1) →       Real.instLT.lt 5 (Finset.univ.sum fun i => y i) →         Eq (EastHendriksenParkTetrahedra.cm6 y) 0 →           Exists fun p => And (Eq (EastHendriksenParkTetrahedra.len p) y) (Not (AffineIndependent Real p))",
+      "EastHendriksenParkTetrahedra.planar_split": "∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3},   Not (AffineIndependent Real p) →     Exists fun σ =>       Or         (Exists fun a =>           Exists fun b =>             Exists fun c =>               And (Real.instLE.le 0 a)                 (And (Real.instLE.le 0 b)                   (And (Real.instLE.le 0 c)                     (And (Eq (instHAdd.hAdd (instHAdd.hAdd a b) c) 1)                       (Eq (p (EquivLike.toFunLike.coe σ 0))                         (instHAdd.hAdd                           (instHAdd.hAdd (instHSMul.hSMul a (p (EquivLike.toFunLike.coe σ 1)))                             (instHSMul.hSMul b (p (EquivLike.toFunLike.coe σ 2))))                           (instHSMul.hSMul c (p (EquivLike.toFunLike.coe σ 3)))))))))         (EastHendriksenParkTetrahedra.Cross (p (EquivLike.toFunLike.coe σ 0)) (p (EquivLike.toFunLike.coe σ 1))           (p (EquivLike.toFunLike.coe σ 2)) (p (EquivLike.toFunLike.coe σ 3)))",
+      "EastHendriksenParkTetrahedra.norm_comb_sq": "∀ (U V : EastHendriksenParkTetrahedra.E3) (a b : Real),   Eq     (instHPow.hPow ((PiLp.instNorm 2 fun x => Real).norm (instHAdd.hAdd (instHSMul.hSMul a U) (instHSMul.hSMul b V))) 2)     (instHAdd.hAdd       (instHAdd.hAdd (instHMul.hMul (instHPow.hPow a 2) (instHPow.hPow ((PiLp.instNorm 2 fun x => Real).norm U) 2))         (instHMul.hMul (instHMul.hMul 2 (instHMul.hMul a b)) ((PiLp.innerProductSpace fun x => Real).inner Real U V)))       (instHMul.hMul (instHPow.hPow b 2) (instHPow.hPow ((PiLp.instNorm 2 fun x => Real).norm V) 2)))",
+      "EastHendriksenParkTetrahedra.norm_comb_sq'": "∀ (U V : EastHendriksenParkTetrahedra.E3) (a b : Real),   Eq     (instHPow.hPow ((PiLp.instNorm 2 fun x => Real).norm (instHSub.hSub (instHSMul.hSMul a U) (instHSMul.hSMul b V))) 2)     (instHAdd.hAdd       (instHSub.hSub (instHMul.hMul (instHPow.hPow a 2) (instHPow.hPow ((PiLp.instNorm 2 fun x => Real).norm U) 2))         (instHMul.hMul (instHMul.hMul 2 (instHMul.hMul a b)) ((PiLp.innerProductSpace fun x => Real).inner Real U V)))       (instHMul.hMul (instHPow.hPow b 2) (instHPow.hPow ((PiLp.instNorm 2 fun x => Real).norm V) 2)))",
+      "EastHendriksenParkTetrahedra.unit_side_angles": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m : Real},         Real.instLE.le 0 l →           Real.instLE.le 0 m →             Eq (EastHendriksenParkTetrahedra.s₁ U V l m) 1 →               Real.instLE.le (EastHendriksenParkTetrahedra.s₂ U V l m) 1 →                 Real.instLE.le (EastHendriksenParkTetrahedra.s₄ U V l m) 1 →                   Exists fun u =>                     Exists fun v =>                       And (Real.instLE.le 0 u)                         (And (Real.instLE.le u (instHDiv.hDiv Real.pi 6))                           (And (Real.instLE.le 0 v)                             (And (Real.instLE.le v (instHDiv.hDiv Real.pi 6))                               (And (Eq (EastHendriksenParkTetrahedra.s₂ U V l m) (instHMul.hMul 2 (Real.sin u)))                                 (And (Eq (EastHendriksenParkTetrahedra.s₄ U V l m) (instHMul.hMul 2 (Real.sin v)))                                   (Eq (instHPow.hPow (EastHendriksenParkTetrahedra.s₃ U V l m) 2)                                     (instHAdd.hAdd                                       (instHSub.hSub (instHSub.hSub 3 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 u))))                                         (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 v))))                                       (instHMul.hMul 2                                         (Real.cos (instHAdd.hAdd (instHMul.hMul 2 u) (instHMul.hMul 2 v)))))))))))",
+      "EastHendriksenParkTetrahedra.sideMax_le_iff": "∀ {U V : EastHendriksenParkTetrahedra.E3} {l m a : Real},   Iff (Real.instLE.le (EastHendriksenParkTetrahedra.sideMax U V l m) a)     (And (Real.instLE.le (EastHendriksenParkTetrahedra.s₁ U V l m) a)       (And (Real.instLE.le (EastHendriksenParkTetrahedra.s₂ U V l m) a)         (And (Real.instLE.le (EastHendriksenParkTetrahedra.s₃ U V l m) a)           (Real.instLE.le (EastHendriksenParkTetrahedra.s₄ U V l m) a))))",
+      "EastHendriksenParkTetrahedra.flipU": "∀ (U V : EastHendriksenParkTetrahedra.E3) (l m : Real),   And     (Eq       (EastHendriksenParkTetrahedra.s₁ (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg U) V (instHSub.hSub 1 l)         m)       (EastHendriksenParkTetrahedra.s₂ U V l m))     (And       (Eq         (EastHendriksenParkTetrahedra.s₂ (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg U) V           (instHSub.hSub 1 l) m)         (EastHendriksenParkTetrahedra.s₁ U V l m))       (And         (Eq           (EastHendriksenParkTetrahedra.s₃ (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg U) V             (instHSub.hSub 1 l) m)           (EastHendriksenParkTetrahedra.s₄ U V l m))         (Eq           (EastHendriksenParkTetrahedra.s₄ (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg U) V             (instHSub.hSub 1 l) m)           (EastHendriksenParkTetrahedra.s₃ U V l m))))",
+      "EastHendriksenParkTetrahedra.flipV": "∀ (U V : EastHendriksenParkTetrahedra.E3) (l m : Real),   And     (Eq       (EastHendriksenParkTetrahedra.s₁ U (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg V) l         (instHSub.hSub 1 m))       (EastHendriksenParkTetrahedra.s₄ U V l m))     (And       (Eq         (EastHendriksenParkTetrahedra.s₂ U (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg V) l           (instHSub.hSub 1 m))         (EastHendriksenParkTetrahedra.s₃ U V l m))       (And         (Eq           (EastHendriksenParkTetrahedra.s₃ U (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg V) l             (instHSub.hSub 1 m))           (EastHendriksenParkTetrahedra.s₂ U V l m))         (Eq           (EastHendriksenParkTetrahedra.s₄ U (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg V) l             (instHSub.hSub 1 m))           (EastHendriksenParkTetrahedra.s₁ U V l m))))",
+      "EastHendriksenParkTetrahedra.sideSum_flipU": "∀ (U V : EastHendriksenParkTetrahedra.E3) (l m : Real),   Eq     (EastHendriksenParkTetrahedra.sideSum (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg U) V       (instHSub.hSub 1 l) m)     (EastHendriksenParkTetrahedra.sideSum U V l m)",
+      "EastHendriksenParkTetrahedra.sideMax_flipU": "∀ (U V : EastHendriksenParkTetrahedra.E3) (l m : Real),   Eq     (EastHendriksenParkTetrahedra.sideMax (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg U) V       (instHSub.hSub 1 l) m)     (EastHendriksenParkTetrahedra.sideMax U V l m)",
+      "EastHendriksenParkTetrahedra.sideSum_flipV": "∀ (U V : EastHendriksenParkTetrahedra.E3) (l m : Real),   Eq     (EastHendriksenParkTetrahedra.sideSum U (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg V) l       (instHSub.hSub 1 m))     (EastHendriksenParkTetrahedra.sideSum U V l m)",
+      "EastHendriksenParkTetrahedra.sideMax_flipV": "∀ (U V : EastHendriksenParkTetrahedra.E3) (l m : Real),   Eq     (EastHendriksenParkTetrahedra.sideMax U (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg V) l       (instHSub.hSub 1 m))     (EastHendriksenParkTetrahedra.sideMax U V l m)",
+      "EastHendriksenParkTetrahedra.sideSum_le_of_s₁": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m : Real},         Real.instLE.le 0 l →           Real.instLE.le 0 m →             Real.instLE.le (EastHendriksenParkTetrahedra.sideMax U V l m) 1 →               Eq (EastHendriksenParkTetrahedra.s₁ U V l m) 1 →                 Real.instLE.le (EastHendriksenParkTetrahedra.sideSum U V l m)                   (instHAdd.hAdd 2 EastHendriksenParkTetrahedra.alpha)",
+      "EastHendriksenParkTetrahedra.sideSum_le_of_max": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m : Real},         Real.instLE.le 0 l →           Real.instLE.le l 1 →             Real.instLE.le 0 m →               Real.instLE.le m 1 →                 Eq (EastHendriksenParkTetrahedra.sideMax U V l m) 1 →                   Real.instLE.le (EastHendriksenParkTetrahedra.sideSum U V l m)                     (instHAdd.hAdd 2 EastHendriksenParkTetrahedra.alpha)",
+      "EastHendriksenParkTetrahedra.norm_affine_convex": "∀ (X Y : EastHendriksenParkTetrahedra.E3) {a b θ : Real},   Real.instLE.le 0 θ →     Real.instLE.le θ 1 →       Real.instLE.le         ((PiLp.instNorm 2 fun x => Real).norm           (instHAdd.hAdd (instHSMul.hSMul (instHAdd.hAdd (instHMul.hMul (instHSub.hSub 1 θ) a) (instHMul.hMul θ b)) X)             Y))         (instHAdd.hAdd           (instHMul.hMul (instHSub.hSub 1 θ)             ((PiLp.instNorm 2 fun x => Real).norm (instHAdd.hAdd (instHSMul.hSMul a X) Y)))           (instHMul.hMul θ ((PiLp.instNorm 2 fun x => Real).norm (instHAdd.hAdd (instHSMul.hSMul b X) Y))))",
+      "EastHendriksenParkTetrahedra.sideSum_convex": "∀ (U V : EastHendriksenParkTetrahedra.E3) (m : Real) {a b θ : Real},   Real.instLE.le 0 θ →     Real.instLE.le θ 1 →       Real.instLE.le         (EastHendriksenParkTetrahedra.sideSum U V           (instHAdd.hAdd (instHMul.hMul (instHSub.hSub 1 θ) a) (instHMul.hMul θ b)) m)         (instHAdd.hAdd (instHMul.hMul (instHSub.hSub 1 θ) (EastHendriksenParkTetrahedra.sideSum U V a m))           (instHMul.hMul θ (EastHendriksenParkTetrahedra.sideSum U V b m)))",
+      "EastHendriksenParkTetrahedra.continuous_sideMax": "∀ (U V : EastHendriksenParkTetrahedra.E3) (m : Real), Continuous fun t => EastHendriksenParkTetrahedra.sideMax U V t m",
+      "EastHendriksenParkTetrahedra.exists_right": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m : Real},         Real.instLE.le 0 l →           Real.instLE.le l 1 →             Real.instLE.le 0 m →               Real.instLE.le m 1 →                 Real.instLE.le (EastHendriksenParkTetrahedra.sideMax U V l m) 1 →                   Exists fun b =>                     And (Real.instLE.le l b)                       (And (Real.instLE.le b 1)                         (Real.instLE.le (EastHendriksenParkTetrahedra.sideSum U V b m)                           (instHAdd.hAdd 2 EastHendriksenParkTetrahedra.alpha)))",
+      "EastHendriksenParkTetrahedra.exists_left": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m : Real},         Real.instLE.le 0 l →           Real.instLE.le l 1 →             Real.instLE.le 0 m →               Real.instLE.le m 1 →                 Real.instLE.le (EastHendriksenParkTetrahedra.sideMax U V l m) 1 →                   Exists fun a =>                     And (Real.instLE.le 0 a)                       (And (Real.instLE.le a l)                         (Real.instLE.le (EastHendriksenParkTetrahedra.sideSum U V a m)                           (instHAdd.hAdd 2 EastHendriksenParkTetrahedra.alpha)))",
+      "EastHendriksenParkTetrahedra.sideSum_le": "∀ {U V : EastHendriksenParkTetrahedra.E3},   Eq ((PiLp.instNorm 2 fun x => Real).norm U) 1 →     Eq ((PiLp.instNorm 2 fun x => Real).norm V) 1 →       ∀ {l m : Real},         Real.instLE.le 0 l →           Real.instLE.le l 1 →             Real.instLE.le 0 m →               Real.instLE.le m 1 →                 Real.instLE.le (EastHendriksenParkTetrahedra.sideMax U V l m) 1 →                   Real.instLE.le (EastHendriksenParkTetrahedra.sideSum U V l m)                     (instHAdd.hAdd 2 EastHendriksenParkTetrahedra.alpha)",
+      "EastHendriksenParkTetrahedra.eq_mkT": "∀ {e : EastHendriksenParkTetrahedra.Mat},   (∀ (i j : Fin 4), Eq (e i j) (e j i)) →     (∀ (i : Fin 4), Eq (e i i) 0) →       Eq e (EastHendriksenParkTetrahedra.mkT (e 0 1) (e 0 2) (e 0 3) (e 1 2) (e 1 3) (e 2 3))",
+      "EastHendriksenParkTetrahedra.perm_mem": "∀ (σ : Equiv.Perm (Fin 4)),   List.instMembership.mem     (List.cons { fst := 0, snd := { fst := 1, snd := { fst := 2, snd := 3 } } }       (List.cons { fst := 0, snd := { fst := 1, snd := { fst := 3, snd := 2 } } }         (List.cons { fst := 0, snd := { fst := 2, snd := { fst := 1, snd := 3 } } }           (List.cons { fst := 0, snd := { fst := 2, snd := { fst := 3, snd := 1 } } }             (List.cons { fst := 0, snd := { fst := 3, snd := { fst := 1, snd := 2 } } }               (List.cons { fst := 0, snd := { fst := 3, snd := { fst := 2, snd := 1 } } }                 (List.cons { fst := 1, snd := { fst := 0, snd := { fst := 2, snd := 3 } } }                   (List.cons { fst := 1, snd := { fst := 0, snd := { fst := 3, snd := 2 } } }                     (List.cons { fst := 1, snd := { fst := 2, snd := { fst := 0, snd := 3 } } }                       (List.cons { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } }                         (List.cons { fst := 1, snd := { fst := 3, snd := { fst := 0, snd := 2 } } }                           (List.cons { fst := 1, snd := { fst := 3, snd := { fst := 2, snd := 0 } } }                             (List.cons { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 3 } } }                               (List.cons { fst := 2, snd := { fst := 0, snd := { fst := 3, snd := 1 } } }                                 (List.cons { fst := 2, snd := { fst := 1, snd := { fst := 0, snd := 3 } } }                                   (List.cons { fst := 2, snd := { fst := 1, snd := { fst := 3, snd := 0 } } }                                     (List.cons { fst := 2, snd := { fst := 3, snd := { fst := 0, snd := 1 } } }                                       (List.cons { fst := 2, snd := { fst := 3, snd := { fst := 1, snd := 0 } } }                                         (List.cons { fst := 3, snd := { fst := 0, snd := { fst := 1, snd := 2 } } }                                           (List.cons { fst := 3, snd := { fst := 0, snd := { fst := 2, snd := 1 } } }                                             (List.cons { fst := 3, snd := { fst := 1, snd := { fst := 0, snd := 2 } } }                                               (List.cons                                                 { fst := 3, snd := { fst := 1, snd := { fst := 2, snd := 0 } } }                                                 (List.cons                                                   { fst := 3, snd := { fst := 2, snd := { fst := 0, snd := 1 } } }                                                   (List.cons                                                     { fst := 3, snd := { fst := 2, snd := { fst := 1, snd := 0 } } }                                                     List.nil))))))))))))))))))))))))     { fst := EquivLike.toFunLike.coe σ 0,       snd :=         { fst := EquivLike.toFunLike.coe σ 1,           snd := { fst := EquivLike.toFunLike.coe σ 2, snd := EquivLike.toFunLike.coe σ 3 } } }",
+      "EastHendriksenParkTetrahedra.fam_inj": "∀ {d f t b c x y z g u b' c' x' y' z' : Nat},   instLENat.le 100 d →     EastHendriksenParkTetrahedra.Fam d f t b c x y z →       EastHendriksenParkTetrahedra.Fam d g u b' c' x' y' z' →         (instLENat.le 4 f → instLENat.le t 9) →           (instLENat.le 4 g → instLENat.le u 9) →             EastHendriksenParkTetrahedra.MatRel (EastHendriksenParkTetrahedra.mkT d b c x y z)                 (EastHendriksenParkTetrahedra.mkT d b' c' x' y' z') →               And (Eq f g) (Eq t u)",
+      "EastHendriksenParkTetrahedra.exists_perm_pair": "∀ (i j : Fin 4), Ne i j → Exists fun σ => And (Eq (EquivLike.toFunLike.coe σ 0) i) (Eq (EquivLike.toFunLike.coe σ 1) j)",
+      "EastHendriksenParkTetrahedra.pull_swap01": "∀ (a b c x y z : Nat),   Eq (EastHendriksenParkTetrahedra.pull (EastHendriksenParkTetrahedra.mkT a b c x y z) (Equiv.swap 0 1))     (EastHendriksenParkTetrahedra.mkT a x y b c z)",
+      "EastHendriksenParkTetrahedra.pull_swap23": "∀ (a b c x y z : Nat),   Eq (EastHendriksenParkTetrahedra.pull (EastHendriksenParkTetrahedra.mkT a b c x y z) (Equiv.swap 2 3))     (EastHendriksenParkTetrahedra.mkT a c b y x z)",
+      "EastHendriksenParkTetrahedra.pull_swap12": "∀ (a b c x y z : Nat),   Eq (EastHendriksenParkTetrahedra.pull (EastHendriksenParkTetrahedra.mkT a b c x y z) (Equiv.swap 1 2))     (EastHendriksenParkTetrahedra.mkT b a c x z y)",
+      "EastHendriksenParkTetrahedra.fam_cover": "∀ {d b c x y z : Nat},   instLENat.le 100 d →     instLENat.le b d →       instLENat.le c d →         instLENat.le x d →           instLENat.le y d →             instLENat.le 1 z →               Eq (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd b c) x) y) z)                   (instHAdd.hAdd (instHMul.hMul 2 d) 5) →                 instLTNat.lt d (instHAdd.hAdd b x) →                   instLTNat.lt d (instHAdd.hAdd c y) →                     instLTNat.lt z (instHAdd.hAdd b c) →                       instLTNat.lt b (instHAdd.hAdd c z) →                         instLTNat.lt c (instHAdd.hAdd b z) →                           instLTNat.lt z (instHAdd.hAdd x y) →                             instLTNat.lt x (instHAdd.hAdd y z) →                               instLTNat.lt y (instHAdd.hAdd x z) →                                 Exists fun b' =>                                   Exists fun c' =>                                     Exists fun x' =>                                       Exists fun y' =>                                         And                                           (Or (And (Eq b' b) (And (Eq c' c) (And (Eq x' x) (Eq y' y))))                                             (Or (And (Eq b' x) (And (Eq c' y) (And (Eq x' b) (Eq y' c))))                                               (Or (And (Eq b' c) (And (Eq c' b) (And (Eq x' y) (Eq y' x))))                                                 (And (Eq b' y) (And (Eq c' x) (And (Eq x' c) (Eq y' b)))))))                                           (Or                                             (Exists fun f =>                                               Exists fun t => EastHendriksenParkTetrahedra.Fam d f t b' c' x' y' z)                                             (And (Eq b' d) (And (Eq c' d) (And (Eq x' 2) (And (Eq y' 1) (Eq z 2))))))",
+      "EastHendriksenParkTetrahedra.good_fam": "∀ {d f t b c x y z : Nat},   instLENat.le 100 d →     EastHendriksenParkTetrahedra.Fam d f t b c x y z →       Iff (EastHendriksenParkTetrahedra.Good (EastHendriksenParkTetrahedra.mkT d b c x y z))         (Int.instLTInt.lt 0 (EastHendriksenParkTetrahedra.famW f d.cast t.cast))",
+      "EastHendriksenParkTetrahedra.famW_pos": "∀ {f : Nat} {d t : Int},   instLENat.le f 3 →     Int.instLEInt.le 1110 d →       Int.instLEInt.le 0 t →         (Or (Eq f 1) (Eq f 2) → Int.instLEInt.le 1 t) →           Int.instLEInt.le (instHAdd.hAdd (instHMul.hMul 2 t) 1) d →             Int.instLTInt.lt 0 (EastHendriksenParkTetrahedra.famW f d t)",
+      "EastHendriksenParkTetrahedra.famW4_pos": "∀ {d t : Int},   Int.instLEInt.le 1110 d →     Int.instLEInt.le 0 t → Int.instLEInt.le t 8 → Int.instLTInt.lt 0 (EastHendriksenParkTetrahedra.famW 4 d t)",
+      "EastHendriksenParkTetrahedra.famW5_pos": "∀ {d t : Int},   Int.instLEInt.le 1110 d →     Int.instLEInt.le 1 t → Int.instLEInt.le t 9 → Int.instLTInt.lt 0 (EastHendriksenParkTetrahedra.famW 5 d t)",
+      "EastHendriksenParkTetrahedra.famW4_nonpos": "∀ {d t : Int},   Int.instLEInt.le 1111 d →     Int.instLEInt.le 9 t →       Int.instLEInt.le (instHAdd.hAdd (instHMul.hMul 2 t) 2) d →         Int.instLEInt.le (EastHendriksenParkTetrahedra.famW 4 d t) 0",
+      "EastHendriksenParkTetrahedra.famW5_nonpos": "∀ {d t : Int},   Int.instLEInt.le 1110 d →     Int.instLEInt.le 10 t →       Int.instLEInt.le (instHAdd.hAdd (instHMul.hMul 2 t) 2) d →         Int.instLEInt.le (EastHendriksenParkTetrahedra.famW 5 d t) 0",
+      "EastHendriksenParkTetrahedra.famW4_at": "∀ (t : Int),   Int.instLEInt.le 0 t →     Int.instLEInt.le (instHAdd.hAdd (instHMul.hMul 2 t) 2) 1110 →       Iff (Int.instLTInt.lt 0 (EastHendriksenParkTetrahedra.famW 4 1110 t)) (Int.instLEInt.le t 9)",
+      "EastHendriksenParkTetrahedra.thinParams_le": "∀ {d T f t : Nat},   instLENat.le T 9 →     SetLike.instMembership.mem (EastHendriksenParkTetrahedra.thinParams d T) ⟨f, t⟩ →       instLENat.le 4 f → instLENat.le t 9",
+      "EastHendriksenParkTetrahedra.thinMat_fam": "∀ {d T : Nat},   instLENat.le 100 d →     instLENat.le T 9 →       ∀ {w : (_ : Nat) × Nat},         SetLike.instMembership.mem (EastHendriksenParkTetrahedra.thinParams d T) w →           Exists fun b =>             Exists fun c =>               Exists fun x =>                 Exists fun y =>                   Exists fun z =>                     And (Eq (EastHendriksenParkTetrahedra.thinMat d w) (EastHendriksenParkTetrahedra.mkT d b c x y z))                       (EastHendriksenParkTetrahedra.Fam d w.fst w.snd b c x y z)",
+      "EastHendriksenParkTetrahedra.fam_mem": "∀ {d T f t b c x y z : Nat},   EastHendriksenParkTetrahedra.Fam d f t b c x y z →     (Eq f 4 → instLENat.le t T) →       (Eq f 5 → instLENat.le t 9) →         And (SetLike.instMembership.mem (EastHendriksenParkTetrahedra.thinParams d T) ⟨f, t⟩)           (Eq (EastHendriksenParkTetrahedra.thinMat d ⟨f, t⟩) (EastHendriksenParkTetrahedra.mkT d b c x y z))",
+      "EastHendriksenParkTetrahedra.thinParams_card": "∀ {d T : Nat},   instLENat.le 100 d →     Eq (EastHendriksenParkTetrahedra.thinParams d T).card (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 d) 7) T)",
+      "EastHendriksenParkTetrahedra.compl_mkT_mem": "∀ {d b c x y z : Nat},   instLENat.le 100 d →     instLENat.le b d →       instLENat.le c d →         instLENat.le x d →           instLENat.le y d →             instLENat.le z d →               instLENat.le 1 b →                 instLENat.le 1 c →                   instLENat.le 1 x →                     instLENat.le 1 y →                       instLENat.le 1 z →                         Eq (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd b c) x) y) z)                             (instHAdd.hAdd (instHMul.hMul 2 d) 5) →                           EastHendriksenParkTetrahedra.Good (EastHendriksenParkTetrahedra.mkT d b c x y z) →                             Set.instMembership.mem                               (EastHendriksenParkTetrahedra.realDef d (instHSub.hSub (instHMul.hMul 3 d) 5))                               (EastHendriksenParkTetrahedra.compl d (EastHendriksenParkTetrahedra.mkT d b c x y z))",
+      "EastHendriksenParkTetrahedra.compl_pull": "∀ (d : Nat) (e : EastHendriksenParkTetrahedra.Mat) (σ : Equiv.Perm (Fin 4)),   Eq (EastHendriksenParkTetrahedra.compl d (EastHendriksenParkTetrahedra.pull e σ))     (EastHendriksenParkTetrahedra.pull (EastHendriksenParkTetrahedra.compl d e) σ)",
+      "EastHendriksenParkTetrahedra.thin_count": "∀ {d T : Nat},   instLENat.le 1110 d →     instLENat.le T 9 →       (∀ (t : Nat),           instLENat.le (instHAdd.hAdd (instHMul.hMul 2 t) 2) d →             Iff (Int.instLTInt.lt 0 (EastHendriksenParkTetrahedra.famW 4 d.cast t.cast)) (instLENat.le t T)) →         Eq (EastHendriksenParkTetrahedra.tetraCount d (instHAdd.hAdd (instHMul.hMul 3 d) 5))           (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 d) 7) T)",
+      "EastHendriksenParkTetrahedra.tetraCount_thin": "∀ {d : Nat},   instLENat.le 1111 d →     Eq (EastHendriksenParkTetrahedra.tetraCount d (instHAdd.hAdd (instHMul.hMul 3 d) 5))       (instHAdd.hAdd (instHMul.hMul 2 d) 15)",
+      "EastHendriksenParkTetrahedra.tetraCount_thin_1110": "Eq (EastHendriksenParkTetrahedra.tetraCount 1110 (instHAdd.hAdd (instHMul.hMul 3 1110) 5))   (instHAdd.hAdd (instHMul.hMul 2 1110) 16)",
+      "EastHendriksenParkTetrahedra.len_le_of_all": "∀ {p q : Fin 4 → EastHendriksenParkTetrahedra.E3},   (∀ (i j : Fin 4),       Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist (p i) (p j))         ((PiLp.instDist 2 fun x => Real).dist (q i) (q j))) →     ∀ (i : Fin 6), Real.instLE.le (EastHendriksenParkTetrahedra.len p i) (EastHendriksenParkTetrahedra.len q i)",
+      "EastHendriksenParkTetrahedra.all_of_len": "∀ {P : Real → Real → Prop} {p q : Fin 4 → EastHendriksenParkTetrahedra.E3},   P 0 0 →     (∀ (i : Fin 6), P (EastHendriksenParkTetrahedra.len p i) (EastHendriksenParkTetrahedra.len q i)) →       ∀ (i j : Fin 4),         P ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) ((PiLp.instDist 2 fun x => Real).dist (q i) (q j))",
+      "EastHendriksenParkTetrahedra.edgeSum_eq_len": "∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3),   Eq (EastHendriksenParkTetrahedra.edgeSum p) (Finset.univ.sum fun i => EastHendriksenParkTetrahedra.len p i)",
+      "EastHendriksenParkTetrahedra.edgeSum_double": "∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3),   Eq (Finset.univ.sum fun i => Finset.univ.sum fun j => (PiLp.instDist 2 fun x => Real).dist (p i) (p j))     (instHMul.hMul 2 (EastHendriksenParkTetrahedra.edgeSum p))",
+      "EastHendriksenParkTetrahedra.edgeSum_comp": "∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3) (σ : Equiv.Perm (Fin 4)),   Eq (EastHendriksenParkTetrahedra.edgeSum (Function.comp p (EquivLike.toFunLike.coe σ)))     (EastHendriksenParkTetrahedra.edgeSum p)",
+      "EastHendriksenParkTetrahedra.edgeSum_le_five": "∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3},   (∀ (i j : Fin 4), Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) 1) →     ∀ {a b c : Real},       Real.instLE.le 0 a →         Real.instLE.le 0 b →           Real.instLE.le 0 c →             Eq (instHAdd.hAdd (instHAdd.hAdd a b) c) 1 →               Eq (p 0)                   (instHAdd.hAdd (instHAdd.hAdd (instHSMul.hSMul a (p 1)) (instHSMul.hSMul b (p 2)))                     (instHSMul.hSMul c (p 3))) →                 Real.instLE.le (EastHendriksenParkTetrahedra.edgeSum p) 5",
+      "EastHendriksenParkTetrahedra.exists_cross": "∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3},   Not (AffineIndependent Real p) →     (∀ (i j : Fin 4), Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) 1) →       Real.instLT.lt 5 (EastHendriksenParkTetrahedra.edgeSum p) →         Exists fun σ =>           EastHendriksenParkTetrahedra.Cross (p (EquivLike.toFunLike.coe σ 0)) (p (EquivLike.toFunLike.coe σ 1))             (p (EquivLike.toFunLike.coe σ 2)) (p (EquivLike.toFunLike.coe σ 3))",
+      "EastHendriksenParkTetrahedra.perm_pairs": "∀ (f : Fin 4 → Fin 4 → Real),   (∀ (i j : Fin 4), Eq (f i j) (f j i)) →     Eq (f 0 1) 1 →       Eq (f 2 3) 1 →         ∀ (σ : Equiv.Perm (Fin 4)),           (∀ (i j : Fin 4), Real.instLE.le (f i j) 1) →             And                 (Real.instLE.le                   (instHAdd.hAdd (f (EquivLike.toFunLike.coe σ 0) (EquivLike.toFunLike.coe σ 2))                     (f (EquivLike.toFunLike.coe σ 1) (EquivLike.toFunLike.coe σ 3)))                   (instHAdd.hAdd (f (EquivLike.toFunLike.coe σ 0) (EquivLike.toFunLike.coe σ 1))                     (f (EquivLike.toFunLike.coe σ 2) (EquivLike.toFunLike.coe σ 3))))                 (Real.instLE.le                   (instHAdd.hAdd (f (EquivLike.toFunLike.coe σ 0) (EquivLike.toFunLike.coe σ 3))                     (f (EquivLike.toFunLike.coe σ 1) (EquivLike.toFunLike.coe σ 2)))                   (instHAdd.hAdd (f (EquivLike.toFunLike.coe σ 0) (EquivLike.toFunLike.coe σ 1))                     (f (EquivLike.toFunLike.coe σ 2) (EquivLike.toFunLike.coe σ 3)))) →               And (Eq (f (EquivLike.toFunLike.coe σ 0) (EquivLike.toFunLike.coe σ 1)) 1)                 (Eq (f (EquivLike.toFunLike.coe σ 2) (EquivLike.toFunLike.coe σ 3)) 1)",
+      "EastHendriksenParkTetrahedra.cm6_len": "∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3),   Eq (EastHendriksenParkTetrahedra.cm6 (EastHendriksenParkTetrahedra.len p))     (instHMul.hMul 4 (instHPow.hPow (EastHendriksenParkTetrahedra.vdet p) 2))",
+      "EastHendriksenParkTetrahedra.exists_unit_cross": "∀ {x : Fin 6 → Real},   (∀ (i : Fin 6), Real.instLT.lt 0 (x i)) →     (∀ (i : Fin 6), Real.instLE.le (x i) 1) →       Real.instLT.lt 5 (Finset.univ.sum fun i => x i) →         Real.instLE.le (EastHendriksenParkTetrahedra.cm6 x) 0 →           Exists fun p =>             And               (∀ (i : Fin 6),                 And (Real.instLE.le (x i) (EastHendriksenParkTetrahedra.len p i))                   (Real.instLE.le (EastHendriksenParkTetrahedra.len p i) 1))               (Exists fun σ =>                 And                   (EastHendriksenParkTetrahedra.Cross (p (EquivLike.toFunLike.coe σ 0))                     (p (EquivLike.toFunLike.coe σ 1)) (p (EquivLike.toFunLike.coe σ 2))                     (p (EquivLike.toFunLike.coe σ 3)))                   (And                     (Eq                       ((PiLp.instDist 2 fun x => Real).dist (p (EquivLike.toFunLike.coe σ 0))                         (p (EquivLike.toFunLike.coe σ 1)))                       1)                     (Eq                       ((PiLp.instDist 2 fun x => Real).dist (p (EquivLike.toFunLike.coe σ 2))                         (p (EquivLike.toFunLike.coe σ 3)))                       1)))",
+      "EastHendriksenParkTetrahedra.edgeSum_le_of_cross": "∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3},   (∀ (i j : Fin 4), Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) 1) →     EastHendriksenParkTetrahedra.Cross (p 0) (p 1) (p 2) (p 3) →       Eq ((PiLp.instDist 2 fun x => Real).dist (p 0) (p 1)) 1 →         Eq ((PiLp.instDist 2 fun x => Real).dist (p 2) (p 3)) 1 →           Real.instLE.le (EastHendriksenParkTetrahedra.edgeSum p) (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha)",
+      "EastHendriksenParkTetrahedra.cm6_pos": "∀ {x : Fin 6 → Real},   (∀ (i : Fin 6), Real.instLT.lt 0 (x i)) →     (∀ (i : Fin 6), Real.instLE.le (x i) 1) →       Real.instLT.lt (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha) (Finset.univ.sum fun i => x i) →         Real.instLT.lt 0 (EastHendriksenParkTetrahedra.cm6 x)",
+      "EastHendriksenParkTetrahedra.cm6_scale": "∀ (x : Fin 6 → Real) (c : Real),   Eq (EastHendriksenParkTetrahedra.cm6 fun i => instHMul.hMul c (x i))     (instHMul.hMul (instHPow.hPow c 6) (EastHendriksenParkTetrahedra.cm6 x))",
+      "EastHendriksenParkTetrahedra.cm6_pos_scaled": "∀ {x : Fin 6 → Real} {D : Real},   (∀ (i : Fin 6), Real.instLT.lt 0 (x i)) →     (∀ (i : Fin 6), Real.instLE.le (x i) D) →       Real.instLT.lt (instHMul.hMul (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha) D)           (Finset.univ.sum fun i => x i) →         Real.instLT.lt 0 (EastHendriksenParkTetrahedra.cm6 x)",
+      "EastHendriksenParkTetrahedra.realizable_of_sum": "∀ {D x01 x23 x02 x13 x03 x12 : Real},   Real.instLT.lt 0 x01 →     Real.instLT.lt 0 x23 →       Real.instLT.lt 0 x02 →         Real.instLT.lt 0 x13 →           Real.instLT.lt 0 x03 →             Real.instLT.lt 0 x12 →               Real.instLE.le x01 D →                 Real.instLE.le x23 D →                   Real.instLE.le x02 D →                     Real.instLE.le x13 D →                       Real.instLE.le x03 D →                         Real.instLE.le x12 D →                           Real.instLT.lt (instHMul.hMul (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha) D)                               (instHAdd.hAdd                                 (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd x01 x23) x02) x13) x03)                                 x12) →                             EastHendriksenParkTetrahedra.Realizable x01 x23 x02 x13 x03 x12",
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_le": "∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3},   Not (AffineIndependent Real p) →     ∀ {D : Real},       (∀ (i j : Fin 4), Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) D) →         Real.instLE.le (EastHendriksenParkTetrahedra.edgeSum p)           (instHMul.hMul (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha) D)",
+      "EastHendriksenParkTetrahedra.exists_coplanar_edgeSum_eq": "Exists fun p =>   And (Not (AffineIndependent Real p))     (And (∀ (i j : Fin 4), Real.instLE.le ((PiLp.instDist 2 fun x => Real).dist (p i) (p j)) 1)       (Eq (EastHendriksenParkTetrahedra.edgeSum p) (instHAdd.hAdd 4 EastHendriksenParkTetrahedra.alpha)))",
+      "EastHendriksenParkTetrahedra.alpha_eq_sin": "Eq EastHendriksenParkTetrahedra.alpha (instHMul.hMul 4 (Real.sin (instHDiv.hDiv Real.pi 12)))",
+      "EastHendriksenParkTetrahedra.alpha_sq": "Eq (instHPow.hPow EastHendriksenParkTetrahedra.alpha 2) (instHSub.hSub 8 (instHMul.hMul 4 (Real.sqrt 3)))",
+      "EastHendriksenParkTetrahedra.sqrt3_bounds": "And (Real.instLT.lt 1.7320508 (Real.sqrt 3)) (Real.instLT.lt (Real.sqrt 3) 1.7320509)",
+      "EastHendriksenParkTetrahedra.alpha_pos": "Real.instLT.lt 0 EastHendriksenParkTetrahedra.alpha",
+      "EastHendriksenParkTetrahedra.alpha_bounds": "And (Real.instLT.lt 1.03527 EastHendriksenParkTetrahedra.alpha)   (Real.instLT.lt EastHendriksenParkTetrahedra.alpha 1.03528)",
+      "EastHendriksenParkTetrahedra.side_compare": "∀ {S X C C₁ c c₁ : Real},   Real.instLE.le 0 X →     Real.instLE.le 0 C₁ →       Real.instLE.le C₁ C →         Real.instLE.le c 1 →           Real.instLE.le 0 c₁ →             Real.instLE.le c₁ 1 →               Eq (instHSub.hSub (instHPow.hPow c₁ 2) (instHPow.hPow c 2))                   (instHMul.hMul (instHMul.hMul 8 X) (instHSub.hSub (instHPow.hPow C 2) (instHPow.hPow C₁ 2))) →                 Real.instLE.le (instHAdd.hAdd (instHMul.hMul (instHMul.hMul 4 S) C) c)                   (instHSub.hSub (instHAdd.hAdd (instHMul.hMul (instHMul.hMul 4 S) C₁) c₁)                     (instHMul.hMul (instHMul.hMul 4 (instHSub.hSub C C₁))                       (instHSub.hSub (instHMul.hMul X (instHAdd.hAdd C C₁)) S)))",
+      "EastHendriksenParkTetrahedra.side_sq": "∀ {u v c : Real},   Eq (instHPow.hPow c 2)       (instHAdd.hAdd         (instHSub.hSub (instHSub.hSub 3 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 u))))           (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 v))))         (instHMul.hMul 2 (Real.cos (instHAdd.hAdd (instHMul.hMul 2 u) (instHMul.hMul 2 v))))) →     Eq (instHPow.hPow c 2)       (instHAdd.hAdd 1         (instHMul.hMul (instHMul.hMul 4 (Real.cos (instHAdd.hAdd u v)))           (instHSub.hSub (Real.cos (instHAdd.hAdd u v)) (Real.cos (instHSub.hSub u v)))))",
+      "EastHendriksenParkTetrahedra.sin_add_sin_half": "∀ (u v : Real),   Eq (instHAdd.hAdd (Real.sin u) (Real.sin v))     (instHMul.hMul (instHMul.hMul 2 (Real.sin (instHDiv.hDiv (instHAdd.hAdd u v) 2)))       (Real.cos (instHDiv.hDiv (instHSub.hSub u v) 2)))",
+      "EastHendriksenParkTetrahedra.cos_half_sq": "∀ (x : Real), Eq (Real.cos x) (instHSub.hSub (instHMul.hMul 2 (instHPow.hPow (Real.cos (instHDiv.hDiv x 2)) 2)) 1)",
+      "EastHendriksenParkTetrahedra.side_le_one": "∀ {u v c : Real},   Real.instLE.le 0 u →     Real.instLE.le u (instHDiv.hDiv Real.pi 6) →       Real.instLE.le 0 v →         Real.instLE.le v (instHDiv.hDiv Real.pi 6) →           Real.instLE.le v u →             Eq (instHPow.hPow c 2)                 (instHAdd.hAdd                   (instHSub.hSub (instHSub.hSub 3 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 u))))                     (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 v))))                   (instHMul.hMul 2 (Real.cos (instHAdd.hAdd (instHMul.hMul 2 u) (instHMul.hMul 2 v))))) →               Real.instLE.le c 1",
+      "EastHendriksenParkTetrahedra.trig_large": "∀ {u v c : Real},   Real.instLE.le 0 u →     Real.instLE.le u (instHDiv.hDiv Real.pi 6) →       Real.instLE.le 0 v →         Real.instLE.le v (instHDiv.hDiv Real.pi 6) →           Real.instLE.le v u →             Real.instLE.le (instHDiv.hDiv Real.pi 6) (instHAdd.hAdd u v) →               Eq (instHPow.hPow c 2)                   (instHAdd.hAdd                     (instHSub.hSub (instHSub.hSub 3 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 u))))                       (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 v))))                     (instHMul.hMul 2 (Real.cos (instHAdd.hAdd (instHMul.hMul 2 u) (instHMul.hMul 2 v))))) →                 Real.instLE.le                   (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 (Real.sin u)) (instHMul.hMul 2 (Real.sin v))) c)                   (instHSub.hSub                     (instHAdd.hAdd 1                       (instHMul.hMul EastHendriksenParkTetrahedra.alpha                         (Real.cos (instHSub.hSub (instHAdd.hAdd u v) (instHDiv.hDiv Real.pi 4)))))                     (instHMul.hMul                       (instHMul.hMul 4                         (instHSub.hSub (Real.cos (instHDiv.hDiv (instHSub.hSub u v) 2))                           (Real.cos (instHDiv.hDiv (instHSub.hSub (instHDiv.hDiv Real.pi 3) (instHAdd.hAdd u v)) 2))))                       (instHSub.hSub                         (instHMul.hMul (Real.cos (instHAdd.hAdd u v))                           (instHAdd.hAdd (Real.cos (instHDiv.hDiv (instHSub.hSub u v) 2))                             (Real.cos (instHDiv.hDiv (instHSub.hSub (instHDiv.hDiv Real.pi 3) (instHAdd.hAdd u v)) 2))))                         (Real.sin (instHDiv.hDiv (instHAdd.hAdd u v) 2)))))",
+      "EastHendriksenParkTetrahedra.trig_small": "∀ {u v c : Real},   Real.instLE.le 0 u →     Real.instLE.le u (instHDiv.hDiv Real.pi 6) →       Real.instLE.le 0 v →         Real.instLE.le v (instHDiv.hDiv Real.pi 6) →           Real.instLE.le v u →             Real.instLE.le (instHAdd.hAdd u v) (instHDiv.hDiv Real.pi 6) →               Eq (instHPow.hPow c 2)                   (instHAdd.hAdd                     (instHSub.hSub (instHSub.hSub 3 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 u))))                       (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 v))))                     (instHMul.hMul 2 (Real.cos (instHAdd.hAdd (instHMul.hMul 2 u) (instHMul.hMul 2 v))))) →                 Real.instLE.le                   (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 (Real.sin u)) (instHMul.hMul 2 (Real.sin v))) c) 2",
+      "EastHendriksenParkTetrahedra.loss_nonneg": "∀ {u v : Real},   Real.instLE.le u (instHDiv.hDiv Real.pi 6) →     Real.instLE.le v u →       Real.instLE.le (instHDiv.hDiv Real.pi 6) (instHAdd.hAdd u v) →         And           (Real.instLE.le (2 / 5)             (instHSub.hSub               (instHMul.hMul (Real.cos (instHAdd.hAdd u v))                 (instHAdd.hAdd (Real.cos (instHDiv.hDiv (instHSub.hSub u v) 2))                   (Real.cos (instHDiv.hDiv (instHSub.hSub (instHDiv.hDiv Real.pi 3) (instHAdd.hAdd u v)) 2))))               (Real.sin (instHDiv.hDiv (instHAdd.hAdd u v) 2))))           (Real.instLE.le (Real.cos (instHDiv.hDiv (instHSub.hSub (instHDiv.hDiv Real.pi 3) (instHAdd.hAdd u v)) 2))             (Real.cos (instHDiv.hDiv (instHSub.hSub u v) 2)))",
+      "EastHendriksenParkTetrahedra.trig_core": "∀ {u v c : Real},   Real.instLE.le 0 u →     Real.instLE.le u (instHDiv.hDiv Real.pi 6) →       Real.instLE.le 0 v →         Real.instLE.le v (instHDiv.hDiv Real.pi 6) →           Eq (instHPow.hPow c 2)               (instHAdd.hAdd                 (instHSub.hSub (instHSub.hSub 3 (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 u))))                   (instHMul.hMul 2 (Real.cos (instHMul.hMul 2 v))))                 (instHMul.hMul 2 (Real.cos (instHAdd.hAdd (instHMul.hMul 2 u) (instHMul.hMul 2 v))))) →             Real.instLE.le               (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 (Real.sin u)) (instHMul.hMul 2 (Real.sin v))) c)               (instHAdd.hAdd 1 EastHendriksenParkTetrahedra.alpha)"
+    },
+    "verify_axiom_queries_count": 233,
+    "trusted_definition_surface": [
+      "EastHendriksenParkTetrahedra.Cross (EastHendriksenParkTetrahedra.Path)",
+      "EastHendriksenParkTetrahedra.E3 (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.Fam (EastHendriksenParkTetrahedra.Thin)",
+      "EastHendriksenParkTetrahedra.Fx (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.Fx._proof_1 (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.Good (EastHendriksenParkTetrahedra.Count)",
+      "EastHendriksenParkTetrahedra.Good._proof_1 (EastHendriksenParkTetrahedra.Count)",
+      "EastHendriksenParkTetrahedra.IsDeficit (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.IsIntegerTetrahedron (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.LegPair (EastHendriksenParkTetrahedra.Legs)",
+      "EastHendriksenParkTetrahedra.LegPair._proof_1 (EastHendriksenParkTetrahedra.Legs)",
+      "EastHendriksenParkTetrahedra.Mat (EastHendriksenParkTetrahedra.Count)",
+      "EastHendriksenParkTetrahedra.MatRel (EastHendriksenParkTetrahedra.Count)",
+      "EastHendriksenParkTetrahedra.Realizable (EastHendriksenParkTetrahedra.Embed)",
+      "EastHendriksenParkTetrahedra.SameShape (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.Sols (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.Sols._f (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.Sols.match_1 (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.Tri (EastHendriksenParkTetrahedra.Embed)",
+      "EastHendriksenParkTetrahedra.Zx (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.aLow (EastHendriksenParkTetrahedra.Least)",
+      "EastHendriksenParkTetrahedra.aUp (EastHendriksenParkTetrahedra.Least)",
+      "EastHendriksenParkTetrahedra.allLe (EastHendriksenParkTetrahedra.Compute)",
+      "EastHendriksenParkTetrahedra.allLe._f (EastHendriksenParkTetrahedra.Compute)",
+      "EastHendriksenParkTetrahedra.allLe.match_1 (EastHendriksenParkTetrahedra.Compute)",
+      "EastHendriksenParkTetrahedra.alpha (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.alpha._proof_1 (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.alpha._proof_2 (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.bTerm (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.bump (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.bump.match_1 (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.chain (EastHendriksenParkTetrahedra.Least)",
+      "EastHendriksenParkTetrahedra.chain._f (EastHendriksenParkTetrahedra.Least)",
+      "EastHendriksenParkTetrahedra.chain.match_1 (EastHendriksenParkTetrahedra.Least)",
+      "EastHendriksenParkTetrahedra.cls (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.cls._proof_1 (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.cm (EastHendriksenParkTetrahedra.Embed)",
+      "EastHendriksenParkTetrahedra.cm6 (EastHendriksenParkTetrahedra.Path)",
+      "EastHendriksenParkTetrahedra.cm6._proof_1 (EastHendriksenParkTetrahedra.Path)",
+      "EastHendriksenParkTetrahedra.cmPos (EastHendriksenParkTetrahedra.Compute)",
+      "EastHendriksenParkTetrahedra.cnt (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.compl (EastHendriksenParkTetrahedra.Count)",
+      "EastHendriksenParkTetrahedra.convergents (EastHendriksenParkTetrahedra.Least)",
+      "EastHendriksenParkTetrahedra.dStar (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.deficitOrbits (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.edgeSum (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.edgeSum._proof_1 (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.exceptional (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.famW (EastHendriksenParkTetrahedra.Thin)",
+      "EastHendriksenParkTetrahedra.famW.match_1 (EastHendriksenParkTetrahedra.Thin)",
+      "EastHendriksenParkTetrahedra.hiT (EastHendriksenParkTetrahedra.Thin)",
+      "EastHendriksenParkTetrahedra.legMax (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.len (EastHendriksenParkTetrahedra.Path)",
+      "EastHendriksenParkTetrahedra.len._proof_1 (EastHendriksenParkTetrahedra.Path)",
+      "EastHendriksenParkTetrahedra.loT (EastHendriksenParkTetrahedra.Thin)",
+      "EastHendriksenParkTetrahedra.mk6 (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.mkT (EastHendriksenParkTetrahedra.Thin)",
+      "EastHendriksenParkTetrahedra.natDist (EastHendriksenParkTetrahedra.Count)",
+      "EastHendriksenParkTetrahedra.okEntry (EastHendriksenParkTetrahedra.Least)",
+      "EastHendriksenParkTetrahedra.orbitCount (EastHendriksenParkTetrahedra.Count)",
+      "EastHendriksenParkTetrahedra.pawLabels (EastHendriksenParkTetrahedra.Compute)",
+      "EastHendriksenParkTetrahedra.paws29 (EastHendriksenParkTetrahedra.Compute)",
+      "EastHendriksenParkTetrahedra.pull (EastHendriksenParkTetrahedra.Exact)",
+      "EastHendriksenParkTetrahedra.raise (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.realDef (EastHendriksenParkTetrahedra.Count)",
+      "EastHendriksenParkTetrahedra.rep (EastHendriksenParkTetrahedra.Burnside)",
+      "EastHendriksenParkTetrahedra.sideMax (EastHendriksenParkTetrahedra.Rhombus)",
+      "EastHendriksenParkTetrahedra.sideSum (EastHendriksenParkTetrahedra.Rhombus)",
+      "EastHendriksenParkTetrahedra.stableValue (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.s₁ (EastHendriksenParkTetrahedra.Rhombus)",
+      "EastHendriksenParkTetrahedra.s₂ (EastHendriksenParkTetrahedra.Rhombus)",
+      "EastHendriksenParkTetrahedra.s₃ (EastHendriksenParkTetrahedra.Rhombus)",
+      "EastHendriksenParkTetrahedra.s₄ (EastHendriksenParkTetrahedra.Rhombus)",
+      "EastHendriksenParkTetrahedra.test29 (EastHendriksenParkTetrahedra.Compute)",
+      "EastHendriksenParkTetrahedra.tetraCount (EastHendriksenParkTetrahedra.Defs)",
+      "EastHendriksenParkTetrahedra.thinMat (EastHendriksenParkTetrahedra.Thin)",
+      "EastHendriksenParkTetrahedra.thinParams (EastHendriksenParkTetrahedra.Thin)",
+      "EastHendriksenParkTetrahedra.vdet (EastHendriksenParkTetrahedra.Embed)",
+      "EastHendriksenParkTetrahedra.vdet._proof_1 (EastHendriksenParkTetrahedra.Embed)",
+      "EastHendriksenParkTetrahedra.vdet._proof_2 (EastHendriksenParkTetrahedra.Embed)"
+    ],
+    "custom_definition_count": 80,
+    "spec_comparator_checked": 29,
+    "spec_comparator_theorems_checked": 14,
+    "spec_comparator_definitions_checked": 15,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "EastHendriksenParkTetrahedra.conjecture_4_13": "∀ {d k : ℕ}, ↑k < (2 - √6 + √2) * ↑d → ↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) = EastHendriksenParkTetrahedra.stableValue k",
+      "EastHendriksenParkTetrahedra.stable_range_iff": "∀ {d n : ℕ}, 2 ≤ d → n ≤ 6 * d → (↑(EastHendriksenParkTetrahedra.tetraCount d n) = EastHendriksenParkTetrahedra.stableValue (6 * d - n) ↔ 4 * d + EastHendriksenParkTetrahedra.legMax d < n)",
+      "EastHendriksenParkTetrahedra.legMax_value": "∀ {d : ℕ}, 2 ≤ d → (d ∉ EastHendriksenParkTetrahedra.exceptional → EastHendriksenParkTetrahedra.legMax d = ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊) ∧ (d ∈ EastHendriksenParkTetrahedra.exceptional → EastHendriksenParkTetrahedra.legMax d + 1 = ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊)",
+      "EastHendriksenParkTetrahedra.sharp_form_iff": "∀ {d : ℕ}, 1 ≤ d → ((∀ n ≤ 6 * d, ↑(EastHendriksenParkTetrahedra.tetraCount d n) = EastHendriksenParkTetrahedra.stableValue (6 * d - n) ↔ (4 + EastHendriksenParkTetrahedra.alpha) * ↑d < ↑n) ↔ d ∉ EastHendriksenParkTetrahedra.exceptional)",
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": "IsLeast EastHendriksenParkTetrahedra.exceptional EastHendriksenParkTetrahedra.dStar",
+      "EastHendriksenParkTetrahedra.exceptional_stable": "∀ {d : ℕ}, d ∈ EastHendriksenParkTetrahedra.exceptional → ↑(EastHendriksenParkTetrahedra.tetraCount d (4 * d + ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊)) = EastHendriksenParkTetrahedra.stableValue (6 * d - (4 * d + ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊)) ∧ ↑(4 * d + ⌊EastHendriksenParkTetrahedra.alpha * ↑d⌋₊) ≤ (4 + EastHendriksenParkTetrahedra.alpha) * ↑d",
+      "EastHendriksenParkTetrahedra.printed_range_iff": "∀ {d : ℕ}, 1 ≤ d → ((∀ k < d, ↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) = EastHendriksenParkTetrahedra.stableValue k) ↔ d ≤ 28)",
+      "EastHendriksenParkTetrahedra.printed_range_failure": "EastHendriksenParkTetrahedra.tetraCount 29 (6 * 29 - 28) = 6744 ∧ EastHendriksenParkTetrahedra.stableValue 28 = 6747",
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": "∀ {d k : ℕ}, k ≤ 6 * d → ↑(EastHendriksenParkTetrahedra.tetraCount d (6 * d - k)) ≤ EastHendriksenParkTetrahedra.stableValue k",
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": "∀ (k : ℕ), ↑(EastHendriksenParkTetrahedra.deficitOrbits k) = EastHendriksenParkTetrahedra.stableValue k",
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": "∀ {D : ℝ} {x : Fin 4 → Fin 4 → ℝ}, (∀ (i j : Fin 4), x i j = x j i) → (∀ (i j : Fin 4), i ≠ j → 0 < x i j) → (∀ (i j : Fin 4), i ≠ j → x i j ≤ D) → (4 + EastHendriksenParkTetrahedra.alpha) * D < x 0 1 + x 0 2 + x 0 3 + x 1 2 + x 1 3 + x 2 3 → ∃ (p : Fin 4 → EastHendriksenParkTetrahedra.E3), AffineIndependent ℝ p ∧ ∀ (i j : Fin 4), i ≠ j → dist (p i) (p j) = x i j",
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": "(∀ (p : Fin 4 → EastHendriksenParkTetrahedra.E3) (D : ℝ), ¬AffineIndependent ℝ p → (∀ (i j : Fin 4), dist (p i) (p j) ≤ D) → EastHendriksenParkTetrahedra.edgeSum p ≤ (4 + EastHendriksenParkTetrahedra.alpha) * D) ∧ ∃ (p : Fin 4 → EastHendriksenParkTetrahedra.E3), ¬AffineIndependent ℝ p ∧ (∀ (i j : Fin 4), dist (p i) (p j) ≤ 1) ∧ EastHendriksenParkTetrahedra.edgeSum p = 4 + EastHendriksenParkTetrahedra.alpha",
+      "EastHendriksenParkTetrahedra.formula_4_10": "∀ {d : ℕ}, 1111 ≤ d → EastHendriksenParkTetrahedra.tetraCount d (3 * d + 5) = 2 * d + 15",
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": "EastHendriksenParkTetrahedra.tetraCount 1110 (3 * 1110 + 5) = 2236"
+    },
+    "statement_sha256": {
+      "EastHendriksenParkTetrahedra.conjecture_4_13": "25f1eba27551128a0fbcc1ec80286e07f2bff1a0398bff7b47ac246741c24bf8",
+      "EastHendriksenParkTetrahedra.stable_range_iff": "c2077334754e6e3d2d3bda32b4f50e2252825f4156bf66df61c330665b44030b",
+      "EastHendriksenParkTetrahedra.legMax_value": "3c84e25eec42c19482d33253b681c3f9ae387478ac3e876777cf299c8bf3d804",
+      "EastHendriksenParkTetrahedra.sharp_form_iff": "693c2127854549e1be91cb37c37cae545182831acf124c72a576f8eca4a15a34",
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": "53b81393fa40b814636efed10fdff45470db546057dfdef2ccbb5624e5230e5f",
+      "EastHendriksenParkTetrahedra.exceptional_stable": "5f1556253c77dbb4c691f99a60d6e655a35695b0dd4617c0f969ae7dd82b0e8b",
+      "EastHendriksenParkTetrahedra.printed_range_iff": "ec29d175870b888fb174673fef073bc8e397dd707f75452a86baa5760892dbf2",
+      "EastHendriksenParkTetrahedra.printed_range_failure": "7ce2c5eab37f632f4b8e65103e70bd5b33d40a6afe42088711b3eaa10a9ab186",
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": "907b31b51fcd46619ea4c087e4ce3d21dbbd1cdb6a8908008025c3ba8c32f591",
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": "e00c9847d69864edd34480d4fff6eb9e16a083c0f2b5b7569d0ffab84247fc85",
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": "9e236ae37c986ba854dadcfb2647157ecea4a95996842c7d0183d7d58e043408",
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": "f149ab79c6af09b1838da4b55e526d448f83603353b0f92fd35ac5b4775261b7",
+      "EastHendriksenParkTetrahedra.formula_4_10": "b4449e2bbb9904863421dad13e0c293f1cce5625943dfad6ca70c7b3daa1a358",
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": "10fce797736144dd20a8d2b10a6dcbd16d64cf79f4d05fe83ad9f8f688ce15de"
+    },
+    "binders": {
+      "EastHendriksenParkTetrahedra.conjecture_4_13": 3,
+      "EastHendriksenParkTetrahedra.stable_range_iff": 4,
+      "EastHendriksenParkTetrahedra.legMax_value": 2,
+      "EastHendriksenParkTetrahedra.sharp_form_iff": 2,
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": 0,
+      "EastHendriksenParkTetrahedra.exceptional_stable": 2,
+      "EastHendriksenParkTetrahedra.printed_range_iff": 2,
+      "EastHendriksenParkTetrahedra.printed_range_failure": 0,
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": 3,
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": 1,
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": 6,
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": 0,
+      "EastHendriksenParkTetrahedra.formula_4_10": 2,
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": 0
+    },
+    "witness_coverage": {
+      "EastHendriksenParkTetrahedra.conjecture_4_13": "required",
+      "EastHendriksenParkTetrahedra.stable_range_iff": "required",
+      "EastHendriksenParkTetrahedra.legMax_value": "required",
+      "EastHendriksenParkTetrahedra.sharp_form_iff": "required",
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": "inapplicable",
+      "EastHendriksenParkTetrahedra.exceptional_stable": "required",
+      "EastHendriksenParkTetrahedra.printed_range_iff": "required",
+      "EastHendriksenParkTetrahedra.printed_range_failure": "inapplicable",
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": "required",
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": "inapplicable",
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": "required",
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": "inapplicable",
+      "EastHendriksenParkTetrahedra.formula_4_10": "required",
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": "inapplicable"
+    },
+    "nonvacuity": {
+      "EastHendriksenParkTetrahedra.conjecture_4_13": "∃ (d : ℕ) (k : ℕ) (_ : ↑k < (2 - √6 + √2) * ↑d), True",
+      "EastHendriksenParkTetrahedra.stable_range_iff": "∃ (d : ℕ) (n : ℕ) (_ : 2 ≤ d) (_ : n ≤ 6 * d), True",
+      "EastHendriksenParkTetrahedra.legMax_value": "∃ (d : ℕ) (_ : 2 ≤ d), True",
+      "EastHendriksenParkTetrahedra.sharp_form_iff": "∃ (d : ℕ) (_ : 1 ≤ d), True",
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": "True",
+      "EastHendriksenParkTetrahedra.exceptional_stable": "∃ (d : ℕ) (_ : d ∈ EastHendriksenParkTetrahedra.exceptional), True",
+      "EastHendriksenParkTetrahedra.printed_range_iff": "∃ (d : ℕ) (_ : 1 ≤ d), True",
+      "EastHendriksenParkTetrahedra.printed_range_failure": "True",
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": "∃ (d : ℕ) (k : ℕ) (_ : k ≤ 6 * d), True",
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": "∃ (k : ℕ), True",
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": "∃ (D : ℝ) (x : Fin 4 → Fin 4 → ℝ) (_ : ∀ (i j : Fin 4), x i j = x j i) (_ : ∀ (i j : Fin 4), i ≠ j → 0 < x i j) (_ : ∀ (i j : Fin 4), i ≠ j → x i j ≤ D) (_ : (4 + EastHendriksenParkTetrahedra.alpha) * D < x 0 1 + x 0 2 + x 0 3 + x 1 2 + x 1 3 + x 2 3), True",
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": "True",
+      "EastHendriksenParkTetrahedra.formula_4_10": "∃ (d : ℕ) (_ : 1111 ≤ d), True",
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": "True"
+    },
+    "witnesses": {
+      "EastHendriksenParkTetrahedra.conjecture_4_13": [
+        "EastHendriksenParkTetrahedra.Sanity.conjecture_4_13_nonvacuous"
+      ],
+      "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp": [],
+      "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue": [],
+      "EastHendriksenParkTetrahedra.exceptional_stable": [
+        "EastHendriksenParkTetrahedra.Sanity.exceptional_stable_nonvacuous"
+      ],
+      "EastHendriksenParkTetrahedra.formula_4_10": [
+        "EastHendriksenParkTetrahedra.Sanity.formula_4_10_nonvacuous"
+      ],
+      "EastHendriksenParkTetrahedra.formula_4_10_threshold": [],
+      "EastHendriksenParkTetrahedra.isLeast_exceptional": [],
+      "EastHendriksenParkTetrahedra.legMax_value": [
+        "EastHendriksenParkTetrahedra.Sanity.legMax_value_nonvacuous"
+      ],
+      "EastHendriksenParkTetrahedra.printed_range_failure": [],
+      "EastHendriksenParkTetrahedra.printed_range_iff": [
+        "EastHendriksenParkTetrahedra.Sanity.printed_range_iff_nonvacuous",
+        "EastHendriksenParkTetrahedra.Sanity.sharp_form_iff_nonvacuous"
+      ],
+      "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum": [
+        "EastHendriksenParkTetrahedra.Sanity.realizable_of_large_edgeSum_nonvacuous"
+      ],
+      "EastHendriksenParkTetrahedra.sharp_form_iff": [
+        "EastHendriksenParkTetrahedra.Sanity.printed_range_iff_nonvacuous",
+        "EastHendriksenParkTetrahedra.Sanity.sharp_form_iff_nonvacuous"
+      ],
+      "EastHendriksenParkTetrahedra.stable_range_iff": [
+        "EastHendriksenParkTetrahedra.Sanity.stable_range_iff_nonvacuous"
+      ],
+      "EastHendriksenParkTetrahedra.tetraCount_le_stableValue": [
+        "EastHendriksenParkTetrahedra.Sanity.tetraCount_le_stableValue_nonvacuous"
+      ]
+    },
+    "surface": [
+      "EastHendriksenParkTetrahedra.stableValue",
+      "EastHendriksenParkTetrahedra.bTerm",
+      "EastHendriksenParkTetrahedra.tetraCount",
+      "EastHendriksenParkTetrahedra.SameShape",
+      "EastHendriksenParkTetrahedra.E3",
+      "EastHendriksenParkTetrahedra.IsIntegerTetrahedron",
+      "EastHendriksenParkTetrahedra.IsIntegerTetrahedron.mk",
+      "EastHendriksenParkTetrahedra.edgeSum",
+      "EastHendriksenParkTetrahedra.legMax",
+      "EastHendriksenParkTetrahedra.alpha",
+      "EastHendriksenParkTetrahedra.exceptional",
+      "EastHendriksenParkTetrahedra.dStar",
+      "EastHendriksenParkTetrahedra.deficitOrbits",
+      "EastHendriksenParkTetrahedra.IsDeficit",
+      "EastHendriksenParkTetrahedra.IsDeficit.mk"
+    ],
+    "domain_model_surface": [
+      "EastHendriksenParkTetrahedra.stableValue",
+      "EastHendriksenParkTetrahedra.bTerm",
+      "EastHendriksenParkTetrahedra.tetraCount",
+      "EastHendriksenParkTetrahedra.SameShape",
+      "EastHendriksenParkTetrahedra.E3",
+      "EastHendriksenParkTetrahedra.IsIntegerTetrahedron",
+      "EastHendriksenParkTetrahedra.edgeSum",
+      "EastHendriksenParkTetrahedra.legMax",
+      "EastHendriksenParkTetrahedra.alpha",
+      "EastHendriksenParkTetrahedra.exceptional",
+      "EastHendriksenParkTetrahedra.dStar",
+      "EastHendriksenParkTetrahedra.deficitOrbits",
+      "EastHendriksenParkTetrahedra.IsDeficit"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "EastHendriksenParkTetrahedra.alpha",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "EastHendriksenParkTetrahedra.bTerm",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EastHendriksenParkTetrahedra.conjecture_4_13",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "EastHendriksenParkTetrahedra.deficitOrbits",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EastHendriksenParkTetrahedra.exceptional",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EastHendriksenParkTetrahedra.exceptional_stable",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EastHendriksenParkTetrahedra.legMax",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "EastHendriksenParkTetrahedra.legMax",
+        "details": [
+          "Finset.sup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EastHendriksenParkTetrahedra.printed_range_failure",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EastHendriksenParkTetrahedra.printed_range_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EastHendriksenParkTetrahedra.sharp_form_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "EastHendriksenParkTetrahedra.stableValue",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EastHendriksenParkTetrahedra.stable_range_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "EastHendriksenParkTetrahedra.tetraCount",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "EastHendriksenParkTetrahedra.tetraCount_le_stableValue",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.bTerm"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.bTerm_values",
+        "statement": "EastHendriksenParkTetrahedra.bTerm 0 = 96 ∧ EastHendriksenParkTetrahedra.bTerm 12 = 192 ∧ EastHendriksenParkTetrahedra.bTerm 1 = 53 ∧ EastHendriksenParkTetrahedra.bTerm 2 = 104 ∧ EastHendriksenParkTetrahedra.bTerm 3 = 117 ∧ EastHendriksenParkTetrahedra.bTerm 4 = 128 ∧ EastHendriksenParkTetrahedra.bTerm 6 = 168"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.edgeSum"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.edgeSum_ne_zero",
+        "statement": "∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3}, AffineIndependent ℝ p → EastHendriksenParkTetrahedra.edgeSum p ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.alpha"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.alpha_eq",
+        "statement": "EastHendriksenParkTetrahedra.alpha = 4 * Real.sin (Real.pi / 12)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.dStar"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.dStar_facts",
+        "statement": "EastHendriksenParkTetrahedra.dStar % 2 = 1 ∧ 10 ^ 40 < EastHendriksenParkTetrahedra.dStar ∧ EastHendriksenParkTetrahedra.dStar < 10 ^ 41"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.stable_range_iff_nonvacuous",
+        "statement": "∃ (d : ℕ) (n : ℕ) (_ : 2 ≤ d) (_ : n ≤ 6 * d), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.E3",
+          "EastHendriksenParkTetrahedra.IsIntegerTetrahedron"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.exists_unit",
+        "statement": "∃ (p : Fin 4 → EastHendriksenParkTetrahedra.E3), EastHendriksenParkTetrahedra.IsIntegerTetrahedron 1 6 p"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.stableValue"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.stableValue_ne",
+        "statement": "EastHendriksenParkTetrahedra.stableValue 3 ≠ 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.tetraCount_le_stableValue_nonvacuous",
+        "statement": "∃ (d : ℕ) (k : ℕ) (_ : k ≤ 6 * d), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.edgeSum"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.edgeSum_const",
+        "statement": "∀ (x : EastHendriksenParkTetrahedra.E3), (EastHendriksenParkTetrahedra.edgeSum fun (x_1 : Fin 4) => x) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.tetraCount"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six",
+        "statement": "EastHendriksenParkTetrahedra.tetraCount 1 6 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.legMax"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.legMax_hundred",
+        "statement": "EastHendriksenParkTetrahedra.legMax 100 = 103"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.six_le_of_isIntegerTetrahedron",
+        "statement": "∀ {d n : ℕ} {p : Fin 4 → EastHendriksenParkTetrahedra.E3}, EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n p → 6 ≤ n"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.IsDeficit"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.isDeficit_zero",
+        "statement": "EastHendriksenParkTetrahedra.IsDeficit 0 fun (x x_1 : Fin 4) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.tetraCount"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six_ne",
+        "statement": "EastHendriksenParkTetrahedra.tetraCount 1 6 ≠ EastHendriksenParkTetrahedra.tetraCount 1 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.legMax"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.legMax_one",
+        "statement": "EastHendriksenParkTetrahedra.legMax 1 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.deficitOrbits"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_values",
+        "statement": "EastHendriksenParkTetrahedra.deficitOrbits 1 = 1 ∧ EastHendriksenParkTetrahedra.deficitOrbits 2 = 3 ∧ EastHendriksenParkTetrahedra.deficitOrbits 6 = 31"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.IsIntegerTetrahedron"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.not_isIntegerTetrahedron_const",
+        "statement": "∀ (d n : ℕ) (x : EastHendriksenParkTetrahedra.E3), ¬EastHendriksenParkTetrahedra.IsIntegerTetrahedron d n fun (x_1 : Fin 4) => x"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.sharp_form_iff_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 1 ≤ d), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.SameShape"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.not_sameShape_const",
+        "statement": "∀ {p : Fin 4 → EastHendriksenParkTetrahedra.E3}, AffineIndependent ℝ p → ∀ (x : EastHendriksenParkTetrahedra.E3), ¬EastHendriksenParkTetrahedra.SameShape p fun (x_1 : Fin 4) => x"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.E3",
+          "EastHendriksenParkTetrahedra.SameShape"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.sameShape_equivalence",
+        "statement": "Equivalence EastHendriksenParkTetrahedra.SameShape"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.tetraCount"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.tetraCount_two_eleven",
+        "statement": "EastHendriksenParkTetrahedra.tetraCount 2 11 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.alpha"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.alpha_near",
+        "statement": "1.0352 < EastHendriksenParkTetrahedra.alpha ∧ EastHendriksenParkTetrahedra.alpha < 1.0353"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.exceptional"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.exceptional_stable_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : d ∈ EastHendriksenParkTetrahedra.exceptional), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.printed_range_iff_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 1 ≤ d), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.exceptional",
+          "EastHendriksenParkTetrahedra.dStar"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.dStar_pred_notMem",
+        "statement": "EastHendriksenParkTetrahedra.dStar - 1 ∉ EastHendriksenParkTetrahedra.exceptional"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.exceptional"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.notMem_exceptional_of_le",
+        "statement": "∀ {d : ℕ}, d ≤ 1000 → d ∉ EastHendriksenParkTetrahedra.exceptional"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.IsDeficit"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.not_isDeficit_ones",
+        "statement": "¬EastHendriksenParkTetrahedra.IsDeficit 6 fun (i j : Fin 4) => if i = j then 0 else 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.exceptional",
+          "EastHendriksenParkTetrahedra.dStar"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.dStar_mem_exceptional",
+        "statement": "EastHendriksenParkTetrahedra.dStar ∈ EastHendriksenParkTetrahedra.exceptional"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.alpha"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.realizable_of_large_edgeSum_nonvacuous",
+        "statement": "∃ (D : ℝ) (x : Fin 4 → Fin 4 → ℝ) (_ : ∀ (i j : Fin 4), x i j = x j i) (_ : ∀ (i j : Fin 4), i ≠ j → 0 < x i j) (_ : ∀ (i j : Fin 4), i ≠ j → x i j ≤ D) (_ : (4 + EastHendriksenParkTetrahedra.alpha) * D < x 0 1 + x 0 2 + x 0 3 + x 1 2 + x 1 3 + x 2 3), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.legMax"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.legMax_hundred_ne",
+        "statement": "EastHendriksenParkTetrahedra.legMax 100 ≠ 104"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.conjecture_4_13_nonvacuous",
+        "statement": "∃ (d : ℕ) (k : ℕ) (_ : ↑k < (2 - √6 + √2) * ↑d), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_eq_stableValue_nonvacuous",
+        "statement": "∃ (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.stableValue"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.stableValue_values",
+        "statement": "List.map EastHendriksenParkTetrahedra.stableValue (List.range 13) = [1, 1, 3, 6, 11, 18, 31, 47, 72, 105, 149, 206, 281]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.deficitOrbits"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_two_ne_one",
+        "statement": "EastHendriksenParkTetrahedra.deficitOrbits 2 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.bTerm"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.bTerm_twelve_ne_zero_case",
+        "statement": "EastHendriksenParkTetrahedra.bTerm 12 ≠ EastHendriksenParkTetrahedra.bTerm 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.formula_4_10_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 1111 ≤ d), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.tetraCount"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.tetraCount_eq_zero",
+        "statement": "∀ {d n : ℕ}, n < 6 → EastHendriksenParkTetrahedra.tetraCount d n = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "EastHendriksenParkTetrahedra.alpha"
+        ],
+        "name": "EastHendriksenParkTetrahedra.Sanity.alpha_ne_one",
+        "statement": "EastHendriksenParkTetrahedra.alpha ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "EastHendriksenParkTetrahedra.Sanity.legMax_value_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "EastHendriksenParkTetrahedra.Sanity.alpha_eq",
+        "EastHendriksenParkTetrahedra.Sanity.alpha_near",
+        "EastHendriksenParkTetrahedra.Sanity.bTerm_values",
+        "EastHendriksenParkTetrahedra.Sanity.dStar_facts",
+        "EastHendriksenParkTetrahedra.Sanity.dStar_mem_exceptional",
+        "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_values",
+        "EastHendriksenParkTetrahedra.Sanity.edgeSum_const",
+        "EastHendriksenParkTetrahedra.Sanity.exists_unit",
+        "EastHendriksenParkTetrahedra.Sanity.isDeficit_zero",
+        "EastHendriksenParkTetrahedra.Sanity.legMax_hundred",
+        "EastHendriksenParkTetrahedra.Sanity.legMax_one",
+        "EastHendriksenParkTetrahedra.Sanity.sameShape_equivalence",
+        "EastHendriksenParkTetrahedra.Sanity.stableValue_values",
+        "EastHendriksenParkTetrahedra.Sanity.tetraCount_eq_zero",
+        "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six",
+        "EastHendriksenParkTetrahedra.Sanity.tetraCount_two_eleven"
+      ],
+      "negative": [
+        "EastHendriksenParkTetrahedra.Sanity.alpha_ne_one",
+        "EastHendriksenParkTetrahedra.Sanity.bTerm_twelve_ne_zero_case",
+        "EastHendriksenParkTetrahedra.Sanity.dStar_pred_notMem",
+        "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_two_ne_one",
+        "EastHendriksenParkTetrahedra.Sanity.edgeSum_ne_zero",
+        "EastHendriksenParkTetrahedra.Sanity.legMax_hundred_ne",
+        "EastHendriksenParkTetrahedra.Sanity.notMem_exceptional_of_le",
+        "EastHendriksenParkTetrahedra.Sanity.not_isDeficit_ones",
+        "EastHendriksenParkTetrahedra.Sanity.not_isIntegerTetrahedron_const",
+        "EastHendriksenParkTetrahedra.Sanity.not_sameShape_const",
+        "EastHendriksenParkTetrahedra.Sanity.stableValue_ne",
+        "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six_ne"
+      ]
+    }
+  },
+  "target": "EastHendriksenParkTetrahedra",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "EastHendriksenParkTetrahedra/Sanity.lean",
+  "source_files": 18,
+  "sources_sha256": "3006e0bcf05ac8ab8d69872b3b95ac2f9fdb6b6e58bc460483a30d944b49672d",
+  "per_file_sha256": {
+    "EastHendriksenParkTetrahedra.lean": "425cd7be45539b427dc677bad529487f9f4a4601515175284616e64d243fb3bb",
+    "EastHendriksenParkTetrahedra/Burnside.lean": "5286c9f2e46cf0f6d74f06fc498b2786b7a1ee1293517d4e8fd54b4d3701bf10",
+    "EastHendriksenParkTetrahedra/Compute.lean": "953680b756a902a4892f8cdbc7a4dee9057853978bafc202261b040ecbda2988",
+    "EastHendriksenParkTetrahedra/Count.lean": "48760b3460b564dbd5024510b5cdc9c229107305324802fd2adcd2b95feb8141",
+    "EastHendriksenParkTetrahedra/Defs.lean": "322f20ac8387df8dfbd70f76168e82e3214dc17f4da96058639a5f2da43071be",
+    "EastHendriksenParkTetrahedra/Embed.lean": "e18c280de4131633998425d938a5fa8e447ee62dc801e0a9743804ec740a7dae",
+    "EastHendriksenParkTetrahedra/Exact.lean": "a70c90f8928a4427b8049740e94260dd7b78351ae23042074739e6c04972ebca",
+    "EastHendriksenParkTetrahedra/Gap.lean": "c27f164b7fbdefa5321f576c1d0c91d2e93426650cd66301e871a2454451ccd7",
+    "EastHendriksenParkTetrahedra/Least.lean": "e5af47a5fd5ae78e99fba749fd4a3f7e3315310dfce28619492bbc604d216475",
+    "EastHendriksenParkTetrahedra/Legs.lean": "085b3ddfbfbac99a61a9fe90aff57004002dc2ab05e5f8c9e65d12867d26ca67",
+    "EastHendriksenParkTetrahedra/Main.lean": "dcc20b041dc6ee41e1bf80f72bbf10f2a5c95420f0263dbfd5b7931f801e4890",
+    "EastHendriksenParkTetrahedra/Path.lean": "3687bac071b23bee751c873ff227e05d41f191892d891b2a717d368d026b5f01",
+    "EastHendriksenParkTetrahedra/Rhombus.lean": "7b8fb564c64ccebc168f87123a0c5cc241055fd7ee0c8b5485f0754b22abb4ec",
+    "EastHendriksenParkTetrahedra/Sanity.lean": "678ddacf409e537eb8888f15f64d26c657df284d1280f4e95cb77d162ef0e763",
+    "EastHendriksenParkTetrahedra/Thin.lean": "539201018a74d5a950a35d3fd4181c989c422ab814ff3ee85c5d2c4ee2261ef6",
+    "EastHendriksenParkTetrahedra/Threshold.lean": "fae5d7e3665b8ddc8ecff797caa0f115f6b4dec5647931bc2b88d04c5094f7f4",
+    "EastHendriksenParkTetrahedra/Trig.lean": "0fde829d8bf1a83cd91bec359f16ceefc24d92b47fd40b39aabe55c04fd6d2a2",
+    "EastHendriksenParkTetrahedra/Verify.lean": "9e7ddcca4689ee8a65e4b075fd319a1d03e8496996da03ac89ddf813d964ba2d"
+  },
+  "inputs_sha256": {
+    "EastHendriksenParkTetrahedra/Verify.lean": "9e7ddcca4689ee8a65e4b075fd319a1d03e8496996da03ac89ddf813d964ba2d",
+    "EastHendriksenParkTetrahedra.lean": "425cd7be45539b427dc677bad529487f9f4a4601515175284616e64d243fb3bb",
+    "EastHendriksenParkTetrahedra/Burnside.lean": "5286c9f2e46cf0f6d74f06fc498b2786b7a1ee1293517d4e8fd54b4d3701bf10",
+    "EastHendriksenParkTetrahedra/Compute.lean": "953680b756a902a4892f8cdbc7a4dee9057853978bafc202261b040ecbda2988",
+    "EastHendriksenParkTetrahedra/Count.lean": "48760b3460b564dbd5024510b5cdc9c229107305324802fd2adcd2b95feb8141",
+    "EastHendriksenParkTetrahedra/Defs.lean": "322f20ac8387df8dfbd70f76168e82e3214dc17f4da96058639a5f2da43071be",
+    "EastHendriksenParkTetrahedra/Embed.lean": "e18c280de4131633998425d938a5fa8e447ee62dc801e0a9743804ec740a7dae",
+    "EastHendriksenParkTetrahedra/Exact.lean": "a70c90f8928a4427b8049740e94260dd7b78351ae23042074739e6c04972ebca",
+    "EastHendriksenParkTetrahedra/Gap.lean": "c27f164b7fbdefa5321f576c1d0c91d2e93426650cd66301e871a2454451ccd7",
+    "EastHendriksenParkTetrahedra/Least.lean": "e5af47a5fd5ae78e99fba749fd4a3f7e3315310dfce28619492bbc604d216475",
+    "EastHendriksenParkTetrahedra/Legs.lean": "085b3ddfbfbac99a61a9fe90aff57004002dc2ab05e5f8c9e65d12867d26ca67",
+    "EastHendriksenParkTetrahedra/Main.lean": "dcc20b041dc6ee41e1bf80f72bbf10f2a5c95420f0263dbfd5b7931f801e4890",
+    "EastHendriksenParkTetrahedra/Path.lean": "3687bac071b23bee751c873ff227e05d41f191892d891b2a717d368d026b5f01",
+    "EastHendriksenParkTetrahedra/Rhombus.lean": "7b8fb564c64ccebc168f87123a0c5cc241055fd7ee0c8b5485f0754b22abb4ec",
+    "EastHendriksenParkTetrahedra/Thin.lean": "539201018a74d5a950a35d3fd4181c989c422ab814ff3ee85c5d2c4ee2261ef6",
+    "EastHendriksenParkTetrahedra/Threshold.lean": "fae5d7e3665b8ddc8ecff797caa0f115f6b4dec5647931bc2b88d04c5094f7f4",
+    "EastHendriksenParkTetrahedra/Trig.lean": "0fde829d8bf1a83cd91bec359f16ceefc24d92b47fd40b39aabe55c04fd6d2a2",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "98b9f7324e0064e950a4a60231dd0691b000268f623c9e185d5baf5e41bde11f"
+  },
+  "per_file_code_signatures": {
+    "EastHendriksenParkTetrahedra.lean": {
+      "code_sha256": "bab3cae5eb579b0d48ffe9da843ad5b9047e785e69a17b47dc1051af38806edf",
+      "code_lines": 16,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Burnside.lean": {
+      "code_sha256": "886dad5b024b694c76eced5a1eb2b3fb2f8647ebad30cd6f246254ba003c04d0",
+      "code_lines": 664,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          444,
+          false,
+          "mod_doc"
+        ],
+        [
+          516,
+          false,
+          "mod_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Compute.lean": {
+      "code_sha256": "41c2bccff3a83c9b07824e514ee9a3af4408ca71a0cddcabf97f89e6d223c9c0",
+      "code_lines": 140,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Count.lean": {
+      "code_sha256": "91457bd63435071e7cadc717494d8b40f2ef6375c1ad506ff9c8604820f147e6",
+      "code_lines": 326,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Defs.lean": {
+      "code_sha256": "d0c181acc24e502450e338a69ef774e0879007484b616a7f923a88beada0e1a1",
+      "code_lines": 54,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Embed.lean": {
+      "code_sha256": "6f99127840b1c2dfb188cd9e898b8f0b3eeb5b364df437f30defaee59e420e66",
+      "code_lines": 264,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Exact.lean": {
+      "code_sha256": "46f7587424f17d33fd3ba1573a03c033d3af8ba0a3e09e9d7c173dfdda49c9ad",
+      "code_lines": 371,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Gap.lean": {
+      "code_sha256": "c1b20631143ac02d3da31af3bea0c4d7f75a9239937c92fccf6a04f23f97ff40",
+      "code_lines": 220,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Least.lean": {
+      "code_sha256": "a8717b0ffd19b79736037e0796eec651661bcdeea69d59b3f19b73ebd6e4ca9e",
+      "code_lines": 262,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Legs.lean": {
+      "code_sha256": "26d163564aa171258560d86d1ebc6e08877d477fdb3999a1a9d65311e03787a7",
+      "code_lines": 267,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Main.lean": {
+      "code_sha256": "7e0da5e735c51548fdd03edc36d374afde40e4cf9a330ef17a4244d6bf807914",
+      "code_lines": 155,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Path.lean": {
+      "code_sha256": "f4e61f40a50f1f52d3dba5aa63da144644e424d89c01a1296d03f3751002791e",
+      "code_lines": 260,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Rhombus.lean": {
+      "code_sha256": "3623317e14eb89e9dec3306941e00037c7e07cdfd72c4c57b05913b595dba48e",
+      "code_lines": 218,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Sanity.lean": {
+      "code_sha256": "5c29e2551fb7d70f53f1380155b36962413a839a3fe9d4f30baa2a07b9497842",
+      "code_lines": 183,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Thin.lean": {
+      "code_sha256": "9ebe57fdf1cf9df0993d617f182218d8ecacc647a835361cad48bf7214fe8bed",
+      "code_lines": 523,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          303,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          506,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Threshold.lean": {
+      "code_sha256": "46f18c34225f278e95de5768125788c250ee3d2ff3b77110e9f002dd9ed83ecb",
+      "code_lines": 325,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Trig.lean": {
+      "code_sha256": "2aaef9f746145784b9469ea717dde863156b2f4d197a54d780c8d7f45b8d240a",
+      "code_lines": 217,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Verify.lean": {
+      "code_sha256": "9a5ab4102dfe4f90b9cbcac56eec1dcbf39a930e4ae5544d4f454ee69d108ad5",
+      "code_lines": 235,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "98b9f7324e0064e950a4a60231dd0691b000268f623c9e185d5baf5e41bde11f",
+    "lakefile.toml": "3ff3f6aa7993b34b0e9165a7543c5799cb5381de43d5379bc45ab2a1c852b658"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "EastHendriksenParkTetrahedra.Sanity.bTerm_values",
+      "EastHendriksenParkTetrahedra.Sanity.edgeSum_ne_zero",
+      "EastHendriksenParkTetrahedra.Sanity.alpha_eq",
+      "EastHendriksenParkTetrahedra.Sanity.dStar_facts",
+      "EastHendriksenParkTetrahedra.Sanity.stable_range_iff_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.exists_unit",
+      "EastHendriksenParkTetrahedra.Sanity.stableValue_ne",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_le_stableValue_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.edgeSum_const",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six",
+      "EastHendriksenParkTetrahedra.Sanity.legMax_hundred",
+      "EastHendriksenParkTetrahedra.Sanity.six_le_of_isIntegerTetrahedron",
+      "EastHendriksenParkTetrahedra.Sanity.isDeficit_zero",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six_ne",
+      "EastHendriksenParkTetrahedra.Sanity.legMax_one",
+      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_values",
+      "EastHendriksenParkTetrahedra.Sanity.not_isIntegerTetrahedron_const",
+      "EastHendriksenParkTetrahedra.Sanity.sharp_form_iff_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.not_sameShape_const",
+      "EastHendriksenParkTetrahedra.Sanity.sameShape_equivalence",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_two_eleven",
+      "EastHendriksenParkTetrahedra.Sanity.alpha_near",
+      "EastHendriksenParkTetrahedra.Sanity.exceptional_stable_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.printed_range_iff_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.dStar_pred_notMem",
+      "EastHendriksenParkTetrahedra.Sanity.notMem_exceptional_of_le",
+      "EastHendriksenParkTetrahedra.Sanity.not_isDeficit_ones",
+      "EastHendriksenParkTetrahedra.Sanity.dStar_mem_exceptional",
+      "EastHendriksenParkTetrahedra.Sanity.realizable_of_large_edgeSum_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.legMax_hundred_ne",
+      "EastHendriksenParkTetrahedra.Sanity.conjecture_4_13_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_eq_stableValue_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.stableValue_values",
+      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_two_ne_one",
+      "EastHendriksenParkTetrahedra.Sanity.bTerm_twelve_ne_zero_case",
+      "EastHendriksenParkTetrahedra.Sanity.formula_4_10_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_eq_zero",
+      "EastHendriksenParkTetrahedra.Sanity.alpha_ne_one",
+      "EastHendriksenParkTetrahedra.Sanity.legMax_value_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 16,
+    "negative_tests": 12,
+    "errors": []
+  }
+}

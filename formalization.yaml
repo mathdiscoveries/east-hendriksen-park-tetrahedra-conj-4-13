@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The stable count of integer tetrahedra with given longest edge and perimeter"
+  description: "We count nondegenerate tetrahedra with integer edge lengths, up to congruence, by longest edge d and perimeter n. East, Hendriksen and Park conjectured that for small k the count at perimeter 6d - k is an explicit number a_k that does not depend on d. We prove this for every d and every k < (2 - sqrt 6 + sqrt 2) d. For d >= 2 we determine all perimeters at which the count equals the stable value. The real threshold (4 + sqrt 6 - sqrt 2) d is exact except on a set of longest edges whose least element has 41 digits. The proof uses a sharp bound for the sum of the distances between four coplanar points. We also prove the formula 2d + 15 for the count at perimeter 3d + 5, for every d >= 1111, and show that 1111 is optimal. Lean proves 14 of 14 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/east-hendriksen-park-tetrahedra-conj-4-13"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.MG", "math.CO"]
+  msc2020: ["52B10", "05A15", "52C10"]
+
+sources:
+  - title: "The stable count of integer tetrahedra with given longest edge and perimeter"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/east-hendriksen-park-tetrahedra-conj-4-13"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/east-hendriksen-park-tetrahedra-conj-4-13"
+    relationship: other
+    author_endorsement: participated
+    note: "Companion page. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On the enumeration of integer tetrahedra"
+    authors:
+      - "James East"
+      - "Michael Hendriksen"
+      - "Laurence Park"
+    id: "https://arxiv.org/abs/2112.00899"
+    type: paper
+    location: "Conjecture 4.13, formulas (4.10) and (4.12)"
+    relationship: background
+    author_endorsement: n/a
+    note: "States the conjecture and the two formulas. Published in Comput. Geom. Theory Appl. 109 (2023) 101915, doi:10.1016/j.comgeo.2022.101915. Quoted from arXiv version 1."
+  - title: "The sharp stability window for high-perimeter integer tetrahedra"
+    authors:
+      - "Zixuan He"
+    id: "https://doi.org/10.5281/zenodo.25116446"
+    type: paper
+    location: "Zenodo, version 1.0, registered 2026-12-12"
+    relationship: background
+    author_endorsement: n/a
+    note: "Described in its catalogue entry as giving the range of Conjecture 4.13 proved here. Zenodo removed the record on 2026-12-18, and its text was not available for comparison."
+  - title: "Parity and exact intercepts near the minimum tetrahedron perimeter"
+    authors:
+      - "Zixuan He"
+    id: "https://doi.org/10.5281/zenodo.25124295"
+    type: paper
+    location: "Zenodo, version 1.0, registered 2026-12-12"
+    relationship: background
+    author_endorsement: n/a
+    note: "Described in its catalogue entry as giving formula (4.10) for d >= 1111. Zenodo removed the record on 2026-12-18, and its text was not available for comparison."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "EastHendriksenParkTetrahedra"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "EastHendriksenParkTetrahedra/Verify.lean"
+  sanity_file: "EastHendriksenParkTetrahedra/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 14
+  exact_claims: 14
+  total_claims: 14
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All 14 compared statements. The count at perimeter 3d + k for general k and the limit in Conjecture 4.1 of the source paper are not formalized."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the compared statements."
+      prompting_notes: "AI systems wrote the statements and the proofs from a written mathematical argument."
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "An automated statement-fidelity assessment compared the translated Lean statements to the mathematical specifications."
+      prompting_notes: "The reviewer checked the assumptions and conclusions of the 14 compared statements."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting, Lean 4 formalization and statement-fidelity checks. The Lean 4 kernel checked the library through lake build, and Verify.lean reported the axioms. Challenge.lean contains the statements with placeholders for the comparator. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "Edge sums 6d - k use natural-number subtraction under hypotheses that make it exact. Congruence is stated as equality of all pairwise distances after a permutation of the vertices, so mirror images are identified."
+
+review:
+  status: agent-reviewed
+  reviewers: ["AI systems (statement-fidelity audit)"]
+  notes: "An automated statement-fidelity assessment mapped the 14 formal statements against their informal mathematical statements and found all 14 exact. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "EastHendriksenParkTetrahedra"
+  theorems:
+    - name: "conjecture_4_13"
+      informal: "For all natural numbers d and k with k < (2 − √6 + √2) d, the number of integer tetrahedra up to congruence with longest edge d and edge sum 6d − k equals a_k."
+    - name: "stable_range_iff"
+      informal: "For every d ≥ 2 and every n ≤ 6d, ^d t_n = a_{6d−n} if and only if n > 4d + σ(d)."
+    - name: "legMax_value"
+      informal: "For every d ≥ 2: if d is not in E then σ(d) = ⌊αd⌋, and if d is in E then σ(d) + 1 = ⌊αd⌋."
+    - name: "sharp_form_iff"
+      informal: "For every d ≥ 1, the statement \"for all n ≤ 6d, ^d t_n = a_{6d−n} if and only if n > (4 + α) d\" holds if and only if d is not in E."
+    - name: "isLeast_exceptional"
+      informal: "d* = 12386952821778676874628937202524952006243 belongs to E, and every element of E is at least d*."
+    - name: "exceptional_stable"
+      informal: "For every d in E, the edge sum n = 4d + ⌊αd⌋ satisfies n ≤ (4 + α) d and ^d t_n = a_{6d−n}."
+    - name: "printed_range_iff"
+      informal: "For every d ≥ 1, the equality ^d t_{6d−k} = a_k holds for all 0 ≤ k < d if and only if d ≤ 28."
+    - name: "printed_range_failure"
+      informal: "^29 t_146 = 6744, where 146 = 6·29 − 28, and a_28 = 6747."
+    - name: "tetraCount_le_stableValue"
+      informal: "For all d and k with k ≤ 6d, ^d t_{6d−k} ≤ a_k."
+    - name: "deficitOrbits_eq_stableValue"
+      informal: "For every k ≥ 0, the number of deficit labellings with sum k, up to relabelling the four vertices, equals a_k."
+    - name: "realizable_of_large_edgeSum"
+      informal: "Let D be a real number and let x assign to each pair of distinct indices i, j in {0, 1, 2, 3} a real number x(i, j) = x(j, i) with 0 < x(i, j) ≤ D. If the sum of the six values exceeds (4 + α) D, there are four points of Euclidean three-space, not in a common plane, with mutual distances x(i, j)."
+    - name: "coplanar_edgeSum_sharp"
+      informal: "Four points of Euclidean three-space that lie in a common plane and have mutual distances at most D have distance sum at most (4 + α) D. There are four coplanar points with mutual distances at most 1 and distance sum exactly 4 + α."
+    - name: "formula_4_10"
+      informal: "For every d ≥ 1111, ^d t_{3d+5} = 2d + 15."
+    - name: "formula_4_10_threshold"
+      informal: "^1110 t_3335 = 2236, where 3335 = 3·1110 + 5. The formula would give 2235."

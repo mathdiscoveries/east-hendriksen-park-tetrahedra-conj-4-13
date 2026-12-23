@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EastHendriksenParkTetrahedra.conjecture_4_13",
+    "EastHendriksenParkTetrahedra.stable_range_iff",
+    "EastHendriksenParkTetrahedra.legMax_value",
+    "EastHendriksenParkTetrahedra.sharp_form_iff",
+    "EastHendriksenParkTetrahedra.isLeast_exceptional",
+    "EastHendriksenParkTetrahedra.exceptional_stable",
+    "EastHendriksenParkTetrahedra.printed_range_iff",
+    "EastHendriksenParkTetrahedra.printed_range_failure",
+    "EastHendriksenParkTetrahedra.tetraCount_le_stableValue",
+    "EastHendriksenParkTetrahedra.deficitOrbits_eq_stableValue",
+    "EastHendriksenParkTetrahedra.realizable_of_large_edgeSum",
+    "EastHendriksenParkTetrahedra.coplanar_edgeSum_sharp",
+    "EastHendriksenParkTetrahedra.formula_4_10",
+    "EastHendriksenParkTetrahedra.formula_4_10_threshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
