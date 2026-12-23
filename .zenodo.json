@@ -6,7 +6,7 @@
     }
   ],
   "title": "The stable count of integer tetrahedra with given longest edge and perimeter",
-  "description": "We count nondegenerate tetrahedra with integer edge lengths, up to congruence, by longest edge d and perimeter n. East, Hendriksen and Park conjectured that for small k the count at perimeter 6d - k is an explicit number a_k that does not depend on d. We prove this for every d and every k < (2 - sqrt 6 + sqrt 2) d. For d >= 2 we determine all perimeters at which the count equals the stable value. The real threshold (4 + sqrt 6 - sqrt 2) d is exact except on a set of longest edges whose least element has 41 digits. The proof uses a sharp bound for the sum of the distances between four coplanar points. We also prove the formula 2d + 15 for the count at perimeter 3d + 5, for every d >= 1111, and show that 1111 is optimal. Lean proves 14 of 14 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/east-hendriksen-park-tetrahedra-conj-4-13",
+  "description": "For integer tetrahedra up to congruence including reflections, we determine when all patterns of deficits from the longest edge d are realizable. For d >= 2 and 0 <= n <= 6d, the count equals the stable value exactly for n > 4d + sigma(d). A balanced pair of integer lengths determines sigma(d). The least exception to the strict real cutoff has 41 digits. We also prove the count 2d + 15 at perimeter 3d + 5 for d >= 1111 and show failure at 1110. Zixuan He states the strict high-perimeter window and the same low-perimeter formula from d = 1111 in the DataCite abstracts of 10.5281/zenodo.25116445 and 10.5281/zenodo.25124294. The full texts were unavailable. No priority claim is made. Lean proves 14 of 14 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/east-hendriksen-park-tetrahedra-conj-4-13",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -33,6 +33,11 @@
       "identifier": "https://doi.org/10.5281/zenodo.25124295",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/fic/055/01",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."

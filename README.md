@@ -19,7 +19,13 @@ All **14 of 14** compared theorems are proved with no added hypotheses. They are
 show that the hypotheses can be met. There is no `sorry` outside `Challenge.lean`, no
 `native_decide`, and the only axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
-Write a_k for the printed stable value, α = √6 − √2, σ(d) for the largest x + y with 1 ≤ x, y ≤ d and
+The submitted comparator lists 14 names in \`theorem_names\` and has no
+\`definition_names\` list. It gives no separate comparison credit for definitions.
+The 15 definition entries mentioned in the fidelity record belong to the
+local specification check recorded in \`receipt.json\`. They comprise 13
+declarations and two constructors. The axiom queries import the proved library.
+
+All counting indices below are natural numbers. Write a_k for the printed stable value, α = √6 − √2, σ(d) for the largest x + y with 1 ≤ x, y ≤ d and
 arcsin(x/2d) + arcsin(y/2d) ≤ π/6, and E for the set of d with ⌊αd⌋ = 2m + 1 odd and
 arcsin(m/2d) + arcsin((m+1)/2d) > π/6.
 
@@ -37,6 +43,14 @@ arcsin(m/2d) + arcsin((m+1)/2d) > π/6.
 12. `coplanar_edgeSum_sharp`: Four points of Euclidean three-space that lie in a common plane and have mutual distances at most D have distance sum at most (4 + α) D. There are four coplanar points with mutual distances at most 1 and distance sum exactly 4 + α.
 13. `formula_4_10`: For every d ≥ 1111, ^d t_{3d+5} = 2d + 15.
 14. `formula_4_10_threshold`: ^1110 t_3335 = 2236, where 3335 = 3·1110 + 5. The formula would give 2235.
+
+The short comments on the Lean declarations use the bounds in their theorem
+headers. In particular, the formula for σ in item 3 starts at d = 2. At d = 1
+the only candidate (1, 1) fails the angle test, so σ(1) = 0 even though
+⌊α⌋ = 1 and 1 is outside E. Items 4 and 7 start at d = 1. The perimeters in
+items 4 and 9 range from zero through 6d. In the continued fraction certificate
+the exclusions apply only to the indicated intervals below d*, whose endpoint
+d* itself belongs to E.
 
 The paper describes its range as "approximately 0 ≤ k < d". Theorems 7 and 8 make that range precise
 and do not contradict the paper.
@@ -62,17 +76,10 @@ formalized here.
 
 ## Prior Work and Antecedents
 
-- James East, Michael Hendriksen and Laurence Park, *On the enumeration of integer tetrahedra*, Comput.
-  Geom. Theory Appl. 109 (2023) 101915, [doi:10.1016/j.comgeo.2022.101915](https://doi.org/10.1016/j.comgeo.2022.101915),
-  [arXiv:2112.00899](https://arxiv.org/abs/2112.00899). Source of Conjecture 4.13 and formulas (4.10) and
-  (4.12). Quoted from arXiv version 1. The journal text has not been compared [to check].
-- Zixuan He, *The sharp stability window for high-perimeter integer tetrahedra*, Zenodo,
-  doi:10.5281/zenodo.25116446, and *Parity and exact intercepts near the minimum tetrahedron perimeter*,
-  Zenodo, doi:10.5281/zenodo.25124295, both registered on 2026-12-12. According to their catalogue
-  descriptions they state the range of theorem 1 and formula (4.10) for d ≥ 1111. A third preprint,
-  *Fixed-perimeter tetrahedra: the leading constant, vanishing quartic term and exact involution fibres*,
-  doi:10.5281/zenodo.25117509, concerns Conjectures 4.1 and 4.2 of the same paper. Zenodo removed the
-  three records on 2026-12-18, and their texts were not available for comparison [to check].
+- James East, Michael Hendriksen and Laurence Park, *On the enumeration of integer tetrahedra*, [arXiv:2112.00899v1](https://arxiv.org/abs/2112.00899v1). Sections 4.3 and 4.4 give Conjecture 4.13 and formulas (4.10) and (4.12).
+- Charles Audet, Pierre Hansen and Frédéric Messine (2009), *Extremal problems for convex polygons—an update*, doi:10.1090/fic/055/01. The discussion of Tamvakis gives the perimeter maximum underlying the planar bound.
+- Zixuan He (2026), DataCite abstracts for *The sharp stability window for high-perimeter integer tetrahedra* (doi:10.5281/zenodo.25116445, version 10.5281/zenodo.25116446) and *Parity and exact intercepts near the minimum tetrahedron perimeter* (doi:10.5281/zenodo.25124294, version 10.5281/zenodo.25124295). The descriptions give the strict window and the formula for d ≥ 1111. The former describes an orbit search for the odd boundary. Here one balanced pair decides it. The description of *Fixed-perimeter tetrahedra* (doi:10.5281/zenodo.25117508, version 10.5281/zenodo.25117509) treats total counts. Only the indexed descriptions were available.
+- OEIS A003082 gives the multigraph count before the zero condition.
 
 This package makes no claim of priority for the statements.
 

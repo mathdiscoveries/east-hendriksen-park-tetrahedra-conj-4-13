@@ -3,9 +3,8 @@
 ## Published source
 
 James East, Michael Hendriksen and Laurence Park, *On the enumeration of integer
-tetrahedra*, Computational Geometry: Theory and Applications 109 (2023) 101915,
-doi:10.1016/j.comgeo.2022.101915, [arXiv:2112.00899](https://arxiv.org/abs/2112.00899).
-Quotations follow arXiv version 1. The journal text has not been compared [to check].
+tetrahedra*, [arXiv:2112.00899v1](https://arxiv.org/abs/2112.00899v1).
+Quotations follow the text in Sections 4.3 and 4.4 of that version.
 
 An integer tetrahedron is a nondegenerate tetrahedron in Euclidean three-space whose six edge
 lengths are integers. The paper writes ^d t_n for the number of integer tetrahedra, up to
