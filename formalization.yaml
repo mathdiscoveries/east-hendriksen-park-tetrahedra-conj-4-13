@@ -34,25 +34,25 @@ sources:
     location: "Conjecture 4.13, formulas (4.10) and (4.12)"
     relationship: background
     author_endorsement: n/a
-    note: "States the conjecture and the two formulas. Published in Comput. Geom. Theory Appl. 109 (2023) 101915, doi:10.1016/j.comgeo.2022.101915. Quoted from arXiv version 1."
+    note: "States the conjecture and the two formulas. Published in Comput. Geom. Theory Appl. 108 (2023), 101915, doi:10.1016/j.comgeo.2022.101915. Journal pages 21–24 agree with arXiv version 1 on Conjecture 4.13 and on the count and onset in (4.10)."
   - title: "The sharp stability window for high-perimeter integer tetrahedra"
     authors:
       - "Zixuan He"
-    id: "https://doi.org/10.5281/zenodo.25116446"
+    id: "https://doi.org/10.5281/zenodo.25116445"
     type: paper
-    location: "Zenodo, version 1.0, registered 2026-12-12"
+    location: "DataCite abstract (2026), version record 25116446"
     relationship: background
     author_endorsement: n/a
-    note: "Described in its catalogue entry as giving the range of Conjecture 4.13 proved here. Zenodo removed the record on 2026-12-18, and its text was not available for comparison."
+    note: "The abstract states the strict window and gives a balanced lost orbit in the loss range. At the odd boundary it describes testing every orbit. Only the indexed abstract was available."
   - title: "Parity and exact intercepts near the minimum tetrahedron perimeter"
     authors:
       - "Zixuan He"
-    id: "https://doi.org/10.5281/zenodo.25124295"
+    id: "https://doi.org/10.5281/zenodo.25124294"
     type: paper
-    location: "Zenodo, version 1.0, registered 2026-12-12"
+    location: "DataCite abstract (2026), version record 25124295"
     relationship: background
     author_endorsement: n/a
-    note: "Described in its catalogue entry as giving formula (4.10) for d >= 1111. Zenodo removed the record on 2026-12-18, and its text was not available for comparison."
+    note: "The abstract states formula (4.10) for d >= 1111. Only the indexed abstract was available."
 
   - title: "Extremal problems for convex polygons—an update"
     authors: ["Charles Audet", "Pierre Hansen", "Frédéric Messine"]
@@ -62,6 +62,31 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Tamvakis perimeter bound. The proof here derives its own quantitative estimates."
+
+  - title: "Fixed-perimeter tetrahedra: the leading constant, vanishing quartic term and exact involution fibres"
+    authors: ["Zixuan He"]
+    id: "https://doi.org/10.5281/zenodo.25117508"
+    type: paper
+    location: "DataCite abstract (2026), version record 25117509"
+    relationship: background
+    author_endorsement: n/a
+    note: "The abstract sums over diameters at fixed perimeter. Only the indexed abstract was available."
+  - title: "Number of multigraphs with 4 nodes and n edges"
+    authors: ["OEIS Foundation"]
+    id: "https://oeis.org/A003082"
+    type: other
+    location: "OEIS A003082, definition and generating function"
+    relationship: background
+    author_endorsement: n/a
+    note: "Counts unrestricted edge multiplicities before imposing a zero deficit."
+  - title: "On the perimeter and the area of the convex polygons of a given diameter"
+    authors: ["N. K. Tamvakis"]
+    id: "https://eigen-space.org/bhms/vol/28A/28A-115-132.pdf"
+    type: paper
+    location: "Bulletin of the Greek Mathematical Society 28A (1987), 115–132, Zbl 0654.52004"
+    relationship: background
+    author_endorsement: n/a
+    note: "Pages 115–116 state the maximum perimeter of a convex quadrilateral of unit diameter. Only the statement was consulted. The planar estimate here is independent."
 
 lean:
   version: "leanprover/lean4:v4.35.0"

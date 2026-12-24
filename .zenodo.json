@@ -25,12 +25,12 @@
       "resource_type": "other"
     },
     {
-      "identifier": "https://doi.org/10.5281/zenodo.25116446",
+      "identifier": "https://doi.org/10.5281/zenodo.25116445",
       "relation": "references",
       "resource_type": "publication-preprint"
     },
     {
-      "identifier": "https://doi.org/10.5281/zenodo.25124295",
+      "identifier": "https://doi.org/10.5281/zenodo.25124294",
       "relation": "references",
       "resource_type": "publication-preprint"
     },
@@ -38,6 +38,11 @@
       "identifier": "https://doi.org/10.1090/fic/055/01",
       "relation": "references",
       "resource_type": "publication-section"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25117508",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."
