@@ -25,9 +25,10 @@ The 15 definition entries mentioned in the fidelity record belong to the
 local specification check recorded in \`receipt.json\`. They comprise 13
 declarations and two constructors. The axiom queries import the proved library.
 
-All counting indices below are natural numbers. Write a_k for the printed stable value, α = √6 − √2, σ(d) for the largest x + y with 1 ≤ x, y ≤ d and
-arcsin(x/2d) + arcsin(y/2d) ≤ π/6, and E for the set of d with ⌊αd⌋ = 2m + 1 odd and
-arcsin(m/2d) + arcsin((m+1)/2d) > π/6.
+All counting indices below are natural numbers. Write a_k for the printed stable value and α = √6 − √2.
+Let σ(d) be the largest x + y over integers 1 ≤ x, y ≤ d with
+arcsin(x/(2d)) + arcsin(y/(2d)) ≤ π/6, or 0 if no such pair exists. Let E consist of the natural
+numbers d with ⌊αd⌋ = 2m + 1 odd and arcsin(m/(2d)) + arcsin((m+1)/(2d)) > π/6.
 
 1. `conjecture_4_13`: For all natural numbers d and k with k < (2 − √6 + √2) d, the number of integer tetrahedra up to congruence with longest edge d and edge sum 6d − k equals a_k.
 2. `stable_range_iff`: For every d ≥ 2 and every n ≤ 6d, ^d t_n = a_{6d−n} if and only if n > 4d + σ(d).

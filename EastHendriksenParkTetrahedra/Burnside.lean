@@ -12,8 +12,9 @@ public import Mathlib.GroupTheory.Perm.Fin
 /-!
 # The number of deficit orbits
 
-`deficitOrbits k` equals the quasi-polynomial `stableValue k` for every `k`,
-by Burnside's lemma for the action of the vertex permutations.
+Burnside's lemma for the action of the vertex permutations gives
+`deficitOrbits k = stableValue k` in `ℚ` for every `k`. The value is `1` at zero
+and follows the printed quasi-polynomial for positive `k`.
 -/
 
 @[expose] public section
@@ -109,7 +110,7 @@ theorem sols_finite : ∀ (ws : List ℕ), (∀ w ∈ ws, 0 < w) → ∀ k, (Sol
         rw [sols_add]
         exact ((ih _).image _).union ((IH j (by omega)).image _)
 
-/-- The number of solutions. -/
+/-- The number of solutions when finite, and zero otherwise. -/
 noncomputable def cnt (ws : List ℕ) (k : ℕ) : ℕ := (Sols ws k).ncard
 
 theorem cnt_nil_zero : cnt [] 0 = 1 := by
@@ -699,7 +700,8 @@ theorem burnside' (k : ℕ) : deficitOrbits k * 24 = (Zx (rep 0) k).ncard
   obtain ⟨a, b, c, d, e⟩ := cls_card
   rw [a, b, c, d, e, one_mul]
 
-/-- The number of deficit orbits is the printed quasi-polynomial. -/
+/-- The number of deficit orbits equals the printed stable value, which is `1` at zero and
+quasi-polynomial for positive `k`. -/
 theorem deficitOrbits_eq_stableValue (k : ℕ) : (deficitOrbits k : ℚ) = stableValue k := by
   have hB := burnside' k
   rcases Nat.eq_zero_or_pos k with rfl | hk

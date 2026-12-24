@@ -12,9 +12,9 @@ public import Mathlib.Data.Fin.Tuple.Sort
 /-!
 # Deformation to crossing unit segments
 
-Six lengths with a large sum that are not the edge lengths of a tetrahedron can
-be increased to the distances of four coplanar points whose crossing segments
-both have length one.
+Six positive lengths at most one, with sum above five and nonpositive
+Cayley-Menger value, can be increased (some may stay the same) to the distances
+of four coplanar points with two crossing segments of length one.
 -/
 
 @[expose] public section

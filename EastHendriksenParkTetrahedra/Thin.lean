@@ -31,7 +31,8 @@ theorem eq_mkT {e : Mat} (hs : ∀ i j, e i j = e j i) (hd : ∀ i, e i i = 0) :
       | rfl
       | exact hs _ _
 
-/-- `Fam d f t a b c x y z`: the six lengths belong to family `f` with parameter `t`. -/
+/-- `Fam d f t b c x y z` says that the six lengths `d, b, c, x, y, z` belong to family `f` with
+parameter `t`. -/
 def Fam (d f t b c x y z : ℕ) : Prop :=
   (f = 0 ∧ z = 3 ∧ b + t = d ∧ c + t + 2 = d ∧ x = t + 1 ∧ y = t + 3 ∧ 2 * t + 3 ≤ d) ∨
   (f = 1 ∧ z = 3 ∧ b + t = d ∧ c + t + 1 = d ∧ x = t + 1 ∧ y = t + 2 ∧ 1 ≤ t ∧ 2 * t + 2 ≤ d) ∨
@@ -343,7 +344,8 @@ def hiT (d T f : ℕ) : ℕ :=
 /-- Smallest parameter of each family. -/
 def loT (f : ℕ) : ℕ := if f = 1 ∨ f = 2 ∨ f = 5 then 1 else 0
 
-/-- The parameters of all thin tetrahedra. -/
+/-- Candidate family and parameter pairs for longest edge `d`, with upper cutoff `T` for
+family `4`. -/
 def thinParams (d T : ℕ) : Finset (Σ _ : ℕ, ℕ) :=
   (Finset.range 6).sigma fun f => Finset.Icc (loT f) (hiT d T f)
 

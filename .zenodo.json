@@ -37,7 +37,7 @@
     {
       "identifier": "https://doi.org/10.1090/fic/055/01",
       "relation": "references",
-      "resource_type": "publication-article"
+      "resource_type": "publication-section"
     }
   ],
   "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."

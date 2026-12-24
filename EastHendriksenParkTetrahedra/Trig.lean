@@ -13,8 +13,10 @@ public import Mathlib.Tactic.Positivity
 /-!
 # The trigonometric estimate for four points with a unit side
 
-With both diagonals and one side equal to one, the other three sides are
-`2 sin u`, `2 sin v` and `c`, where `c` is determined by `u` and `v`.
+For two crossing unit diagonals with one unit side and both adjacent sides at
+most one, write the adjacent sides as `2 sin u` and `2 sin v` with
+`u, v ∈ [0, π / 6]`. The opposite side `c` satisfies
+`c² = 3 - 2 cos (2u) - 2 cos (2v) + 2 cos (2u + 2v)`.
 -/
 
 @[expose] public section

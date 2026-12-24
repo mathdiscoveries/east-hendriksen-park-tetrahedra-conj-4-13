@@ -92,8 +92,8 @@ noncomputable def deficitOrbits (k : ℕ) : ℕ :=
     ∃ σ : Equiv.Perm (Fin 4), ∀ i j, e.1 i j = f.1 (σ i) (σ j))
 
 open Classical in
-/-- `σ(d)`: the largest sum `x + y` of integers `1 ≤ x, y ≤ d` with
-`arcsin (x / 2d) + arcsin (y / 2d) ≤ π / 6`. -/
+/-- `σ(d)` is the largest sum `x + y` of integers `1 ≤ x, y ≤ d` with
+`arcsin (x / 2d) + arcsin (y / 2d) ≤ π / 6`, or zero if there is no such pair. -/
 noncomputable def legMax (d : ℕ) : ℕ :=
   ((Finset.Icc 1 d ×ˢ Finset.Icc 1 d).filter fun z : ℕ × ℕ =>
     Real.arcsin ((z.1 : ℝ) / (2 * d)) + Real.arcsin ((z.2 : ℝ) / (2 * d))
@@ -159,7 +159,8 @@ theorem tetraCount_le_stableValue {d k : ℕ} (hk : k ≤ 6 * d) :
     (tetraCount d (6 * d - k) : ℚ) ≤ stableValue k := by
   sorry
 
-/-- The number of deficit orbits is the printed quasi-polynomial. -/
+/-- The number of deficit orbits equals the printed stable value, which is `1` at zero and
+quasi-polynomial for positive `k`. -/
 theorem deficitOrbits_eq_stableValue (k : ℕ) : (deficitOrbits k : ℚ) = stableValue k := by
   sorry
 

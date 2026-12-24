@@ -23,8 +23,8 @@ All 14 compared theorems of `Challenge.lean` are proved in Lean 4 with no `sorry
 | 13 | `formula_4_10` | proved | `Main` |
 | 14 | `formula_4_10_threshold` | proved | `Main` |
 
-The finite computations (the count at longest edge 29, the thin labellings at edge sum 3d + 5 and the
-continued fraction of √6 − √2) are evaluated by the Lean kernel.
+The Lean kernel checks the count at longest edge 29 and edge sum 146, the thin labellings at edge sum
+3d + 5 and the arithmetic tests on 31 supplied fractions used to exclude exceptional d below d*.
 
 ## Not formalized
 

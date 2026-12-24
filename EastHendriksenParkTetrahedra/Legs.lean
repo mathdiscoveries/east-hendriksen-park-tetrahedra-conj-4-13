@@ -247,7 +247,7 @@ theorem two_le_floor {d : ℕ} (hd : 2 ≤ d) : d ≤ ⌊alpha * d⌋₊ := by
   have : (0 : ℝ) ≤ d := d.cast_nonneg
   nlinarith
 
-/-- Off the exceptional set the largest leg sum is `⌊α d⌋`. -/
+/-- For `d ≥ 2` outside the exceptional set the largest leg sum is `⌊α d⌋`. -/
 theorem legMax_of_notMem {d : ℕ} (hd : 2 ≤ d) (h : d ∉ exceptional) :
     legMax d = ⌊alpha * d⌋₊ := by
   refine le_antisymm (legMax_le fun x y h => h.sum_le) ?_

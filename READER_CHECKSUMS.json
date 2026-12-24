@@ -3,43 +3,947 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "14f0b9bb8fd48245bbda42f5e3e8175d6e5b48c876924ab631a9b7aa6d685c49",
-      "source_lines": 39,
-      "reader_sha256": "817f87b323edebfb725fc58a3e4c1d04dea5486df0980781be7adcd0d683e5fb",
-      "reader_lines": 44,
-      "summary": "standalone reader metadata export"
+      "path": "Challenge.lean",
+      "source_sha256": "916331115559f1e10e9b7ea85f9e562273f729ad585b368efc7ca7af8219d5a3",
+      "source_lines": 195,
+      "reader_sha256": "916331115559f1e10e9b7ea85f9e562273f729ad585b368efc7ca7af8219d5a3",
+      "reader_lines": 195,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "86d80cf7c2597edab5a0edb30af355c10fd94ac9d6bcf17526de14acd73ee33b",
+      "dossier_code_sha256": "0acc3761b46df61be24d6dd2738dd80929cb2ba9743d3234b9584567b53c4187",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Burnside.lean",
+      "source_sha256": "b9d10b2295283dfad37d7aae82e2b699b19075cd5b66769fb057e9b72feca451",
+      "source_lines": 757,
+      "reader_sha256": "b9d10b2295283dfad37d7aae82e2b699b19075cd5b66769fb057e9b72feca451",
+      "reader_lines": 757,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5286c9f2e46cf0f6d74f06fc498b2786b7a1ee1293517d4e8fd54b4d3701bf10",
+      "dossier_code_sha256": "886dad5b024b694c76eced5a1eb2b3fb2f8647ebad30cd6f246254ba003c04d0",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          444,
+          false,
+          "mod_doc"
+        ],
+        [
+          516,
+          false,
+          "mod_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Count.lean",
+      "source_sha256": "6bcba0c2f5e094465b1d332c1475dcc08461ba511e6137b9cd77c776acab42c6",
+      "source_lines": 394,
+      "reader_sha256": "6bcba0c2f5e094465b1d332c1475dcc08461ba511e6137b9cd77c776acab42c6",
+      "reader_lines": 394,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "48760b3460b564dbd5024510b5cdc9c229107305324802fd2adcd2b95feb8141",
+      "dossier_code_sha256": "91457bd63435071e7cadc717494d8b40f2ef6375c1ad506ff9c8604820f147e6",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Defs.lean",
+      "source_sha256": "55356312cf0b10c0498403af8066657f3b0af9d549222134792b40b66f0d58ff",
+      "source_lines": 114,
+      "reader_sha256": "55356312cf0b10c0498403af8066657f3b0af9d549222134792b40b66f0d58ff",
+      "reader_lines": 114,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "322f20ac8387df8dfbd70f76168e82e3214dc17f4da96058639a5f2da43071be",
+      "dossier_code_sha256": "d0c181acc24e502450e338a69ef774e0879007484b616a7f923a88beada0e1a1",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Embed.lean",
+      "source_sha256": "60580e6f2127d804a1ae5731646654170dda4152285ba2ca2ad2d532345f12e0",
+      "source_lines": 306,
+      "reader_sha256": "60580e6f2127d804a1ae5731646654170dda4152285ba2ca2ad2d532345f12e0",
+      "reader_lines": 306,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "e18c280de4131633998425d938a5fa8e447ee62dc801e0a9743804ec740a7dae",
+      "dossier_code_sha256": "6f99127840b1c2dfb188cd9e898b8f0b3eeb5b364df437f30defaee59e420e66",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Gap.lean",
+      "source_sha256": "3b8007d6fd0f0d8add0107b64234fbf0b8e3c5a8c0bd0e3ff027ed6083d751c2",
+      "source_lines": 249,
+      "reader_sha256": "3b8007d6fd0f0d8add0107b64234fbf0b8e3c5a8c0bd0e3ff027ed6083d751c2",
+      "reader_lines": 249,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c27f164b7fbdefa5321f576c1d0c91d2e93426650cd66301e871a2454451ccd7",
+      "dossier_code_sha256": "c1b20631143ac02d3da31af3bea0c4d7f75a9239937c92fccf6a04f23f97ff40",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Legs.lean",
+      "source_sha256": "1307af5ca615eed6d5d081e53a166d26f018b43ea841f7e7d0776fb6e8850c93",
+      "source_lines": 310,
+      "reader_sha256": "1307af5ca615eed6d5d081e53a166d26f018b43ea841f7e7d0776fb6e8850c93",
+      "reader_lines": 310,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "085b3ddfbfbac99a61a9fe90aff57004002dc2ab05e5f8c9e65d12867d26ca67",
+      "dossier_code_sha256": "26d163564aa171258560d86d1ebc6e08877d477fdb3999a1a9d65311e03787a7",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Path.lean",
+      "source_sha256": "cd42d09b68a5cb27dfc0cc48dcdeaf0794fc4552e34ca4dcce68976983154aed",
+      "source_lines": 301,
+      "reader_sha256": "cd42d09b68a5cb27dfc0cc48dcdeaf0794fc4552e34ca4dcce68976983154aed",
+      "reader_lines": 301,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "3687bac071b23bee751c873ff227e05d41f191892d891b2a717d368d026b5f01",
+      "dossier_code_sha256": "f4e61f40a50f1f52d3dba5aa63da144644e424d89c01a1296d03f3751002791e",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Sanity.lean",
+      "source_sha256": "0bad83dac46fd21290a4f493be7d3c9d822fefad90d910cc7d9945e84db182a6",
+      "source_lines": 256,
+      "reader_sha256": "0bad83dac46fd21290a4f493be7d3c9d822fefad90d910cc7d9945e84db182a6",
+      "reader_lines": 256,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "678ddacf409e537eb8888f15f64d26c657df284d1280f4e95cb77d162ef0e763",
+      "dossier_code_sha256": "5c29e2551fb7d70f53f1380155b36962413a839a3fe9d4f30baa2a07b9497842",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Thin.lean",
+      "source_sha256": "9d41bda5f059364fcbfce4c0f23fbd3dd7a60108e463defa619339e42265821a",
+      "source_lines": 584,
+      "reader_sha256": "9d41bda5f059364fcbfce4c0f23fbd3dd7a60108e463defa619339e42265821a",
+      "reader_lines": 584,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "539201018a74d5a950a35d3fd4181c989c422ab814ff3ee85c5d2c4ee2261ef6",
+      "dossier_code_sha256": "9ebe57fdf1cf9df0993d617f182218d8ecacc647a835361cad48bf7214fe8bed",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          303,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          506,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EastHendriksenParkTetrahedra/Trig.lean",
+      "source_sha256": "01d3ae6bba21b561fb489ee732446ea31e4847b93d661e050b5985a8d7bebcfb",
+      "source_lines": 255,
+      "reader_sha256": "01d3ae6bba21b561fb489ee732446ea31e4847b93d661e050b5985a8d7bebcfb",
+      "reader_lines": 255,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "0fde829d8bf1a83cd91bec359f16ceefc24d92b47fd40b39aabe55c04fd6d2a2",
+      "dossier_code_sha256": "2aaef9f746145784b9469ea717dde863156b2f4d197a54d780c8d7f45b8d240a",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "EastHendriksenParkTetrahedra/fidelity-packet-record.json",
-      "source_sha256": "f615b6c7aa10c0889c00a80d0e0237d0d71145e2d267001e32b5f7ecaf659bac",
+      "source_sha256": "b40a657d287443e3e8138dc2f991f29daf396dd943050947f7a6ed61489a21ad",
       "source_lines": 173,
-      "reader_sha256": "16b7cce493c278058dcb7a3b7c00bd769628a1bdcee998afb5d94e31d0ce1450",
+      "reader_sha256": "99f8d545fcb9f5b0c6d10b033cb9bce3fde08b31d3b2beede9a28ca1e17e2718",
       "reader_lines": 168,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "EastHendriksenParkTetrahedra/fidelity.json",
-      "source_sha256": "7dff046fc3ac31b45ae170624ea38fef44da113d65c0bd340d48a7a036626302",
-      "source_lines": 307,
-      "reader_sha256": "2ae857baf872ed24c05821c41fe6b0914ad682a99b44c8cdc0e8e6f8b03cd80e",
+      "source_sha256": "b7413850bf087535b922801b222842ad576f9002403839004c2349e114761fc1",
+      "source_lines": 293,
+      "reader_sha256": "68e89736f9fdf32f315a1c1a7e376b947c231bf57ae50afbe41c294e149a9a8d",
       "reader_lines": 261,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "EastHendriksenParkTetrahedra/receipt.json",
-      "source_sha256": "1cd78abe7de57c81e221edbf876ba3f99a572faabb03a5078f05d3eaf84d9c73",
-      "source_lines": 2882,
-      "reader_sha256": "3508afcba71cb17f631285fdbf4bffe1bf19f6d98337469812accfb4bff00c8d",
+      "source_sha256": "d713b986c3a26bea22f61cb5249d901ecb071dce495ad7c2ee22005ffa9724a5",
+      "source_lines": 2888,
+      "reader_sha256": "97dcc065380f8fabc3d82c633aa1097475daa56f9e95d4084b634c0709ed32ec",
       "reader_lines": 2594,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "db22dc69ba65f2c523d63975b8ce3a3eedf11339767aa534fc469b72f6c24d0f",
-      "source_lines": 94,
-      "reader_sha256": "f79022330b54b9cd91ed275e2c553cd526be56c3e675b7bf9d79c8ba4487270c",
-      "reader_lines": 96,
+      "source_sha256": "8652f7c957d7a9d404a1823e9351b6b40c73c4f020dd6acaf0cd01ae62bfb47e",
+      "source_lines": 95,
+      "reader_sha256": "9335e2861315b4cb73e7249ee62235fd14a6c20d0dd7de6728d89d3616e52808",
+      "reader_lines": 97,
       "summary": "reader checksum note added"
     },
     {

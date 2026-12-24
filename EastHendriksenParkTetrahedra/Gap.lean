@@ -11,9 +11,9 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 /-!
 # Near the threshold
 
-Quantitative forms of the sharp bound for crossing unit segments: if at most
-one of the four sides is long, the sum of the sides stays a definite amount
-below `2 + α`.
+For crossing unit segments, let `0 < h ≤ 1/29` and `0 ≤ δ ≤ h/500`. If each of
+the four sides is either `1` or at most `1 - h + δ`, and at most one side is `1`,
+then the sum of the sides is strictly below `2 + α - δ`.
 -/
 
 @[expose] public section

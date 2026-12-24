@@ -37,7 +37,7 @@ theorem MatRel.trans {e f g : Mat} : MatRel e f → MatRel f g → MatRel e g :=
   rintro ⟨σ, h⟩ ⟨τ, h'⟩
   exact ⟨σ.trans τ, fun i j => by rw [h, h']; rfl⟩
 
-/-- The number of orbits in a set of labellings. -/
+/-- The number of orbits represented in `S` if finite, and zero if there are infinitely many. -/
 noncomputable def orbitCount (S : Set Mat) : ℕ :=
   Nat.card (Quot fun e f : S => MatRel e.1 f.1)
 

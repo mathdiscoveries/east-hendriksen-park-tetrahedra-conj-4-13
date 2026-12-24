@@ -154,8 +154,10 @@ theorem cm_eq_vdet (p : Fin 4 → E3) :
   simp only [dist_sq_eq]
   congr 1 <;> ring
 
-/-- Coordinates in a plane for six lengths with a strict face `012`. The
-last relation measures how far the fourth point is from the plane. -/
+/-- Planar coordinates for a strict face `012` and a candidate projection
+`(p, q)` of vertex `3`. The last identity determines the squared height
+`x03 ^ 2 - p ^ 2 - q ^ 2` required for a realization, which can be negative for
+inconsistent data. -/
 theorem exists_frame {x01 x23 x02 x13 x03 x12 : ℝ} (h01 : 0 < x01)
     (h02 : 0 < x02) (h12 : 0 < x12) (ht : Tri x01 x02 x12) :
     ∃ y z p q : ℝ, 0 < z ∧ y ^ 2 + z ^ 2 = x02 ^ 2

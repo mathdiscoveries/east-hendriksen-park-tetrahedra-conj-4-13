@@ -10,8 +10,8 @@ public import EastHendriksenParkTetrahedra
 /-!
 # Checks on the definitions
 
-Each definition of the statement layer is evaluated on small cases, with a positive and a negative
-instance.
+The tests include small examples and counterexamples for the definitions. The positive membership
+test for the exceptional set uses its least element `d*`.
 -/
 
 @[expose] public section
