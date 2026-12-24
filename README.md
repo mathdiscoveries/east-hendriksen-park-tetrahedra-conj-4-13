@@ -19,10 +19,10 @@ All **14 of 14** compared theorems are proved with no added hypotheses. They are
 show that the hypotheses can be met. There is no `sorry` outside `Challenge.lean`, no
 `native_decide`, and the only axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
-The submitted comparator lists 14 names in \`theorem_names\` and has no
-\`definition_names\` list. It gives no separate comparison credit for definitions.
-The 15 definition entries mentioned in the fidelity record belong to the
-local specification check recorded in \`receipt.json\`. They comprise 13
+The submitted `comparator.json` lists 14 theorems in `theorem_names` and
+has no `definition_names` list. No definitions receive separate comparison
+credit. The local specification check in `receipt.json` ran 18 definition
+checks. The kernel fidelity surface lists 15 entries, comprising 13 named
 declarations and two constructors. The axiom queries import the proved library.
 
 All counting indices below are natural numbers. Write a_k for the printed stable value and α = √6 − √2.

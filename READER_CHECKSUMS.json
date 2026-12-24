@@ -924,25 +924,25 @@
     },
     {
       "path": "EastHendriksenParkTetrahedra/fidelity.json",
-      "source_sha256": "b7413850bf087535b922801b222842ad576f9002403839004c2349e114761fc1",
+      "source_sha256": "90870d77383e2f68d64f0093adabb3963cd1b437ce4dbf4a628298d90a5d5462",
       "source_lines": 293,
-      "reader_sha256": "68e89736f9fdf32f315a1c1a7e376b947c231bf57ae50afbe41c294e149a9a8d",
+      "reader_sha256": "8f4a1971351fd326d61cdbb2fd803cf33c43ca6b568f0ee64074defdf475c08d",
       "reader_lines": 261,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "EastHendriksenParkTetrahedra/receipt.json",
-      "source_sha256": "d713b986c3a26bea22f61cb5249d901ecb071dce495ad7c2ee22005ffa9724a5",
-      "source_lines": 2888,
-      "reader_sha256": "97dcc065380f8fabc3d82c633aa1097475daa56f9e95d4084b634c0709ed32ec",
-      "reader_lines": 2594,
+      "source_sha256": "3226edb01e2830e26cc3f03962adebd7ec3263280f8ef659cfaefa4c0d3b5850",
+      "source_lines": 2891,
+      "reader_sha256": "1657416532631572a69275198d6cfd8043c3d5271c49f3ab97958c7a5523d14e",
+      "reader_lines": 2595,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "8652f7c957d7a9d404a1823e9351b6b40c73c4f020dd6acaf0cd01ae62bfb47e",
+      "source_sha256": "726412a07caf9db6739964be3c88b842c45f4a35a0770acefb86c91d6bce1c74",
       "source_lines": 95,
-      "reader_sha256": "9335e2861315b4cb73e7249ee62235fd14a6c20d0dd7de6728d89d3616e52808",
+      "reader_sha256": "a9b80411d16cbe42aea43d24fcf782382ed57588c83e2a399d300ac6ee17a1b1",
       "reader_lines": 97,
       "summary": "reader checksum note added"
     },

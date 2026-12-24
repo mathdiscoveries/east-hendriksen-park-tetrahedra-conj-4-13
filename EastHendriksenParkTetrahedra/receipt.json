@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "EastHendriksenParkTetrahedra/Verify.lean",
-  "declarations_verified": 233,
-  "axioms_stdout_sha256": "d3fb4a9df33f4bd50664edb63f8b66534a368afcec699382c514eb2ac3ce8d56",
+  "print_axioms_statements": 233,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -248,6 +247,1170 @@
     },
     "errors": []
   },
+  "target": "EastHendriksenParkTetrahedra",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "EastHendriksenParkTetrahedra/Sanity.lean",
+  "source_files": 18,
+  "sources_sha256": "227e87aea7e47d7211283dfb060c3988c7a84a988576e568ec177290d7982850",
+  "per_file_sha256": {
+    "EastHendriksenParkTetrahedra.lean": "425cd7be45539b427dc677bad529487f9f4a4601515175284616e64d243fb3bb",
+    "EastHendriksenParkTetrahedra/Burnside.lean": "b9d10b2295283dfad37d7aae82e2b699b19075cd5b66769fb057e9b72feca451",
+    "EastHendriksenParkTetrahedra/Compute.lean": "953680b756a902a4892f8cdbc7a4dee9057853978bafc202261b040ecbda2988",
+    "EastHendriksenParkTetrahedra/Count.lean": "6bcba0c2f5e094465b1d332c1475dcc08461ba511e6137b9cd77c776acab42c6",
+    "EastHendriksenParkTetrahedra/Defs.lean": "55356312cf0b10c0498403af8066657f3b0af9d549222134792b40b66f0d58ff",
+    "EastHendriksenParkTetrahedra/Embed.lean": "60580e6f2127d804a1ae5731646654170dda4152285ba2ca2ad2d532345f12e0",
+    "EastHendriksenParkTetrahedra/Exact.lean": "a70c90f8928a4427b8049740e94260dd7b78351ae23042074739e6c04972ebca",
+    "EastHendriksenParkTetrahedra/Gap.lean": "3b8007d6fd0f0d8add0107b64234fbf0b8e3c5a8c0bd0e3ff027ed6083d751c2",
+    "EastHendriksenParkTetrahedra/Least.lean": "e5af47a5fd5ae78e99fba749fd4a3f7e3315310dfce28619492bbc604d216475",
+    "EastHendriksenParkTetrahedra/Legs.lean": "1307af5ca615eed6d5d081e53a166d26f018b43ea841f7e7d0776fb6e8850c93",
+    "EastHendriksenParkTetrahedra/Main.lean": "dcc20b041dc6ee41e1bf80f72bbf10f2a5c95420f0263dbfd5b7931f801e4890",
+    "EastHendriksenParkTetrahedra/Path.lean": "cd42d09b68a5cb27dfc0cc48dcdeaf0794fc4552e34ca4dcce68976983154aed",
+    "EastHendriksenParkTetrahedra/Rhombus.lean": "7b8fb564c64ccebc168f87123a0c5cc241055fd7ee0c8b5485f0754b22abb4ec",
+    "EastHendriksenParkTetrahedra/Sanity.lean": "0bad83dac46fd21290a4f493be7d3c9d822fefad90d910cc7d9945e84db182a6",
+    "EastHendriksenParkTetrahedra/Thin.lean": "9d41bda5f059364fcbfce4c0f23fbd3dd7a60108e463defa619339e42265821a",
+    "EastHendriksenParkTetrahedra/Threshold.lean": "fae5d7e3665b8ddc8ecff797caa0f115f6b4dec5647931bc2b88d04c5094f7f4",
+    "EastHendriksenParkTetrahedra/Trig.lean": "01d3ae6bba21b561fb489ee732446ea31e4847b93d661e050b5985a8d7bebcfb",
+    "EastHendriksenParkTetrahedra/Verify.lean": "9e7ddcca4689ee8a65e4b075fd319a1d03e8496996da03ac89ddf813d964ba2d"
+  },
+  "inputs_sha256": {
+    "EastHendriksenParkTetrahedra/Verify.lean": "9e7ddcca4689ee8a65e4b075fd319a1d03e8496996da03ac89ddf813d964ba2d",
+    "EastHendriksenParkTetrahedra.lean": "425cd7be45539b427dc677bad529487f9f4a4601515175284616e64d243fb3bb",
+    "EastHendriksenParkTetrahedra/Burnside.lean": "b9d10b2295283dfad37d7aae82e2b699b19075cd5b66769fb057e9b72feca451",
+    "EastHendriksenParkTetrahedra/Compute.lean": "953680b756a902a4892f8cdbc7a4dee9057853978bafc202261b040ecbda2988",
+    "EastHendriksenParkTetrahedra/Count.lean": "6bcba0c2f5e094465b1d332c1475dcc08461ba511e6137b9cd77c776acab42c6",
+    "EastHendriksenParkTetrahedra/Defs.lean": "55356312cf0b10c0498403af8066657f3b0af9d549222134792b40b66f0d58ff",
+    "EastHendriksenParkTetrahedra/Embed.lean": "60580e6f2127d804a1ae5731646654170dda4152285ba2ca2ad2d532345f12e0",
+    "EastHendriksenParkTetrahedra/Exact.lean": "a70c90f8928a4427b8049740e94260dd7b78351ae23042074739e6c04972ebca",
+    "EastHendriksenParkTetrahedra/Gap.lean": "3b8007d6fd0f0d8add0107b64234fbf0b8e3c5a8c0bd0e3ff027ed6083d751c2",
+    "EastHendriksenParkTetrahedra/Least.lean": "e5af47a5fd5ae78e99fba749fd4a3f7e3315310dfce28619492bbc604d216475",
+    "EastHendriksenParkTetrahedra/Legs.lean": "1307af5ca615eed6d5d081e53a166d26f018b43ea841f7e7d0776fb6e8850c93",
+    "EastHendriksenParkTetrahedra/Main.lean": "dcc20b041dc6ee41e1bf80f72bbf10f2a5c95420f0263dbfd5b7931f801e4890",
+    "EastHendriksenParkTetrahedra/Path.lean": "cd42d09b68a5cb27dfc0cc48dcdeaf0794fc4552e34ca4dcce68976983154aed",
+    "EastHendriksenParkTetrahedra/Rhombus.lean": "7b8fb564c64ccebc168f87123a0c5cc241055fd7ee0c8b5485f0754b22abb4ec",
+    "EastHendriksenParkTetrahedra/Thin.lean": "9d41bda5f059364fcbfce4c0f23fbd3dd7a60108e463defa619339e42265821a",
+    "EastHendriksenParkTetrahedra/Threshold.lean": "fae5d7e3665b8ddc8ecff797caa0f115f6b4dec5647931bc2b88d04c5094f7f4",
+    "EastHendriksenParkTetrahedra/Trig.lean": "01d3ae6bba21b561fb489ee732446ea31e4847b93d661e050b5985a8d7bebcfb",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "98b9f7324e0064e950a4a60231dd0691b000268f623c9e185d5baf5e41bde11f"
+  },
+  "per_file_code_signatures": {
+    "EastHendriksenParkTetrahedra.lean": {
+      "code_sha256": "bab3cae5eb579b0d48ffe9da843ad5b9047e785e69a17b47dc1051af38806edf",
+      "code_lines": 16,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Burnside.lean": {
+      "code_sha256": "886dad5b024b694c76eced5a1eb2b3fb2f8647ebad30cd6f246254ba003c04d0",
+      "code_lines": 664,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          444,
+          false,
+          "mod_doc"
+        ],
+        [
+          516,
+          false,
+          "mod_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Compute.lean": {
+      "code_sha256": "41c2bccff3a83c9b07824e514ee9a3af4408ca71a0cddcabf97f89e6d223c9c0",
+      "code_lines": 140,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Count.lean": {
+      "code_sha256": "91457bd63435071e7cadc717494d8b40f2ef6375c1ad506ff9c8604820f147e6",
+      "code_lines": 326,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Defs.lean": {
+      "code_sha256": "d0c181acc24e502450e338a69ef774e0879007484b616a7f923a88beada0e1a1",
+      "code_lines": 54,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Embed.lean": {
+      "code_sha256": "6f99127840b1c2dfb188cd9e898b8f0b3eeb5b364df437f30defaee59e420e66",
+      "code_lines": 264,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Exact.lean": {
+      "code_sha256": "46f7587424f17d33fd3ba1573a03c033d3af8ba0a3e09e9d7c173dfdda49c9ad",
+      "code_lines": 371,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Gap.lean": {
+      "code_sha256": "c1b20631143ac02d3da31af3bea0c4d7f75a9239937c92fccf6a04f23f97ff40",
+      "code_lines": 220,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Least.lean": {
+      "code_sha256": "a8717b0ffd19b79736037e0796eec651661bcdeea69d59b3f19b73ebd6e4ca9e",
+      "code_lines": 262,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Legs.lean": {
+      "code_sha256": "26d163564aa171258560d86d1ebc6e08877d477fdb3999a1a9d65311e03787a7",
+      "code_lines": 267,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Main.lean": {
+      "code_sha256": "7e0da5e735c51548fdd03edc36d374afde40e4cf9a330ef17a4244d6bf807914",
+      "code_lines": 155,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Path.lean": {
+      "code_sha256": "f4e61f40a50f1f52d3dba5aa63da144644e424d89c01a1296d03f3751002791e",
+      "code_lines": 260,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Rhombus.lean": {
+      "code_sha256": "3623317e14eb89e9dec3306941e00037c7e07cdfd72c4c57b05913b595dba48e",
+      "code_lines": 218,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Sanity.lean": {
+      "code_sha256": "5c29e2551fb7d70f53f1380155b36962413a839a3fe9d4f30baa2a07b9497842",
+      "code_lines": 183,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Thin.lean": {
+      "code_sha256": "9ebe57fdf1cf9df0993d617f182218d8ecacc647a835361cad48bf7214fe8bed",
+      "code_lines": 523,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          303,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          506,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Threshold.lean": {
+      "code_sha256": "46f18c34225f278e95de5768125788c250ee3d2ff3b77110e9f002dd9ed83ecb",
+      "code_lines": 325,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Trig.lean": {
+      "code_sha256": "2aaef9f746145784b9469ea717dde863156b2f4d197a54d780c8d7f45b8d240a",
+      "code_lines": 217,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "EastHendriksenParkTetrahedra/Verify.lean": {
+      "code_sha256": "9a5ab4102dfe4f90b9cbcac56eec1dcbf39a930e4ae5544d4f454ee69d108ad5",
+      "code_lines": 235,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "98b9f7324e0064e950a4a60231dd0691b000268f623c9e185d5baf5e41bde11f",
+    "lakefile.toml": "3ff3f6aa7993b34b0e9165a7543c5799cb5381de43d5379bc45ab2a1c852b658"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "EastHendriksenParkTetrahedra.Sanity.bTerm_values",
+      "EastHendriksenParkTetrahedra.Sanity.edgeSum_ne_zero",
+      "EastHendriksenParkTetrahedra.Sanity.alpha_eq",
+      "EastHendriksenParkTetrahedra.Sanity.dStar_facts",
+      "EastHendriksenParkTetrahedra.Sanity.stable_range_iff_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.exists_unit",
+      "EastHendriksenParkTetrahedra.Sanity.stableValue_ne",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_le_stableValue_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.edgeSum_const",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six",
+      "EastHendriksenParkTetrahedra.Sanity.legMax_hundred",
+      "EastHendriksenParkTetrahedra.Sanity.six_le_of_isIntegerTetrahedron",
+      "EastHendriksenParkTetrahedra.Sanity.isDeficit_zero",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six_ne",
+      "EastHendriksenParkTetrahedra.Sanity.legMax_one",
+      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_values",
+      "EastHendriksenParkTetrahedra.Sanity.not_isIntegerTetrahedron_const",
+      "EastHendriksenParkTetrahedra.Sanity.sharp_form_iff_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.not_sameShape_const",
+      "EastHendriksenParkTetrahedra.Sanity.sameShape_equivalence",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_two_eleven",
+      "EastHendriksenParkTetrahedra.Sanity.alpha_near",
+      "EastHendriksenParkTetrahedra.Sanity.exceptional_stable_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.printed_range_iff_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.dStar_pred_notMem",
+      "EastHendriksenParkTetrahedra.Sanity.notMem_exceptional_of_le",
+      "EastHendriksenParkTetrahedra.Sanity.not_isDeficit_ones",
+      "EastHendriksenParkTetrahedra.Sanity.dStar_mem_exceptional",
+      "EastHendriksenParkTetrahedra.Sanity.realizable_of_large_edgeSum_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.legMax_hundred_ne",
+      "EastHendriksenParkTetrahedra.Sanity.conjecture_4_13_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_eq_stableValue_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.stableValue_values",
+      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_two_ne_one",
+      "EastHendriksenParkTetrahedra.Sanity.bTerm_twelve_ne_zero_case",
+      "EastHendriksenParkTetrahedra.Sanity.formula_4_10_nonvacuous",
+      "EastHendriksenParkTetrahedra.Sanity.tetraCount_eq_zero",
+      "EastHendriksenParkTetrahedra.Sanity.alpha_ne_one",
+      "EastHendriksenParkTetrahedra.Sanity.legMax_value_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 16,
+    "negative_tests": 12,
+    "errors": []
+  },
+  "declarations_verified": 233,
+  "axioms_stdout_sha256": "d3fb4a9df33f4bd50664edb63f8b66534a368afcec699382c514eb2ac3ce8d56",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1428,1167 +2591,5 @@
         "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six_ne"
       ]
     }
-  },
-  "target": "EastHendriksenParkTetrahedra",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "EastHendriksenParkTetrahedra/Sanity.lean",
-  "source_files": 18,
-  "sources_sha256": "227e87aea7e47d7211283dfb060c3988c7a84a988576e568ec177290d7982850",
-  "per_file_sha256": {
-    "EastHendriksenParkTetrahedra.lean": "425cd7be45539b427dc677bad529487f9f4a4601515175284616e64d243fb3bb",
-    "EastHendriksenParkTetrahedra/Burnside.lean": "b9d10b2295283dfad37d7aae82e2b699b19075cd5b66769fb057e9b72feca451",
-    "EastHendriksenParkTetrahedra/Compute.lean": "953680b756a902a4892f8cdbc7a4dee9057853978bafc202261b040ecbda2988",
-    "EastHendriksenParkTetrahedra/Count.lean": "6bcba0c2f5e094465b1d332c1475dcc08461ba511e6137b9cd77c776acab42c6",
-    "EastHendriksenParkTetrahedra/Defs.lean": "55356312cf0b10c0498403af8066657f3b0af9d549222134792b40b66f0d58ff",
-    "EastHendriksenParkTetrahedra/Embed.lean": "60580e6f2127d804a1ae5731646654170dda4152285ba2ca2ad2d532345f12e0",
-    "EastHendriksenParkTetrahedra/Exact.lean": "a70c90f8928a4427b8049740e94260dd7b78351ae23042074739e6c04972ebca",
-    "EastHendriksenParkTetrahedra/Gap.lean": "3b8007d6fd0f0d8add0107b64234fbf0b8e3c5a8c0bd0e3ff027ed6083d751c2",
-    "EastHendriksenParkTetrahedra/Least.lean": "e5af47a5fd5ae78e99fba749fd4a3f7e3315310dfce28619492bbc604d216475",
-    "EastHendriksenParkTetrahedra/Legs.lean": "1307af5ca615eed6d5d081e53a166d26f018b43ea841f7e7d0776fb6e8850c93",
-    "EastHendriksenParkTetrahedra/Main.lean": "dcc20b041dc6ee41e1bf80f72bbf10f2a5c95420f0263dbfd5b7931f801e4890",
-    "EastHendriksenParkTetrahedra/Path.lean": "cd42d09b68a5cb27dfc0cc48dcdeaf0794fc4552e34ca4dcce68976983154aed",
-    "EastHendriksenParkTetrahedra/Rhombus.lean": "7b8fb564c64ccebc168f87123a0c5cc241055fd7ee0c8b5485f0754b22abb4ec",
-    "EastHendriksenParkTetrahedra/Sanity.lean": "0bad83dac46fd21290a4f493be7d3c9d822fefad90d910cc7d9945e84db182a6",
-    "EastHendriksenParkTetrahedra/Thin.lean": "9d41bda5f059364fcbfce4c0f23fbd3dd7a60108e463defa619339e42265821a",
-    "EastHendriksenParkTetrahedra/Threshold.lean": "fae5d7e3665b8ddc8ecff797caa0f115f6b4dec5647931bc2b88d04c5094f7f4",
-    "EastHendriksenParkTetrahedra/Trig.lean": "01d3ae6bba21b561fb489ee732446ea31e4847b93d661e050b5985a8d7bebcfb",
-    "EastHendriksenParkTetrahedra/Verify.lean": "9e7ddcca4689ee8a65e4b075fd319a1d03e8496996da03ac89ddf813d964ba2d"
-  },
-  "inputs_sha256": {
-    "EastHendriksenParkTetrahedra/Verify.lean": "9e7ddcca4689ee8a65e4b075fd319a1d03e8496996da03ac89ddf813d964ba2d",
-    "EastHendriksenParkTetrahedra.lean": "425cd7be45539b427dc677bad529487f9f4a4601515175284616e64d243fb3bb",
-    "EastHendriksenParkTetrahedra/Burnside.lean": "b9d10b2295283dfad37d7aae82e2b699b19075cd5b66769fb057e9b72feca451",
-    "EastHendriksenParkTetrahedra/Compute.lean": "953680b756a902a4892f8cdbc7a4dee9057853978bafc202261b040ecbda2988",
-    "EastHendriksenParkTetrahedra/Count.lean": "6bcba0c2f5e094465b1d332c1475dcc08461ba511e6137b9cd77c776acab42c6",
-    "EastHendriksenParkTetrahedra/Defs.lean": "55356312cf0b10c0498403af8066657f3b0af9d549222134792b40b66f0d58ff",
-    "EastHendriksenParkTetrahedra/Embed.lean": "60580e6f2127d804a1ae5731646654170dda4152285ba2ca2ad2d532345f12e0",
-    "EastHendriksenParkTetrahedra/Exact.lean": "a70c90f8928a4427b8049740e94260dd7b78351ae23042074739e6c04972ebca",
-    "EastHendriksenParkTetrahedra/Gap.lean": "3b8007d6fd0f0d8add0107b64234fbf0b8e3c5a8c0bd0e3ff027ed6083d751c2",
-    "EastHendriksenParkTetrahedra/Least.lean": "e5af47a5fd5ae78e99fba749fd4a3f7e3315310dfce28619492bbc604d216475",
-    "EastHendriksenParkTetrahedra/Legs.lean": "1307af5ca615eed6d5d081e53a166d26f018b43ea841f7e7d0776fb6e8850c93",
-    "EastHendriksenParkTetrahedra/Main.lean": "dcc20b041dc6ee41e1bf80f72bbf10f2a5c95420f0263dbfd5b7931f801e4890",
-    "EastHendriksenParkTetrahedra/Path.lean": "cd42d09b68a5cb27dfc0cc48dcdeaf0794fc4552e34ca4dcce68976983154aed",
-    "EastHendriksenParkTetrahedra/Rhombus.lean": "7b8fb564c64ccebc168f87123a0c5cc241055fd7ee0c8b5485f0754b22abb4ec",
-    "EastHendriksenParkTetrahedra/Thin.lean": "9d41bda5f059364fcbfce4c0f23fbd3dd7a60108e463defa619339e42265821a",
-    "EastHendriksenParkTetrahedra/Threshold.lean": "fae5d7e3665b8ddc8ecff797caa0f115f6b4dec5647931bc2b88d04c5094f7f4",
-    "EastHendriksenParkTetrahedra/Trig.lean": "01d3ae6bba21b561fb489ee732446ea31e4847b93d661e050b5985a8d7bebcfb",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "98b9f7324e0064e950a4a60231dd0691b000268f623c9e185d5baf5e41bde11f"
-  },
-  "per_file_code_signatures": {
-    "EastHendriksenParkTetrahedra.lean": {
-      "code_sha256": "bab3cae5eb579b0d48ffe9da843ad5b9047e785e69a17b47dc1051af38806edf",
-      "code_lines": 16,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Burnside.lean": {
-      "code_sha256": "886dad5b024b694c76eced5a1eb2b3fb2f8647ebad30cd6f246254ba003c04d0",
-      "code_lines": 664,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          211,
-          false,
-          "mod_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          221,
-          false,
-          "decl_doc"
-        ],
-        [
-          224,
-          false,
-          "decl_doc"
-        ],
-        [
-          227,
-          false,
-          "decl_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ],
-        [
-          444,
-          false,
-          "mod_doc"
-        ],
-        [
-          516,
-          false,
-          "mod_doc"
-        ],
-        [
-          516,
-          false,
-          "decl_doc"
-        ],
-        [
-          612,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Compute.lean": {
-      "code_sha256": "41c2bccff3a83c9b07824e514ee9a3af4408ca71a0cddcabf97f89e6d223c9c0",
-      "code_lines": 140,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          4,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Count.lean": {
-      "code_sha256": "91457bd63435071e7cadc717494d8b40f2ef6375c1ad506ff9c8604820f147e6",
-      "code_lines": 326,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          99,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ],
-        [
-          121,
-          false,
-          "decl_doc"
-        ],
-        [
-          123,
-          false,
-          "decl_doc"
-        ],
-        [
-          242,
-          false,
-          "decl_doc"
-        ],
-        [
-          261,
-          false,
-          "decl_doc"
-        ],
-        [
-          275,
-          false,
-          "decl_doc"
-        ],
-        [
-          279,
-          false,
-          "decl_doc"
-        ],
-        [
-          284,
-          false,
-          "decl_doc"
-        ],
-        [
-          290,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Defs.lean": {
-      "code_sha256": "d0c181acc24e502450e338a69ef774e0879007484b616a7f923a88beada0e1a1",
-      "code_lines": 54,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Embed.lean": {
-      "code_sha256": "6f99127840b1c2dfb188cd9e898b8f0b3eeb5b364df437f30defaee59e420e66",
-      "code_lines": 264,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ],
-        [
-          126,
-          false,
-          "decl_doc"
-        ],
-        [
-          174,
-          false,
-          "decl_doc"
-        ],
-        [
-          231,
-          false,
-          "decl_doc"
-        ],
-        [
-          236,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Exact.lean": {
-      "code_sha256": "46f7587424f17d33fd3ba1573a03c033d3af8ba0a3e09e9d7c173dfdda49c9ad",
-      "code_lines": 371,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          281,
-          false,
-          "decl_doc"
-        ],
-        [
-          291,
-          false,
-          "decl_doc"
-        ],
-        [
-          336,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Gap.lean": {
-      "code_sha256": "c1b20631143ac02d3da31af3bea0c4d7f75a9239937c92fccf6a04f23f97ff40",
-      "code_lines": 220,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          80,
-          false,
-          "decl_doc"
-        ],
-        [
-          181,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Least.lean": {
-      "code_sha256": "a8717b0ffd19b79736037e0796eec651661bcdeea69d59b3f19b73ebd6e4ca9e",
-      "code_lines": 262,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ],
-        [
-          163,
-          false,
-          "decl_doc"
-        ],
-        [
-          175,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Legs.lean": {
-      "code_sha256": "26d163564aa171258560d86d1ebc6e08877d477fdb3999a1a9d65311e03787a7",
-      "code_lines": 267,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          72,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ],
-        [
-          149,
-          false,
-          "decl_doc"
-        ],
-        [
-          212,
-          false,
-          "decl_doc"
-        ],
-        [
-          234,
-          false,
-          "decl_doc"
-        ],
-        [
-          254,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Main.lean": {
-      "code_sha256": "7e0da5e735c51548fdd03edc36d374afde40e4cf9a330ef17a4244d6bf807914",
-      "code_lines": 155,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ],
-        [
-          120,
-          false,
-          "decl_doc"
-        ],
-        [
-          148,
-          false,
-          "decl_doc"
-        ],
-        [
-          150,
-          false,
-          "decl_doc"
-        ],
-        [
-          152,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Path.lean": {
-      "code_sha256": "f4e61f40a50f1f52d3dba5aa63da144644e424d89c01a1296d03f3751002791e",
-      "code_lines": 260,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          123,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ],
-        [
-          169,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Rhombus.lean": {
-      "code_sha256": "3623317e14eb89e9dec3306941e00037c7e07cdfd72c4c57b05913b595dba48e",
-      "code_lines": 218,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          80,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          117,
-          false,
-          "decl_doc"
-        ],
-        [
-          124,
-          false,
-          "decl_doc"
-        ],
-        [
-          177,
-          false,
-          "decl_doc"
-        ],
-        [
-          200,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Sanity.lean": {
-      "code_sha256": "5c29e2551fb7d70f53f1380155b36962413a839a3fe9d4f30baa2a07b9497842",
-      "code_lines": 183,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          74,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          113,
-          false,
-          "decl_doc"
-        ],
-        [
-          137,
-          false,
-          "decl_doc"
-        ],
-        [
-          146,
-          false,
-          "decl_doc"
-        ],
-        [
-          149,
-          false,
-          "decl_doc"
-        ],
-        [
-          152,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Thin.lean": {
-      "code_sha256": "9ebe57fdf1cf9df0993d617f182218d8ecacc647a835361cad48bf7214fe8bed",
-      "code_lines": 523,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          95,
-          false,
-          "decl_doc"
-        ],
-        [
-          195,
-          false,
-          "decl_doc"
-        ],
-        [
-          299,
-          false,
-          "decl_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ],
-        [
-          303,
-          false,
-          "decl_doc"
-        ],
-        [
-          305,
-          false,
-          "decl_doc"
-        ],
-        [
-          356,
-          false,
-          "decl_doc"
-        ],
-        [
-          506,
-          false,
-          "decl_doc"
-        ],
-        [
-          516,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Threshold.lean": {
-      "code_sha256": "46f18c34225f278e95de5768125788c250ee3d2ff3b77110e9f002dd9ed83ecb",
-      "code_lines": 325,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          109,
-          false,
-          "decl_doc"
-        ],
-        [
-          203,
-          false,
-          "decl_doc"
-        ],
-        [
-          216,
-          false,
-          "decl_doc"
-        ],
-        [
-          231,
-          false,
-          "decl_doc"
-        ],
-        [
-          239,
-          false,
-          "decl_doc"
-        ],
-        [
-          254,
-          false,
-          "decl_doc"
-        ],
-        [
-          295,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Trig.lean": {
-      "code_sha256": "2aaef9f746145784b9469ea717dde863156b2f4d197a54d780c8d7f45b8d240a",
-      "code_lines": 217,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "decl_doc"
-        ],
-        [
-          172,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "EastHendriksenParkTetrahedra/Verify.lean": {
-      "code_sha256": "9a5ab4102dfe4f90b9cbcac56eec1dcbf39a930e4ae5544d4f454ee69d108ad5",
-      "code_lines": 235,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "98b9f7324e0064e950a4a60231dd0691b000268f623c9e185d5baf5e41bde11f",
-    "lakefile.toml": "3ff3f6aa7993b34b0e9165a7543c5799cb5381de43d5379bc45ab2a1c852b658"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "EastHendriksenParkTetrahedra.Sanity.bTerm_values",
-      "EastHendriksenParkTetrahedra.Sanity.edgeSum_ne_zero",
-      "EastHendriksenParkTetrahedra.Sanity.alpha_eq",
-      "EastHendriksenParkTetrahedra.Sanity.dStar_facts",
-      "EastHendriksenParkTetrahedra.Sanity.stable_range_iff_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.exists_unit",
-      "EastHendriksenParkTetrahedra.Sanity.stableValue_ne",
-      "EastHendriksenParkTetrahedra.Sanity.tetraCount_le_stableValue_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.edgeSum_const",
-      "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six",
-      "EastHendriksenParkTetrahedra.Sanity.legMax_hundred",
-      "EastHendriksenParkTetrahedra.Sanity.six_le_of_isIntegerTetrahedron",
-      "EastHendriksenParkTetrahedra.Sanity.isDeficit_zero",
-      "EastHendriksenParkTetrahedra.Sanity.tetraCount_one_six_ne",
-      "EastHendriksenParkTetrahedra.Sanity.legMax_one",
-      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_values",
-      "EastHendriksenParkTetrahedra.Sanity.not_isIntegerTetrahedron_const",
-      "EastHendriksenParkTetrahedra.Sanity.sharp_form_iff_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.not_sameShape_const",
-      "EastHendriksenParkTetrahedra.Sanity.sameShape_equivalence",
-      "EastHendriksenParkTetrahedra.Sanity.tetraCount_two_eleven",
-      "EastHendriksenParkTetrahedra.Sanity.alpha_near",
-      "EastHendriksenParkTetrahedra.Sanity.exceptional_stable_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.printed_range_iff_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.dStar_pred_notMem",
-      "EastHendriksenParkTetrahedra.Sanity.notMem_exceptional_of_le",
-      "EastHendriksenParkTetrahedra.Sanity.not_isDeficit_ones",
-      "EastHendriksenParkTetrahedra.Sanity.dStar_mem_exceptional",
-      "EastHendriksenParkTetrahedra.Sanity.realizable_of_large_edgeSum_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.legMax_hundred_ne",
-      "EastHendriksenParkTetrahedra.Sanity.conjecture_4_13_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_eq_stableValue_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.stableValue_values",
-      "EastHendriksenParkTetrahedra.Sanity.deficitOrbits_two_ne_one",
-      "EastHendriksenParkTetrahedra.Sanity.bTerm_twelve_ne_zero_case",
-      "EastHendriksenParkTetrahedra.Sanity.formula_4_10_nonvacuous",
-      "EastHendriksenParkTetrahedra.Sanity.tetraCount_eq_zero",
-      "EastHendriksenParkTetrahedra.Sanity.alpha_ne_one",
-      "EastHendriksenParkTetrahedra.Sanity.legMax_value_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 9,
-    "positive_tests": 16,
-    "negative_tests": 12,
-    "errors": []
   }
 }
